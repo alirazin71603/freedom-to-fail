@@ -1,0 +1,476 @@
+{
+  "slug": "michael-dell",
+  "name": "Michael Dell",
+  "wallName": "DELL",
+  "initials": "MD",
+  "role": "Founder of Dell Technologies",
+  "companies": [
+    "PC's Limited",
+    "Dell"
+  ],
+  "industry": "Technology",
+  "group": "A",
+  "status": "published",
+  "descriptor": "Started with $1,000 in a dorm room. In 1993 a failed laptop line sent his company's stock from $49 to $16.",
+  "lifespan": "b. 1965",
+  "portrait": {
+    "alt": "Initials of Michael Dell"
+  },
+  "failureTypes": [
+    "Growth crisis",
+    "Product line scrapped",
+    "Failed R&D project"
+  ],
+  "lessonTags": [
+    "Selling direct",
+    "Getting help early",
+    "Cutting losing products"
+  ],
+  "summary": "Michael Dell founded PC's Limited in 1984 in his University of Texas dorm room with $1,000, selling customised PCs directly to buyers. Within a decade it was a public company, and then growth nearly broke it: in 1993 a botched notebook line and a failed high-end project helped drive the stock from $49 to $16. Dell brought in experienced help, cut what wasn't working and went back to selling direct.",
+  "related": [
+    "bill-gates",
+    "steve-jobs"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "the-dorm",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1983–1984",
+      "headline": "A pre-med student upgrading computers",
+      "dek": "",
+      "years": "1983–1984",
+      "sections": [
+        {
+          "paragraphs": [
+            "Dell went to the University of Texas at Austin as a pre-med student, following his parents' wishes. The studies lasted about three weeks before he went back to upgrading computers."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "encyclopedia",
+            "historyofinfo",
+            "historyoasis"
+          ]
+        },
+        {
+          "paragraphs": [
+            "On 3 May 1984, at 19, he registered PC's Limited with about $1,000, working from room 2713 of the Dobie Center dorm."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "encyclopedia",
+            "historyofinfo",
+            "historyoasis"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Age at registration",
+          "value": "19",
+          "status": "verified",
+          "sourceIds": [
+            "encyclopedia",
+            "historyofinfo",
+            "historyoasis"
+          ]
+        },
+        {
+          "label": "Starting money",
+          "value": "About $1,000",
+          "status": "reported",
+          "sourceIds": [
+            "encyclopedia",
+            "historyofinfo",
+            "historyoasis"
+          ]
+        },
+        {
+          "label": "Office",
+          "value": "Room 2713, Dobie Center dorm",
+          "status": "reported",
+          "sourceIds": [
+            "encyclopedia",
+            "historyofinfo",
+            "historyoasis"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "encyclopedia",
+        "historyofinfo",
+        "historyoasis"
+      ]
+    },
+    {
+      "slug": "selling-direct",
+      "number": "02",
+      "title": "THE IDEA",
+      "kind": "story",
+      "kicker": "1984–1988",
+      "headline": "Cutting out the middleman",
+      "dek": "",
+      "years": "1984–1988",
+      "sections": [
+        {
+          "paragraphs": [
+            "The idea was to sell personal computers directly to customers, letting buyers choose the features they wanted. Through referrals and a small newspaper ad, PC's Limited sold $50,000 to $80,000 a month."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "encyclopedia-sales",
+            "dell-timeline",
+            "achievement",
+            "historyofinfo"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Dell left his dorm at the end of his first year to work on the business full time. In 1986 it offered the first toll-free technical support line, and in 1987 it became Dell Computer Corporation."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "encyclopedia-sales",
+            "dell-timeline",
+            "achievement",
+            "historyofinfo"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Finish his degree, or leave the dorm to run the business full time?",
+        "options": [
+          {
+            "label": "Finish university",
+            "note": "What his parents wanted."
+          },
+          {
+            "label": "Leave to run PC's Limited",
+            "note": "Follow sales of $50,000–$80,000 a month.",
+            "chosen": true
+          }
+        ],
+        "outcome": "He left after his first year; by 1987 the business was Dell Computer Corporation.",
+        "status": "verified",
+        "sourceIds": [
+          "encyclopedia-sales",
+          "dell-timeline",
+          "achievement",
+          "historyofinfo"
+        ]
+      },
+      "sourceIds": [
+        "encyclopedia-sales",
+        "dell-timeline",
+        "achievement",
+        "historyofinfo"
+      ],
+      "photo": {
+        "file": "PCs Limited Turbo PC signed by Michael Dell.jpg",
+        "alt": "A beige 1980s PC's Limited Turbo PC",
+        "caption": "A PC's Limited Turbo PC signed by Michael Dell, at a computer museum in Austin."
+      }
+    },
+    {
+      "slug": "the-stumble",
+      "number": "03",
+      "title": "THE CRISIS",
+      "kind": "story",
+      "kicker": "1993",
+      "headline": "A laptop line that had to be scrapped",
+      "dek": "",
+      "years": "1993",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1993 the PC market slowed and Dell's own mistakes caught up with it. The company scrapped a new line of laptops, and its stock fell from $49 in January to $16 by July."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "itpro",
+            "historyoasis",
+            "inc"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Around the same time, an ambitious research project called Olympic, meant to move Dell into high-end computers, did not work out. Dell later listed it among his early mistakes."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "itpro",
+            "historyoasis",
+            "inc"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "Mistakes he lists himself",
+          "body": "Dell has named the abandoned Olympic project among his own early mistakes, alongside the scrapped laptop line."
+        }
+      ],
+      "breakdown": {
+        "situation": "",
+        "decision": "",
+        "challenge": "Fast growth outran the company's ability to manage new products.",
+        "consequence": "A notebook line was scrapped and the stock lost two-thirds of its value in months.",
+        "response": "Dell hired an experienced operator and refocused.",
+        "sourceIds": [
+          "itpro",
+          "historyoasis",
+          "inc"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Stock, January 1993",
+          "value": "$49",
+          "status": "verified",
+          "sourceIds": [
+            "itpro",
+            "historyoasis",
+            "inc"
+          ]
+        },
+        {
+          "label": "Stock, July 1993",
+          "value": "$16",
+          "status": "verified",
+          "sourceIds": [
+            "itpro",
+            "historyoasis",
+            "inc"
+          ]
+        },
+        {
+          "label": "Scrapped",
+          "value": "A new laptop line",
+          "status": "reported",
+          "sourceIds": [
+            "itpro",
+            "historyoasis",
+            "inc"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "itpro",
+        "historyoasis",
+        "inc"
+      ]
+    },
+    {
+      "slug": "the-fix",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1993–2004",
+      "headline": "Bringing in a veteran to run operations",
+      "dek": "",
+      "years": "1993–2004",
+      "sections": [
+        {
+          "paragraphs": [
+            "Dell responded by hiring Mort Topfer, a Motorola veteran, as vice chairman to run day-to-day operations alongside him.",
+            "The company kept its direct-sales model and returned to growth. In July 2004 Dell handed the CEO title to Kevin Rollins."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "historyoasis"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Keep running everything himself, or bring in an experienced operator?",
+        "options": [
+          {
+            "label": "Do it all himself",
+            "note": "Keep full control at 28."
+          },
+          {
+            "label": "Hire Mort Topfer",
+            "note": "Share day-to-day operations with a Motorola veteran.",
+            "chosen": true
+          }
+        ],
+        "outcome": "The company kept direct sales and returned to growth.",
+        "status": "reported",
+        "sourceIds": [
+          "historyoasis"
+        ]
+      },
+      "sourceIds": [
+        "historyoasis"
+      ]
+    },
+    {
+      "slug": "the-return",
+      "number": "05",
+      "title": "THE COMEBACK",
+      "kind": "story",
+      "kicker": "2007",
+      "headline": "Taking the job back",
+      "dek": "",
+      "years": "2007",
+      "sections": [
+        {
+          "paragraphs": [
+            "On the last day of January 2007, the board decided the change of CEO had not worked, and Michael Dell took the role back."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "historyoasis",
+            "achievement"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Unlike its rivals, which changed chief executives many times, Dell's company kept its founder involved throughout."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "historyoasis",
+            "achievement"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "historyoasis",
+        "achievement"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Dell came back",
+    "intro": "Dell survived its 1993 crisis by admitting what it could not do, getting experienced help and returning to the model that worked.",
+    "steps": [
+      {
+        "title": "He stuck with what made the company different",
+        "body": "Dell kept selling directly to customers, the idea the business was built on.",
+        "sourceIds": [
+          "historyofinfo",
+          "encyclopedia-sales"
+        ]
+      },
+      {
+        "title": "He cut the product that wasn't working",
+        "body": "The troubled notebook line was scrapped in 1993.",
+        "sourceIds": [
+          "itpro"
+        ]
+      },
+      {
+        "title": "He admitted the ambitious bet had failed",
+        "body": "Project Olympic, the push into high-end computers, was dropped and later counted as a mistake.",
+        "sourceIds": [
+          "inc"
+        ]
+      },
+      {
+        "title": "He hired someone better at operations",
+        "body": "Mort Topfer joined from Motorola as vice chairman to run day-to-day operations.",
+        "sourceIds": [
+          "historyoasis"
+        ]
+      },
+      {
+        "title": "He came back when he was needed",
+        "body": "In 2007 the board returned him to the CEO role.",
+        "sourceIds": [
+          "historyoasis"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Growth can break a company",
+      "body": "Dell's fastest years led to its worst crisis.",
+      "practice": "Before doubling in size, list the systems that will fail first."
+    },
+    {
+      "title": "Founders don't have to run everything",
+      "body": "Hiring an experienced operator steadied Dell.",
+      "practice": "Name the part of the business you are worst at and hire for it."
+    },
+    {
+      "title": "Kill weak products quickly",
+      "body": "Scrapping the laptop line limited the damage.",
+      "practice": "Set a sales threshold for each new product and stop it if it misses."
+    }
+  ],
+  "sources": [
+    {
+      "id": "encyclopedia",
+      "title": "Dell, Michael S. 1965–",
+      "publisher": "Encyclopedia.com",
+      "year": "",
+      "type": "archive",
+      "url": "https://encyclopedia.com/general/culture-magazines/dell-michael"
+    },
+    {
+      "id": "encyclopedia-sales",
+      "title": "Dell, Michael S. 1965– (business leaders)",
+      "publisher": "Encyclopedia.com",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.encyclopedia.com/people/social-sciences-and-law/business-leaders/michael-dell"
+    },
+    {
+      "id": "historyofinfo",
+      "title": "Michael Dell Founds \"PC's Limited\"",
+      "publisher": "HistoryofInformation.com",
+      "year": "",
+      "type": "article",
+      "url": "https://historyofinformation.com/detail.php?id=988"
+    },
+    {
+      "id": "historyoasis",
+      "title": "Dell CEO history",
+      "publisher": "History Oasis",
+      "year": "",
+      "type": "article",
+      "url": "https://www.historyoasis.com/post/dell-ceo-history"
+    },
+    {
+      "id": "dell-timeline",
+      "title": "How we got here",
+      "publisher": "Dell Technologies",
+      "year": "",
+      "type": "company",
+      "url": "https://www.dell.com/en-us/dt/corporate/about-us/who-we-are/timeline.htm"
+    },
+    {
+      "id": "achievement",
+      "title": "Michael Dell",
+      "publisher": "Academy of Achievement",
+      "year": "",
+      "type": "article",
+      "url": "https://achievement.org/achiever/michael-dell/"
+    },
+    {
+      "id": "itpro",
+      "title": "Michael Dell biography: Career history of Dell's CEO",
+      "publisher": "ITPro",
+      "year": "",
+      "type": "article",
+      "url": "https://www.itpro.com/strategy/23286/michael-dell-biography-salary-and-career-history-of-dells-ceo"
+    },
+    {
+      "id": "inc",
+      "title": "Michael Dell's 6 Early Mistakes Reveal What Founders Get Wrong About Growth",
+      "publisher": "Inc.",
+      "year": "",
+      "type": "article",
+      "url": "https://www.inc.com/chris-morris/michael-dells-6-early-mistakes-reveal-what-founders-get-wrong-about-growth/91436024",
+      "author": "Chris Morris"
+    }
+  ],
+  "order": 11,
+  "wikipedia": "Michael Dell"
+}

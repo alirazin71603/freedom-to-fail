@@ -1,0 +1,401 @@
+{
+  "slug": "pierre-omidyar",
+  "name": "Pierre Omidyar",
+  "wallName": "OMIDYAR",
+  "initials": "PO",
+  "role": "Founder of eBay",
+  "companies": [
+    "eBay",
+    "Omidyar Network"
+  ],
+  "industry": "E-commerce",
+  "group": "E",
+  "status": "published",
+  "descriptor": "His pen-computing start-up had to reinvent itself. His weekend hobby site sold a broken laser pointer.",
+  "lifespan": "b. 1967",
+  "portrait": {
+    "alt": "Initials of Pierre Omidyar"
+  },
+  "failureTypes": [
+    "Start-up pivot",
+    "Side project"
+  ],
+  "lessonTags": [
+    "Experiments",
+    "Trust between strangers",
+    "Testing demand cheaply"
+  ],
+  "summary": "Pierre Omidyar co-founded Ink Development in 1991, a pen-based computing start-up that had to rebrand itself as an e-commerce company, eShop. Working a day job at General Magic, he spent Labor Day weekend 1995 coding AuctionWeb, a hobby marketplace on his personal website. Its first sale was his own broken laser pointer, for $14.83. A small fee on each sale soon paid for the site, its revenue overtook his salary, and AuctionWeb became eBay.",
+  "researchNotes": [
+    "The popular story that eBay was started so Omidyar's fiancée could trade Pez dispensers is a myth; the first item sold was a broken laser pointer."
+  ],
+  "related": [
+    "jeff-bezos",
+    "drew-houston"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "ink",
+      "number": "01",
+      "title": "THE FIRST COMPANY",
+      "kind": "story",
+      "kicker": "1991–1994",
+      "headline": "Pen computing that didn't take off",
+      "dek": "",
+      "years": "1991–1994",
+      "sections": [
+        {
+          "paragraphs": [
+            "After working on Macintosh software at Claris, Omidyar co-founded Ink Development Corp. in 1991 with three friends, building for pen-based computers.",
+            "The company was later rebranded as an e-commerce company, eShop. Omidyar left at the end of 1994 to join General Magic."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "ebsco",
+            "achievement-bio",
+            "wikiwand"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "ebsco",
+        "achievement-bio",
+        "wikiwand"
+      ]
+    },
+    {
+      "slug": "auctionweb",
+      "number": "02",
+      "title": "THE EXPERIMENT",
+      "kind": "story",
+      "kicker": "1995",
+      "headline": "A Labor Day weekend project",
+      "dek": "",
+      "years": "1995",
+      "sections": [
+        {
+          "paragraphs": [
+            "Over Labor Day weekend 1995, Omidyar wrote the code for AuctionWeb in his spare room in San Jose, as part of his personal website."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "time",
+            "history-computer",
+            "achievement"
+          ]
+        },
+        {
+          "paragraphs": [
+            "He saw it as an experiment in how a level playing field would affect a marketplace."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "time",
+            "history-computer",
+            "achievement"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "I started eBay as an experiment, as a side hobby basically, while I had my day job.",
+        "speaker": "Pierre Omidyar",
+        "context": "Academy of Achievement",
+        "sourceId": "achievement"
+      },
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "The Pez dispenser myth",
+          "body": "The popular story that eBay began so Omidyar's fiancée could trade Pez dispensers is a myth. The first item sold was a broken laser pointer."
+        }
+      ],
+      "sourceIds": [
+        "time",
+        "history-computer",
+        "achievement"
+      ]
+    },
+    {
+      "slug": "laser-pointer",
+      "number": "03",
+      "title": "THE FIRST SALE",
+      "kind": "story",
+      "kicker": "1995",
+      "headline": "A broken laser pointer",
+      "dek": "",
+      "years": "1995",
+      "sections": [
+        {
+          "paragraphs": [
+            "To test the site, he listed a $30 laser pointer that had broken two weeks after he bought it.",
+            "It sold for $14.83. Astonished, he asked the buyer whether he understood it was broken; the buyer said he collected broken laser pointers."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "time",
+            "computing-history",
+            "ebay"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Item",
+          "value": "A broken laser pointer",
+          "status": "reported",
+          "sourceIds": [
+            "time",
+            "computing-history",
+            "ebay"
+          ]
+        },
+        {
+          "label": "Price he'd paid",
+          "value": "$30",
+          "status": "reported",
+          "sourceIds": [
+            "time",
+            "computing-history",
+            "ebay"
+          ]
+        },
+        {
+          "label": "Sold for",
+          "value": "$14.83",
+          "status": "verified",
+          "sourceIds": [
+            "time",
+            "computing-history",
+            "ebay"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "time",
+        "computing-history",
+        "ebay"
+      ]
+    },
+    {
+      "slug": "fees",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1996",
+      "headline": "A hobby that out-earned his job",
+      "dek": "",
+      "years": "1996",
+      "sections": [
+        {
+          "paragraphs": [
+            "Omidyar began charging a small fee on each sale to cover the site's costs.",
+            "The revenue soon outstripped his salary at General Magic, and he committed to AuctionWeb full time."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wikiwand",
+            "achievement-bio"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A free hobby site growing fast.",
+        "decision": "Run it alongside a day job.",
+        "challenge": "Running costs grew with the traffic.",
+        "consequence": "The hobby could no longer pay for itself.",
+        "response": "A small fee on each sale covered the costs.",
+        "sourceIds": [
+          "wikiwand",
+          "achievement-bio"
+        ]
+      },
+      "decision": {
+        "question": "Keep AuctionWeb free as a hobby, or charge a fee?",
+        "options": [
+          {
+            "label": "Keep it free",
+            "note": "A side project."
+          },
+          {
+            "label": "Charge a small fee per sale",
+            "note": "Make it pay for itself.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Revenue overtook his salary and he went full time.",
+        "status": "verified",
+        "sourceIds": [
+          "wikiwand",
+          "achievement-bio"
+        ]
+      },
+      "sourceIds": [
+        "wikiwand",
+        "achievement-bio"
+      ]
+    },
+    {
+      "slug": "ebay",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1997–",
+      "headline": "AuctionWeb becomes eBay",
+      "dek": "",
+      "years": "1997–",
+      "sections": [
+        {
+          "paragraphs": [
+            "In September 1997 AuctionWeb was renamed eBay, after Omidyar's consulting firm, Echo Bay Technology Group.",
+            "eBay grew into one of the world's largest online marketplaces."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "ebay-wiki",
+            "achievement"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "ebay-wiki",
+        "achievement"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Omidyar found eBay",
+    "intro": "Omidyar's first start-up had to change course. His breakthrough came from a cheap experiment run alongside a steady job, and from paying attention when it surprised him.",
+    "steps": [
+      {
+        "title": "He kept his day job",
+        "body": "He built AuctionWeb while working at General Magic.",
+        "sourceIds": [
+          "achievement"
+        ]
+      },
+      {
+        "title": "He ran a cheap experiment",
+        "body": "A weekend of code tested the idea.",
+        "sourceIds": [
+          "time"
+        ]
+      },
+      {
+        "title": "He noticed the surprise",
+        "body": "A broken pointer selling showed real demand.",
+        "sourceIds": [
+          "computing-history"
+        ]
+      },
+      {
+        "title": "He made it pay for itself",
+        "body": "Small fees covered costs.",
+        "sourceIds": [
+          "wikiwand"
+        ]
+      },
+      {
+        "title": "He went full time when revenue proved it",
+        "body": "He left once AuctionWeb out-earned his salary.",
+        "sourceIds": [
+          "achievement-bio"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Test ideas cheaply",
+      "body": "AuctionWeb took a weekend.",
+      "practice": "Build the smallest version of your idea this weekend."
+    },
+    {
+      "title": "Surprises are data",
+      "body": "Someone paid for a broken pointer.",
+      "practice": "Write down the last time a customer surprised you, and why."
+    },
+    {
+      "title": "Let revenue decide when to quit your job",
+      "body": "Omidyar left once the site out-earned his salary.",
+      "practice": "Set the revenue level at which you'd go full time."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ebsco",
+      "title": "Pierre Omidyar",
+      "publisher": "EBSCO Research Starters",
+      "year": "",
+      "type": "archive",
+      "url": "https://ebsco.com/research-starters/biography/pierre-omidyar"
+    },
+    {
+      "id": "achievement-bio",
+      "title": "Pierre Omidyar biography",
+      "publisher": "Academy of Achievement",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.achievement.org/autodoc/page/omi0bio-1"
+    },
+    {
+      "id": "achievement",
+      "title": "Pierre Omidyar",
+      "publisher": "Academy of Achievement",
+      "year": "",
+      "type": "interview",
+      "url": "https://achievement.org/achiever/pierre-omidyar/"
+    },
+    {
+      "id": "wikiwand",
+      "title": "Pierre Omidyar",
+      "publisher": "Wikipedia (via Wikiwand)",
+      "year": "",
+      "type": "archive",
+      "url": "https://wikiwand.com/en/articles/Pierre_Omidyar"
+    },
+    {
+      "id": "time",
+      "title": "The first item ever sold on eBay",
+      "publisher": "TIME",
+      "year": "2015",
+      "type": "article",
+      "url": "https://time.com/4018841/first-item-sold-listed-ebay/"
+    },
+    {
+      "id": "history-computer",
+      "title": "The History of eBay",
+      "publisher": "History-Computer",
+      "year": "",
+      "type": "article",
+      "url": "https://history-computer.com/?p=250"
+    },
+    {
+      "id": "computing-history",
+      "title": "Pierre Omidyar founds eBay",
+      "publisher": "Centre for Computing History",
+      "year": "",
+      "type": "archive",
+      "url": "https://computinghistory.org.uk/det/5546/Pierre Omidyar founds eBay"
+    },
+    {
+      "id": "ebay",
+      "title": "Meet the Buyer of the Broken Laser Pointer",
+      "publisher": "eBay Inc.",
+      "year": "2015",
+      "type": "company",
+      "url": "https://www.ebayinc.com/stories/news/meet-the-buyer-of-the-broken-laser-pointer/"
+    },
+    {
+      "id": "ebay-wiki",
+      "title": "eBay",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/EBay"
+    }
+  ],
+  "order": 50,
+  "wikipedia": "Pierre Omidyar"
+}

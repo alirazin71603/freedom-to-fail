@@ -1,0 +1,485 @@
+{
+  "slug": "james-dyson",
+  "name": "James Dyson",
+  "wallName": "DYSON",
+  "initials": "JD",
+  "role": "Founder of Dyson",
+  "companies": [
+    "Ballbarrow",
+    "Dyson"
+  ],
+  "industry": "Engineering",
+  "group": "B",
+  "status": "published",
+  "descriptor": "Lost the rights to his first invention, then built 5,127 prototypes of a vacuum no manufacturer would take.",
+  "lifespan": "b. 1947",
+  "portrait": {
+    "alt": "Initials of James Dyson"
+  },
+  "failureTypes": [
+    "Lost his invention",
+    "Manufacturer rejection",
+    "Debt"
+  ],
+  "lessonTags": [
+    "Iteration",
+    "Owning your IP",
+    "Licensing to survive",
+    "Building it yourself"
+  ],
+  "summary": "James Dyson's first product, the Ballbarrow, sold, but he had assigned the patent to his company and lost it when he left. Broke, he spent about five years building 5,127 prototypes of a bagless cyclone vacuum. Every major manufacturer turned it down, because they made money selling bags. He licensed it in Japan, used the income to start his own company, and in 1993 launched the DC01.",
+  "researchNotes": [
+    "The prototype count (5,127) is Dyson's own figure and is widely repeated; we use it as his account."
+  ],
+  "related": [
+    "sara-blakely",
+    "soichiro-honda"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "ballbarrow",
+      "number": "01",
+      "title": "THE FIRST FAILURE",
+      "kind": "story",
+      "kicker": "1974–1978",
+      "headline": "A hit product he no longer owned",
+      "dek": "",
+      "years": "1974–1978",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1974 Dyson reinvented the wheelbarrow with the Ballbarrow. He had assigned the patent to the company, Kirk-Dyson, rather than to himself, and the board moved to remove him."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "lbs",
+            "spyscape",
+            "mail-dyson"
+          ]
+        },
+        {
+          "paragraphs": [
+            "When he left he lost all rights to the design. By his own account he was penniless, with no job, no income and nothing to show for five years of work."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "lbs",
+            "spyscape",
+            "mail-dyson"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A successful new product, the Ballbarrow.",
+        "decision": "Assign the patent to the company, not himself.",
+        "challenge": "The board moved to remove him.",
+        "consequence": "He lost all rights to the design.",
+        "response": "He took the cyclone idea from the Ballbarrow factory into his next project.",
+        "sourceIds": [
+          "lbs",
+          "spyscape",
+          "mail-dyson"
+        ]
+      },
+      "sourceIds": [
+        "lbs",
+        "spyscape",
+        "mail-dyson"
+      ]
+    },
+    {
+      "slug": "the-idea",
+      "number": "02",
+      "title": "THE IDEA",
+      "kind": "story",
+      "kicker": "1978",
+      "headline": "A cyclone from a paint room",
+      "dek": "",
+      "years": "1978",
+      "sections": [
+        {
+          "paragraphs": [
+            "The idea came from the Ballbarrow factory, where an industrial cyclone was used to remove paint dust from the air.",
+            "Frustrated by a vacuum cleaner that lost suction as its bag filled, Dyson built a rough cyclone from cardboard and strapped it to his own vacuum in place of the bag."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "dyson-uk",
+            "spyscape",
+            "entrepreneur"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "dyson-uk",
+        "spyscape",
+        "entrepreneur"
+      ]
+    },
+    {
+      "slug": "5127",
+      "number": "03",
+      "title": "THE GRIND",
+      "kind": "story",
+      "kicker": "1979–1983",
+      "headline": "5,127 prototypes",
+      "dek": "",
+      "years": "1979–1983",
+      "sections": [
+        {
+          "paragraphs": [
+            "Working from a shed, supported partly by his wife's salary as an art teacher, Dyson spent about five years building and testing prototypes by hand. He counts 5,127, of which 5,126 failed."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "wikipedia",
+            "lbs",
+            "epo",
+            "scienceblog"
+          ]
+        },
+        {
+          "paragraphs": [
+            "The cost of prototypes and patents nearly bankrupted his company and left him deep in debt."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "wikipedia",
+            "lbs",
+            "epo",
+            "scienceblog"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "There were 5,126 failures. But I learned from each one.",
+        "speaker": "James Dyson",
+        "context": "on the prototypes",
+        "sourceId": "scienceblog"
+      },
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "Whose count this is",
+          "body": "The figure of 5,127 prototypes is Dyson's own and is widely repeated; we present it as his account."
+        }
+      ],
+      "decision": {
+        "question": "Give up after years of failed prototypes and growing debt, or keep testing?",
+        "options": [
+          {
+            "label": "Give up",
+            "note": "Stop the debt growing."
+          },
+          {
+            "label": "Keep building",
+            "note": "Change one thing at a time until it worked.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Prototype 5,127 worked.",
+        "status": "recollection",
+        "sourceIds": [
+          "wikipedia",
+          "lbs",
+          "epo",
+          "scienceblog"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Prototypes",
+          "value": "5,127",
+          "status": "recollection",
+          "sourceIds": [
+            "wikipedia",
+            "lbs",
+            "epo",
+            "scienceblog"
+          ]
+        },
+        {
+          "label": "Failed",
+          "value": "5,126",
+          "status": "recollection",
+          "sourceIds": [
+            "wikipedia",
+            "lbs",
+            "epo",
+            "scienceblog"
+          ]
+        },
+        {
+          "label": "Years",
+          "value": "About five",
+          "status": "reported",
+          "sourceIds": [
+            "wikipedia",
+            "lbs",
+            "epo",
+            "scienceblog"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wikipedia",
+        "lbs",
+        "epo",
+        "scienceblog"
+      ]
+    },
+    {
+      "slug": "rejected",
+      "number": "04",
+      "title": "THE REJECTIONS",
+      "kind": "story",
+      "kicker": "1983–1991",
+      "headline": "Every manufacturer said no",
+      "dek": "",
+      "years": "1983–1991",
+      "sections": [
+        {
+          "paragraphs": [
+            "The cleaner worked, but every major vacuum manufacturer in Europe and the United States turned it down. The replacement-bag market was worth more than $500 million in Europe alone."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "dyson-com",
+            "epo",
+            "ara",
+            "wikipedia"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Dyson found a route through Japan, where a small company made and sold his design as the G-Force. Licence income gave him the money to set up on his own in 1991."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "dyson-com",
+            "epo",
+            "ara",
+            "wikipedia"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A working bagless vacuum cleaner.",
+        "decision": "License it to existing manufacturers.",
+        "challenge": "Every major maker in Europe and the US turned it down.",
+        "consequence": "No manufacturer would sell it in those markets.",
+        "response": "A Japanese licence (the G-Force) paid for him to set up on his own in 1991.",
+        "sourceIds": [
+          "dyson-com",
+          "epo",
+          "ara",
+          "wikipedia"
+        ]
+      },
+      "sourceIds": [
+        "dyson-com",
+        "epo",
+        "ara",
+        "wikipedia"
+      ]
+    },
+    {
+      "slug": "dc01",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1993",
+      "headline": "The fastest-selling vacuum in Britain",
+      "dek": "",
+      "years": "1993",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1993 Dyson launched the DC01 under his own name. The Dual Cyclone became the fastest-selling vacuum cleaner ever made in the UK."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "gizmodo",
+            "wikipedia"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Other major manufacturers then began selling cyclonic vacuums of their own."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "gizmodo",
+            "wikipedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "gizmodo",
+        "wikipedia"
+      ],
+      "photo": {
+        "file": "Dyson DC01. 01.jpg",
+        "alt": "A grey and yellow upright Dyson DC01 vacuum cleaner",
+        "caption": "The Dyson DC01, launched in 1993."
+      }
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Dyson came back",
+    "intro": "Dyson lost his first invention through a bad decision about ownership. He came back by owning the next one, refusing to stop iterating, and making it himself when nobody else would.",
+    "steps": [
+      {
+        "title": "He took the idea from his failure",
+        "body": "The cyclone came from the Ballbarrow factory he had lost.",
+        "sourceIds": [
+          "dyson-uk",
+          "spyscape"
+        ]
+      },
+      {
+        "title": "He tested one change at a time",
+        "body": "He built and tested about 5,127 prototypes over five years.",
+        "sourceIds": [
+          "lbs",
+          "scienceblog"
+        ]
+      },
+      {
+        "title": "He patented in his own name",
+        "body": "He filed a series of patents on the dual cyclone from 1980.",
+        "sourceIds": [
+          "wikipedia"
+        ]
+      },
+      {
+        "title": "He licensed it to survive",
+        "body": "A Japanese company sold it as the G-Force, and the income funded his own company.",
+        "sourceIds": [
+          "ara",
+          "wikipedia"
+        ]
+      },
+      {
+        "title": "He built it himself",
+        "body": "Rejected by manufacturers, he launched the DC01 under his own brand in 1993.",
+        "sourceIds": [
+          "gizmodo",
+          "wikipedia"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Own your intellectual property",
+      "body": "Assigning the Ballbarrow patent to the company cost Dyson everything.",
+      "practice": "Check who owns the patents, code and designs you create, today."
+    },
+    {
+      "title": "Incumbents resist ideas that hurt their profits",
+      "body": "Manufacturers rejected a vacuum that ended bag sales.",
+      "practice": "If a company rejects you, ask what your product would cost them."
+    },
+    {
+      "title": "License to fund the dream",
+      "body": "Japanese licence income paid for Dyson's own factory.",
+      "practice": "Look for a market where licensing your idea could fund the version you really want to build."
+    }
+  ],
+  "sources": [
+    {
+      "id": "lbs",
+      "title": "Innovation icons: Dyson",
+      "publisher": "London Business School",
+      "year": "",
+      "type": "article",
+      "url": "https://www.london.edu/faculty-and-research/lbsr/diie-innovation-icons-dyson"
+    },
+    {
+      "id": "spyscape",
+      "title": "James Dyson: The Secret Superhero Of Cyclones",
+      "publisher": "Spyscape",
+      "year": "",
+      "type": "article",
+      "url": "https://spyscape.com/article/james-dyson-the-secret-superhero-of-cyclones"
+    },
+    {
+      "id": "mail-dyson",
+      "title": "How it took me 5,126 failures before I created the ultimate vacuum cleaner",
+      "publisher": "The Scottish Mail on Sunday (via PressReader)",
+      "year": "2021",
+      "type": "article",
+      "url": "https://www.pressreader.com/uk/the-scottish-mail-on-sunday/20210815/282419877321846",
+      "author": "James Dyson"
+    },
+    {
+      "id": "dyson-uk",
+      "title": "James Dyson",
+      "publisher": "Dyson",
+      "year": "",
+      "type": "company",
+      "url": "https://www.dyson.co.uk/james-dyson"
+    },
+    {
+      "id": "dyson-com",
+      "title": "James Dyson: Enjoy failure and learn from it",
+      "publisher": "Dyson",
+      "year": "",
+      "type": "company",
+      "url": "https://www.dyson.com/james-dyson"
+    },
+    {
+      "id": "entrepreneur",
+      "title": "James Dyson created his vacuum idea while $1M in debt",
+      "publisher": "Entrepreneur",
+      "year": "2025",
+      "type": "article",
+      "url": "https://www.entrepreneur.com/business-news/james-dyson-created-his-mad-vacuum-idea-while-1m-in-debt/495139"
+    },
+    {
+      "id": "wikipedia",
+      "title": "James Dyson",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/James_Dyson"
+    },
+    {
+      "id": "epo",
+      "title": "James Dyson: The bagless vacuum cleaner",
+      "publisher": "European Patent Office",
+      "year": "",
+      "type": "archive",
+      "url": "https://new.epo.org/de/node/429598"
+    },
+    {
+      "id": "scienceblog",
+      "title": "5,127 prototypes",
+      "publisher": "ScienceBlog",
+      "year": "",
+      "type": "article",
+      "url": "https://scienceblog.com/?p=597407"
+    },
+    {
+      "id": "ara",
+      "title": "More than 5,000 prototypes: the price Dyson paid",
+      "publisher": "Ara",
+      "year": "2025",
+      "type": "article",
+      "url": "https://en.ara.cat/business/more-than-5-000-prototypes-the-price-dyson-paid-to-create-the-bagless-vacuum-cleaner_1_5595613.html"
+    },
+    {
+      "id": "gizmodo",
+      "title": "Praising Failure: James Dyson Talks Vacuum's 5,127 Prototypes",
+      "publisher": "Gizmodo",
+      "year": "",
+      "type": "article",
+      "url": "https://gizmodo.com/praising-failure-james-dyson-talks-vacuums-5-127-proto-5790556"
+    }
+  ],
+  "order": 15,
+  "wikipedia": "James Dyson"
+}

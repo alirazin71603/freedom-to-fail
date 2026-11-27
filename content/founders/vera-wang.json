@@ -1,0 +1,422 @@
+{
+  "slug": "vera-wang",
+  "name": "Vera Wang",
+  "wallName": "WANG",
+  "initials": "VW",
+  "role": "Founder of the Vera Wang fashion house",
+  "companies": [
+    "Vera Wang"
+  ],
+  "industry": "Fashion",
+  "group": "E",
+  "status": "published",
+  "descriptor": "Missed the Olympic team. Passed over for editor-in-chief of Vogue. Started her own company at 40.",
+  "lifespan": "b. 1949",
+  "portrait": {
+    "alt": "Initials of Vera Wang"
+  },
+  "failureTypes": [
+    "Missed goal",
+    "Passed over for promotion",
+    "Late start"
+  ],
+  "lessonTags": [
+    "Starting late",
+    "Finding an untapped niche",
+    "Transferable discipline"
+  ],
+  "summary": "Vera Wang trained as a competitive figure skater but failed to qualify for the 1968 US Olympic team. She turned to fashion, becoming Vogue's youngest editor and spending about 17 years there, but was passed over for editor-in-chief. After two years at Ralph Lauren, she found nothing she liked while shopping for her own wedding dress at 40, and in 1990 opened a bridal boutique in New York. It grew into a global brand.",
+  "related": [
+    "ralph-lauren",
+    "estee-lauder"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "skating",
+      "number": "01",
+      "title": "THE FIRST DREAM",
+      "kind": "story",
+      "kicker": "1950s–1968",
+      "headline": "An Olympic hopeful",
+      "dek": "",
+      "years": "1950s–1968",
+      "sections": [
+        {
+          "paragraphs": [
+            "Wang began figure skating as a child and competed in pairs at the 1968 US Figure Skating Championships, appearing in Sports Illustrated's 'Faces in the Crowd'.",
+            "She and her partner placed outside the top three and failed to qualify for the Olympics."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "britannica"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "I was devastated when I did not qualify for the Olympic team.",
+        "speaker": "Vera Wang",
+        "context": "as quoted by Wikipedia",
+        "sourceId": "wikipedia"
+      },
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "Missed goals, in her words",
+          "body": "Wang has described being devastated at not making the 1968 Olympic team, and later being passed over at Vogue, as turning points."
+        }
+      ],
+      "sourceIds": [
+        "wikipedia",
+        "britannica"
+      ]
+    },
+    {
+      "slug": "vogue",
+      "number": "02",
+      "title": "THE SECOND CAREER",
+      "kind": "story",
+      "kicker": "1970s–1987",
+      "headline": "Vogue's youngest editor",
+      "dek": "",
+      "years": "1970s–1987",
+      "sections": [
+        {
+          "paragraphs": [
+            "After studying in Paris and graduating from Sarah Lawrence, she became, at 23, the youngest editor at Vogue."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "chapin",
+            "aarp"
+          ]
+        },
+        {
+          "paragraphs": [
+            "She spent about 17 years at the magazine."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "chapin",
+            "aarp"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Age as Vogue's youngest editor",
+          "value": "23",
+          "status": "verified",
+          "sourceIds": [
+            "chapin",
+            "aarp"
+          ]
+        },
+        {
+          "label": "Years at Vogue",
+          "value": "About 17",
+          "status": "reported",
+          "sourceIds": [
+            "chapin",
+            "aarp"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "chapin",
+        "aarp"
+      ]
+    },
+    {
+      "slug": "passed-over",
+      "number": "03",
+      "title": "THE SECOND FALL",
+      "kind": "story",
+      "kicker": "1987",
+      "headline": "Not the editor-in-chief",
+      "dek": "",
+      "years": "1987",
+      "sections": [
+        {
+          "paragraphs": [
+            "Wang was passed over for editor-in-chief; the job went to Anna Wintour."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "nbc",
+            "bof"
+          ]
+        },
+        {
+          "paragraphs": [
+            "She left Vogue and in 1987 joined Ralph Lauren as a design director."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "nbc",
+            "bof"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A senior Vogue editor hoping for the top job.",
+        "decision": "Stay in line for editor-in-chief.",
+        "challenge": "The job went to someone else.",
+        "consequence": "She left Vogue.",
+        "response": "She joined Ralph Lauren and learned design from inside a company.",
+        "sourceIds": [
+          "nbc",
+          "bof"
+        ]
+      },
+      "sourceIds": [
+        "nbc",
+        "bof"
+      ]
+    },
+    {
+      "slug": "her-wedding",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1989–1990",
+      "headline": "Nothing to wear to her own wedding",
+      "dek": "",
+      "years": "1989–1990",
+      "sections": [
+        {
+          "paragraphs": [
+            "Planning her own wedding at about 40, Wang found the bridal gowns available unsatisfactory and not right for her age. She saw bridal design as an untapped niche."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "chapin",
+            "podcast",
+            "britannica-kids"
+          ]
+        },
+        {
+          "paragraphs": [
+            "She left Ralph Lauren and in 1990 opened a bridal boutique in the Carlyle Hotel in New York."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "chapin",
+            "podcast",
+            "britannica-kids"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Stay at Ralph Lauren, or start her own bridal business at about 40?",
+        "options": [
+          {
+            "label": "Stay",
+            "note": "A senior design job."
+          },
+          {
+            "label": "Open her own boutique",
+            "note": "A niche she found through her own wedding.",
+            "chosen": true
+          }
+        ],
+        "outcome": "She opened her boutique in the Carlyle Hotel in 1990.",
+        "status": "verified",
+        "sourceIds": [
+          "chapin",
+          "podcast",
+          "britannica-kids"
+        ]
+      },
+      "sourceIds": [
+        "chapin",
+        "podcast",
+        "britannica-kids"
+      ]
+    },
+    {
+      "slug": "the-brand",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1990–",
+      "headline": "From one boutique to a global brand",
+      "dek": "",
+      "years": "1990–",
+      "sections": [
+        {
+          "paragraphs": [
+            "Wang designed Nancy Kerrigan's costumes for the 1992 and 1994 Olympics, a return to her skating roots."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "yahoo",
+            "bof",
+            "tutorialspoint"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Her business grew from one bridal boutique into a fashion and lifestyle brand with boutiques in New York, London, Tokyo and Sydney."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "yahoo",
+            "bof",
+            "tutorialspoint"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "yahoo",
+        "bof",
+        "tutorialspoint"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "she",
+    "title": "How Wang came back",
+    "intro": "Wang described her life as defined by missed goals. Each miss redirected her, and by 40 she had the skills and the personal frustration to start her own business.",
+    "steps": [
+      {
+        "title": "She moved on from skating",
+        "body": "After 1968 she turned to fashion.",
+        "sourceIds": [
+          "wikipedia"
+        ]
+      },
+      {
+        "title": "She learned the industry deeply",
+        "body": "Seventeen years at Vogue and time at Ralph Lauren.",
+        "sourceIds": [
+          "aarp",
+          "bof"
+        ]
+      },
+      {
+        "title": "She took a hard look at her life",
+        "body": "Being passed over led her to rethink.",
+        "sourceIds": [
+          "chapin"
+        ]
+      },
+      {
+        "title": "She found the gap through her own need",
+        "body": "Her wedding showed bridal was underserved.",
+        "sourceIds": [
+          "chapin"
+        ]
+      },
+      {
+        "title": "She started at 40",
+        "body": "She opened her boutique in 1990.",
+        "sourceIds": [
+          "britannica-kids"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Missed goals can redirect you",
+      "body": "Wang's misses led to her company.",
+      "practice": "Write down one goal you missed and what it led to."
+    },
+    {
+      "title": "Experience is capital",
+      "body": "Years at Vogue gave Wang her expertise.",
+      "practice": "List the skills your current job gives you that a founder would need."
+    },
+    {
+      "title": "It isn't too late",
+      "body": "Wang started at 40.",
+      "practice": "Name one reason you think it's too late, and test whether it's true."
+    }
+  ],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Vera Wang",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Vera_Wang"
+    },
+    {
+      "id": "britannica",
+      "title": "Vera Wang",
+      "publisher": "Britannica",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.britannica.com/biography/Vera-Wang"
+    },
+    {
+      "id": "britannica-kids",
+      "title": "Vera Wang",
+      "publisher": "Britannica (Students)",
+      "year": "",
+      "type": "archive",
+      "url": "https://kids.britannica.com/students/article/Vera-Wang/634257"
+    },
+    {
+      "id": "chapin",
+      "title": "Vera Wang: From the ice to the runway",
+      "publisher": "The Chapin School",
+      "year": "",
+      "type": "interview",
+      "url": "https://www.chapin.edu/about/experience-chapin/chapin-stories/stories-details-page/~board/alumnae/post/vera-wang-from-the-ice-to-the-runway"
+    },
+    {
+      "id": "aarp",
+      "title": "Vera Wang on Wiser Than Me",
+      "publisher": "AARP",
+      "year": "2024",
+      "type": "interview",
+      "url": "https://www.aarp.org/entertainment/celebrities/info-2024/vera-wang-julia-louis-dreyfus-wiser-than-me-podcast.html"
+    },
+    {
+      "id": "nbc",
+      "title": "Designer Vera Wang on starting her company at 40",
+      "publisher": "CNBC (via NBC Washington)",
+      "year": "2021",
+      "type": "interview",
+      "url": "https://www.nbcwashington.com/news/business/money-report/designer-vera-wang-on-starting-her-company-at-40-i-thought-maybe-its-just-too-late-for-me/2675380/?amp=1"
+    },
+    {
+      "id": "bof",
+      "title": "First Person: Vera Wang",
+      "publisher": "The Business of Fashion",
+      "year": "",
+      "type": "interview",
+      "url": "https://www.businessoffashion.com/articles/workplace-talent/first-person-vera-wang/"
+    },
+    {
+      "id": "podcast",
+      "title": "Vera Wang's pivots",
+      "publisher": "VoxCali (podcast)",
+      "year": "",
+      "type": "article",
+      "url": "https://podcast.app/voxcali-p6141624?page=25"
+    },
+    {
+      "id": "yahoo",
+      "title": "How Vera Wang went from ice skater to top bridal designer",
+      "publisher": "Yahoo Style",
+      "year": "",
+      "type": "article",
+      "url": "https://ca.style.yahoo.com/vera-wang-went-ice-skater-144034711.html"
+    },
+    {
+      "id": "tutorialspoint",
+      "title": "Vera Wang",
+      "publisher": "Tutorialspoint",
+      "year": "",
+      "type": "article",
+      "url": "https://tutorialspoint.com/vera-wang"
+    }
+  ],
+  "order": 43,
+  "wikipedia": "Vera Wang"
+}

@@ -1,0 +1,816 @@
+{
+  "slug": "walt-disney",
+  "name": "Walt Disney",
+  "wallName": "DISNEY",
+  "initials": "WD",
+  "role": "Co-founder of The Walt Disney Company (with his brother Roy O. Disney)",
+  "companies": [
+    "Laugh-O-Gram Studio",
+    "Disney Brothers Studio",
+    "Walt Disney Productions"
+  ],
+  "industry": "Animation & entertainment",
+  "group": "B",
+  "status": "published",
+  "descriptor": "His first studio went bankrupt. Then he lost his hit character and most of his staff.",
+  "lifespan": "1901–1966",
+  "portrait": {
+    "alt": "Initials of Walt Disney"
+  },
+  "failureTypes": [
+    "Bankruptcy (company)",
+    "Lost intellectual property",
+    "Staff poached",
+    "Investor / distributor rejection",
+    "Financial crisis"
+  ],
+  "lessonTags": [
+    "Own your IP",
+    "Contracts",
+    "Betting the company",
+    "Rebuilding a team"
+  ],
+  "summary": "Walt Disney's Kansas City studio, Laugh-O-Gram, went bankrupt in 1923. Five years later, after building a hit around Oswald the Lucky Rabbit, he learned that the distributor's studio owned the character and that most of his animators had been hired away. Mickey Mouse was created in the aftermath, and Disney kept ownership of him.",
+  "researchNotes": [
+    "Walt Disney did not personally file for bankruptcy; his company Laugh-O-Gram was placed into bankruptcy. We keep that distinction.",
+    "The story that a newspaper fired him for 'lacking imagination' is widely repeated but we found no documentation of it. It is labelled disputed."
+  ],
+  "lastReviewed": "2026-11",
+  "related": [
+    "steve-jobs",
+    "colonel-sanders"
+  ],
+  "journey": [
+    {
+      "label": "Ambulance corps",
+      "years": "1918–19",
+      "kind": "job",
+      "note": "Red Cross driver in France after the armistice."
+    },
+    {
+      "label": "Laugh-O-Gram",
+      "years": "1921–1923",
+      "kind": "venture",
+      "note": "Kansas City studio; bankrupt in 1923."
+    },
+    {
+      "label": "Disney Brothers Studio",
+      "years": "1923",
+      "kind": "start",
+      "note": "Restarts in Hollywood with Roy."
+    },
+    {
+      "label": "Oswald lost",
+      "years": "1928",
+      "kind": "setback",
+      "note": "Distributor's studio owns the character."
+    },
+    {
+      "label": "Mickey Mouse",
+      "years": "1928",
+      "kind": "pivot",
+      "note": "A character Disney owns."
+    },
+    {
+      "label": "Snow White",
+      "years": "1937",
+      "kind": "success",
+      "note": "First feature-length animated film from Disney."
+    },
+    {
+      "label": "Disneyland",
+      "years": "1955",
+      "kind": "success",
+      "note": "Theme park financed partly through television."
+    }
+  ],
+  "timeline": [
+    {
+      "year": "1901",
+      "title": "Born in Chicago",
+      "detail": "Grows up partly on a farm in Marceline, Missouri, then in Kansas City.",
+      "kind": "context",
+      "status": "verified",
+      "chapter": "the-beginning",
+      "sourceIds": [
+        "gabler",
+        "shsmo"
+      ]
+    },
+    {
+      "year": "1918",
+      "title": "Red Cross ambulance driver",
+      "detail": "Too young to enlist, he joins the Red Cross and serves in France after the armistice.",
+      "kind": "context",
+      "status": "verified",
+      "chapter": "the-beginning",
+      "sourceIds": [
+        "gabler"
+      ]
+    },
+    {
+      "year": "1921",
+      "title": "Laugh-O-Gram founded",
+      "detail": "A Kansas City animation studio making short fairy-tale cartoons.",
+      "kind": "milestone",
+      "status": "verified",
+      "chapter": "laugh-o-gram",
+      "sourceIds": [
+        "gabler",
+        "susanin"
+      ]
+    },
+    {
+      "year": "1923",
+      "title": "Laugh-O-Gram goes bankrupt",
+      "detail": "A creditors' petition forces the company into bankruptcy in October 1923.",
+      "kind": "setback",
+      "status": "verified",
+      "chapter": "laugh-o-gram",
+      "sourceIds": [
+        "abi",
+        "susanin"
+      ]
+    },
+    {
+      "year": "1923",
+      "title": "Moves to Hollywood",
+      "detail": "Arrives in July; founds Disney Brothers Studio with Roy that October.",
+      "kind": "decision",
+      "status": "verified",
+      "chapter": "fresh-start",
+      "sourceIds": [
+        "shsmo",
+        "gabler"
+      ]
+    },
+    {
+      "year": "1927",
+      "title": "Oswald the Lucky Rabbit",
+      "detail": "A hit series made for Universal through distributor Charles Mintz.",
+      "kind": "milestone",
+      "status": "verified",
+      "chapter": "losing-oswald",
+      "sourceIds": [
+        "wdfm-follies"
+      ]
+    },
+    {
+      "year": "1928",
+      "title": "Loses Oswald and most of his staff",
+      "detail": "In New York, Mintz demands a lower fee. Universal owns the character, and most animators have agreed to work for Mintz.",
+      "kind": "setback",
+      "status": "verified",
+      "chapter": "losing-oswald",
+      "sourceIds": [
+        "wdfm-follies",
+        "susanin"
+      ]
+    },
+    {
+      "year": "1928",
+      "title": "Steamboat Willie",
+      "detail": "Mickey Mouse appears in a cartoon with synchronized sound, premiering in New York in November.",
+      "kind": "milestone",
+      "status": "verified",
+      "chapter": "the-mouse",
+      "sourceIds": [
+        "gabler",
+        "wdfm-galleries"
+      ]
+    },
+    {
+      "year": "1937",
+      "title": "Snow White premieres",
+      "detail": "Premiere on 21 December 1937 after costs reached nearly $1.5 million, much of it borrowed.",
+      "kind": "milestone",
+      "status": "verified",
+      "chapter": "disneys-folly",
+      "sourceIds": [
+        "history-snowwhite",
+        "sep"
+      ]
+    },
+    {
+      "year": "1940",
+      "title": "War closes markets",
+      "detail": "Pinocchio and Fantasia struggle commercially as WWII cuts off European revenue.",
+      "kind": "setback",
+      "status": "reported",
+      "chapter": "second-crisis",
+      "sourceIds": [
+        "gabler",
+        "pbs"
+      ]
+    },
+    {
+      "year": "1941",
+      "title": "Animators' strike",
+      "detail": "A bitter labour dispute at the studio.",
+      "kind": "setback",
+      "status": "verified",
+      "chapter": "second-crisis",
+      "sourceIds": [
+        "gabler",
+        "pbs"
+      ]
+    },
+    {
+      "year": "1955",
+      "title": "Disneyland opens",
+      "detail": "Opens 17 July 1955 in Anaheim, California.",
+      "kind": "milestone",
+      "status": "verified",
+      "chapter": "disneyland",
+      "sourceIds": [
+        "gabler",
+        "pbs"
+      ]
+    },
+    {
+      "year": "1966",
+      "title": "Dies at 65",
+      "detail": "Walt Disney dies on 15 December 1966.",
+      "kind": "context",
+      "status": "verified",
+      "chapter": "disneyland",
+      "sourceIds": [
+        "gabler"
+      ]
+    },
+    {
+      "year": "2006",
+      "title": "Oswald comes home",
+      "detail": "The Walt Disney Company reacquires the rights to Oswald from NBCUniversal.",
+      "kind": "context",
+      "status": "reported",
+      "chapter": "losing-oswald",
+      "sourceIds": [
+        "gabler"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "slug": "the-beginning",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1901–1921",
+      "headline": "A farm boy who wanted to draw",
+      "dek": "Disney's early years mixed hard rural work, a wartime posting and commercial art jobs in Kansas City.",
+      "years": "1901–1921",
+      "sections": [
+        {
+          "paragraphs": [
+            "Walt Disney was born in Chicago in 1901 and spent part of his childhood on a farm in Marceline, Missouri, before the family moved to Kansas City. In 1918, too young to enlist, he joined the Red Cross and drove ambulances in France after the armistice.",
+            "Back in Kansas City he worked in commercial art and met Ub Iwerks. Iwerks became the most important collaborator of his early career."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "gabler",
+            "shsmo"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "'Fired for lacking imagination'?",
+          "body": "A popular story says a newspaper editor fired Disney for having no good ideas. We could not find a contemporary record or a reliable biography that documents it. We leave it out of the narrative."
+        }
+      ],
+      "showJourney": true,
+      "sourceIds": [
+        "gabler",
+        "shsmo"
+      ],
+      "photo": {
+        "file": "Walt Disney Birthplace Exterior Hermosa Chicago Illinois.jpg",
+        "alt": "A small two-storey house in Chicago",
+        "caption": "The house in Chicago's Hermosa neighbourhood where Walt Disney was born in 1901."
+      }
+    },
+    {
+      "slug": "laugh-o-gram",
+      "number": "02",
+      "title": "THE FIRST FAILURE",
+      "kind": "story",
+      "kicker": "1921–1923",
+      "headline": "His first studio went bankrupt",
+      "dek": "Laugh-O-Gram had talent and ambition. It did not have a business model that brought in cash.",
+      "years": "1921–1923",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1921 Disney started Laugh-O-Gram, a Kansas City studio making short cartoons based on fairy tales. It hired young artists, including Iwerks. Revenue did not keep up with costs, and the studio could not collect enough from its distribution deal.",
+            "Its last major project, Alice's Wonderland, mixed a live-action girl with animation. It was finished too late to save the company. In October 1923 a creditors' petition forced Laugh-O-Gram into bankruptcy."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "susanin",
+            "abi",
+            "gabler"
+          ]
+        },
+        {
+          "heading": "A precise detail",
+          "paragraphs": [
+            "Many sites say 'Walt Disney went bankrupt.' A law-journal review of the court records notes that it was the company, not Walt personally, that entered bankruptcy. The difference matters: the business failed, and the founder was free to start again."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "abi"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A young studio full of talent, with little working capital.",
+        "decision": "Produce cartoons before securing reliable payment.",
+        "challenge": "Cash did not come in fast enough to cover costs.",
+        "consequence": "Laugh-O-Gram is forced into bankruptcy in October 1923.",
+        "response": "Disney takes the Alice pilot to Hollywood and starts over.",
+        "sourceIds": [
+          "susanin",
+          "abi"
+        ]
+      },
+      "sourceIds": [
+        "susanin",
+        "abi",
+        "gabler"
+      ],
+      "photo": {
+        "file": "Laugh-O-Gram Studio 2004.jpg",
+        "alt": "A brick commercial building on a Kansas City street corner",
+        "caption": "The Kansas City building that housed Laugh-O-Gram, photographed in 2004."
+      }
+    },
+    {
+      "slug": "fresh-start",
+      "number": "03",
+      "title": "THE FRESH START",
+      "kind": "story",
+      "kicker": "1923–1927",
+      "headline": "Starting again, 1,600 miles away",
+      "dek": "Disney moved to Los Angeles with little money and the unfinished Alice pilot.",
+      "years": "1923–1927",
+      "sections": [
+        {
+          "paragraphs": [
+            "Disney left Kansas City in July 1923 and joined his brother Roy in Los Angeles. In October they founded the Disney Brothers Cartoon Studio. A distribution deal for the Alice Comedies, built on the pilot from Laugh-O-Gram, gave them their first steady income.",
+            "Iwerks moved west to join them. The studio grew and built a new home on Hyperion Avenue."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "shsmo",
+            "gabler"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "What carried over",
+          "body": "The bankrupt studio left Disney one usable asset, the Alice pilot, and one key person, Iwerks. The restart was built on both."
+        }
+      ],
+      "sourceIds": [
+        "shsmo",
+        "gabler"
+      ]
+    },
+    {
+      "slug": "losing-oswald",
+      "number": "04",
+      "title": "THE LOWEST POINT",
+      "kind": "story",
+      "kicker": "1927–1928",
+      "headline": "He created a hit, and the contract gave it to someone else",
+      "dek": "In one trip to New York, Disney learned that he did not own his most popular character and that most of his staff were leaving.",
+      "years": "1927–1928",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1927 Disney's studio began making Oswald the Lucky Rabbit cartoons for Universal, through distributor Charles Mintz. The series was popular. As the contract neared renewal, Disney asked Mintz for a modest raise to cover rising costs.",
+            "According to the Walt Disney Family Museum, Mintz refused and demanded a pay cut instead. Universal owned Oswald, and many of Disney's animators had already agreed to keep making the cartoons for Mintz. Disney refused the terms. He lost the character and most of the team. Ub Iwerks stayed."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wdfm-follies",
+            "susanin"
+          ]
+        },
+        {
+          "heading": "Postscript",
+          "paragraphs": [
+            "Oswald returned to Disney's company in 2006, when it reacquired the rights from NBCUniversal, 78 years after Walt lost them."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "gabler"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A hit series, produced under someone else's contract.",
+        "decision": "Create the character under terms that gave the studio no ownership.",
+        "challenge": "The distributor had the rights and had hired the team.",
+        "consequence": "Disney loses Oswald and most of his animators in 1928.",
+        "response": "Creates a new character, Mickey Mouse, and keeps the rights.",
+        "sourceIds": [
+          "wdfm-follies",
+          "susanin"
+        ]
+      },
+      "decision": {
+        "question": "Accept a pay cut to keep making Oswald, or walk away?",
+        "options": [
+          {
+            "label": "Accept Mintz's lower fee",
+            "note": "Keeps the work, but he would never own it."
+          },
+          {
+            "label": "Refuse and start over",
+            "note": "Loses the hit and most staff.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Within months the studio produced Mickey Mouse cartoons that Disney controlled.",
+        "status": "verified",
+        "sourceIds": [
+          "wdfm-follies",
+          "susanin"
+        ]
+      },
+      "sourceIds": [
+        "wdfm-follies",
+        "susanin",
+        "gabler"
+      ]
+    },
+    {
+      "slug": "the-mouse",
+      "number": "05",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1928",
+      "headline": "A new character, and sound before the competition",
+      "dek": "Mickey Mouse was a recovery plan, not a stroke of luck. Owning him, and adding synchronized sound, changed the studio's position.",
+      "years": "1928",
+      "sections": [
+        {
+          "paragraphs": [
+            "On the train home from New York, Disney began working on a mouse character. The Walt Disney Family Museum notes that his wife Lillian talked him out of the name Mortimer and into Mickey. Iwerks did much of the early animation.",
+            "The first Mickey cartoons failed to win a distributor. Disney then made Steamboat Willie with synchronized sound, which was still new in cartoons. It premiered in New York in November 1928 and was a success."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wdfm-galleries",
+            "gabler"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wdfm-galleries",
+        "gabler"
+      ]
+    },
+    {
+      "slug": "disneys-folly",
+      "number": "06",
+      "title": "THE BIG BET",
+      "kind": "story",
+      "kicker": "1934–1937",
+      "headline": "The industry called it 'Disney's Folly'",
+      "dek": "Disney put the studio's future into a feature-length animated film. Costs rose far past the plan.",
+      "years": "1934–1937",
+      "sections": [
+        {
+          "paragraphs": [
+            "Snow White and the Seven Dwarfs was budgeted at a few hundred thousand dollars. It ended up costing nearly $1.5 million, a huge sum in the Depression. Much of that was borrowed.",
+            "To secure more money, Disney showed an unfinished cut to a Bank of America executive, who approved the loan. The film premiered on 21 December 1937. It earned more than $8 million on its first release."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "history-snowwhite",
+            "sep",
+            "ebsco"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Final cost",
+          "value": "~$1.5 million",
+          "status": "verified",
+          "sourceIds": [
+            "history-snowwhite",
+            "ebsco"
+          ]
+        },
+        {
+          "label": "Premiere",
+          "value": "21 Dec 1937",
+          "status": "verified",
+          "sourceIds": [
+            "history-snowwhite"
+          ]
+        },
+        {
+          "label": "Initial release gross",
+          "value": "$8M+",
+          "status": "reported",
+          "sourceIds": [
+            "ebsco"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Stay with profitable shorts or bet on a feature?",
+        "options": [
+          {
+            "label": "Keep making shorts",
+            "note": "Lower risk, smaller ceiling."
+          },
+          {
+            "label": "Borrow to finish a feature",
+            "note": "Could sink the studio.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Snow White's success funded the studio's expansion.",
+        "status": "verified",
+        "sourceIds": [
+          "history-snowwhite",
+          "sep"
+        ]
+      },
+      "sourceIds": [
+        "history-snowwhite",
+        "sep",
+        "ebsco"
+      ],
+      "photo": {
+        "file": "Carthay Circle Theater Los Angeles 1937.jpg",
+        "alt": "The Carthay Circle Theatre in Los Angeles",
+        "caption": "The Carthay Circle Theatre in Los Angeles in 1937. Snow White premiered here on 21 December that year."
+      }
+    },
+    {
+      "slug": "second-crisis",
+      "number": "07",
+      "title": "THE SECOND CRISIS",
+      "kind": "story",
+      "kicker": "1940–1945",
+      "headline": "Success did not make the studio safe",
+      "dek": "Within three years of Snow White, war, expensive films and a strike put the studio back under pressure.",
+      "years": "1940–1945",
+      "sections": [
+        {
+          "paragraphs": [
+            "Pinocchio and Fantasia (both 1940) were ambitious and expensive. With Europe at war, a large part of the overseas market disappeared, and neither film earned back its cost on first release. In 1941 the studio's animators went on strike, a bitter dispute that damaged relationships inside the company.",
+            "During the war the studio survived largely on training and government films."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "gabler",
+            "pbs"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "honesty",
+          "title": "Comebacks are not permanent",
+          "body": "Disney's breakthrough was followed by another crisis within three years. Many 'comeback' stories end at the high point. This one doesn't."
+        }
+      ],
+      "sourceIds": [
+        "gabler",
+        "pbs"
+      ],
+      "photo": {
+        "file": "Screen Cartoonist's Guild strike at Disney.jpg",
+        "alt": "Striking artists with placards outside the Disney studio",
+        "caption": "Striking artists at Walt Disney Productions, 29 May 1941 (Los Angeles Times photograph)."
+      }
+    },
+    {
+      "slug": "disneyland",
+      "number": "08",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1954–1966",
+      "headline": "Television paid for a theme park",
+      "dek": "Disney used the new medium of TV to promote and help finance Disneyland.",
+      "years": "1954–1966",
+      "sections": [
+        {
+          "paragraphs": [
+            "Disney partnered with the ABC network on a weekly television programme that promoted the park and helped fund it. Disneyland opened in Anaheim, California, on 17 July 1955. The opening day was troubled by crowds and breakdowns. The park itself became the model for a new kind of entertainment business.",
+            "Walt Disney died on 15 December 1966."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "gabler",
+            "pbs"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "gabler",
+        "pbs"
+      ],
+      "photo": {
+        "file": "WaltDisneyplansDisneylandDec1954.jpg",
+        "alt": "Walt Disney pointing at a large map of Disneyland for a group of officials",
+        "caption": "Walt Disney shows Disneyland plans to Orange County officials, December 1954."
+      }
+    },
+    {
+      "slug": "the-lessons",
+      "number": "09",
+      "title": "THE LESSONS",
+      "kind": "lessons",
+      "kicker": "What to take from it",
+      "headline": "What losing Oswald teaches",
+      "dek": "Practical rules from a founder who lost the rights to his own work.",
+      "sourceIds": [],
+      "sections": []
+    },
+    {
+      "slug": "sources",
+      "number": "10",
+      "title": "SOURCES",
+      "kind": "sources",
+      "kicker": "Research",
+      "headline": "Sources & further reading",
+      "dek": "Where each claim comes from, and how confident we are in it.",
+      "sourceIds": [],
+      "sections": []
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Read who owns what before the work becomes valuable",
+      "body": "Oswald was a hit and belonged to Universal. Disney's leverage disappeared the moment that mattered.",
+      "practice": "For every contract, ask: if this succeeds, who owns the asset, and who can replace me?"
+    },
+    {
+      "title": "Your team's loyalty is part of your balance sheet",
+      "body": "Mintz could threaten Disney because the animators had already agreed to work for him.",
+      "practice": "Know which people the business can't run without, and whether their incentives are tied to yours."
+    },
+    {
+      "title": "A failed company still leaves assets",
+      "body": "From Laugh-O-Gram he kept the Alice pilot and Ub Iwerks.",
+      "practice": "After a failure, list what still has value: work, relationships, skills. Restart from those."
+    },
+    {
+      "title": "A big bet needs a way to show progress",
+      "body": "Disney secured Snow White's financing by showing an unfinished cut to the bank.",
+      "practice": "When you need funding for a large project, show working progress, not only a plan."
+    },
+    {
+      "title": "Build buffers after a win",
+      "body": "Three years after Snow White, the studio was in trouble again.",
+      "practice": "Treat the first big success as a chance to reduce risk, not just to scale."
+    }
+  ],
+  "sources": [
+    {
+      "id": "gabler",
+      "title": "Walt Disney: The Triumph of the American Imagination",
+      "author": "Neal Gabler",
+      "publisher": "Knopf",
+      "year": "2006",
+      "type": "book",
+      "note": "Comprehensive biography with archive access. Main source for later decades."
+    },
+    {
+      "id": "susanin",
+      "title": "Walt Before Mickey: Disney's Early Years, 1919–1928",
+      "author": "Timothy S. Susanin",
+      "publisher": "University Press of Mississippi",
+      "year": "2011",
+      "type": "book",
+      "note": "Detailed account of Laugh-O-Gram and the Oswald dispute."
+    },
+    {
+      "id": "wdfm-follies",
+      "title": "Mickey's Follies: Walt's Distribution Deals, Defeats, and Decisions",
+      "publisher": "The Walt Disney Family Museum",
+      "type": "archive",
+      "url": "https://www.waltdisney.org/blog/mickeys-follies-walts-distribution-deals-defeats-and-decisions",
+      "note": "Oswald, Mintz, and the 1928 negotiation."
+    },
+    {
+      "id": "wdfm-galleries",
+      "title": "Museum galleries timeline",
+      "publisher": "The Walt Disney Family Museum",
+      "type": "archive",
+      "url": "https://www.waltdisney.org/sites/default/files/galleries/galleries.html",
+      "note": "The Mortimer/Mickey naming and the train ride."
+    },
+    {
+      "id": "abi",
+      "title": "Walt Disney Never Filed Bankruptcy",
+      "author": "Robert DeMarco",
+      "publisher": "ABI Journal (American Bankruptcy Institute)",
+      "type": "article",
+      "url": "https://www.abi.org/feed-item/walt-disney-never-filed-bankruptcy",
+      "note": "Court-record detail: the creditors' petition against Laugh-O-Gram, October 1923."
+    },
+    {
+      "id": "shsmo",
+      "title": "Walt Disney — Historic Missourians",
+      "publisher": "State Historical Society of Missouri",
+      "type": "archive",
+      "url": "https://historicmissourians.shsmo.org/walt-disney/",
+      "note": "Missouri years and the move to Hollywood."
+    },
+    {
+      "id": "history-snowwhite",
+      "title": "Disney releases Snow White and the Seven Dwarfs",
+      "publisher": "History.com",
+      "type": "article",
+      "url": "https://www.history.com/this-day-in-history/disney-releases-snow-white-and-the-seven-dwarfs",
+      "note": "Premiere date and borrowed financing."
+    },
+    {
+      "id": "sep",
+      "title": "Looking Back: Snow White's Premiere",
+      "publisher": "The Saturday Evening Post",
+      "year": "2012",
+      "type": "article",
+      "url": "https://www.saturdayeveningpost.com/2012/12/snow-white/",
+      "note": "The Bank of America rough-cut screening."
+    },
+    {
+      "id": "ebsco",
+      "title": "Disney Releases Snow White and the Seven Dwarfs",
+      "publisher": "EBSCO Research Starters",
+      "type": "article",
+      "url": "https://www.ebsco.com/research-starters/film/disney-releases-snow-white-and-seven-dwarfs",
+      "note": "Cost and initial gross."
+    },
+    {
+      "id": "pbs",
+      "title": "Walt Disney (American Experience)",
+      "publisher": "PBS",
+      "year": "2015",
+      "type": "documentary",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/walt-disneys-empire",
+      "note": "Documentary and companion features on the studio's crises and Disneyland."
+    }
+  ],
+  "order": 3,
+  "wikipedia": "Walt Disney",
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Disney came back",
+    "intro": "Disney failed twice before Mickey Mouse: once when his studio went bankrupt, and again when he lost his hit character. Each time he restarted from what he still had, and the second time he changed the terms.",
+    "steps": [
+      {
+        "title": "He kept what still had value",
+        "body": "From the bankrupt Laugh-O-Gram studio he kept two things: the unfinished Alice pilot and his collaborator Ub Iwerks.",
+        "sourceIds": [
+          "susanin",
+          "abi"
+        ]
+      },
+      {
+        "title": "He restarted where the industry was",
+        "body": "In 1923 he moved to Hollywood, founded a studio with his brother Roy, and turned the Alice pilot into a series that paid steadily.",
+        "sourceIds": [
+          "shsmo",
+          "gabler"
+        ]
+      },
+      {
+        "title": "He walked away from a bad deal",
+        "body": "When his distributor demanded a pay cut for Oswald, a character Disney did not own, he refused, even though it cost him the series and most of his staff.",
+        "sourceIds": [
+          "wdfm-follies"
+        ]
+      },
+      {
+        "title": "He made sure he owned the next one",
+        "body": "Within months the studio created Mickey Mouse, and this time Disney kept the rights. Synchronized sound in Steamboat Willie (1928) made it stand out.",
+        "sourceIds": [
+          "wdfm-galleries",
+          "gabler"
+        ]
+      },
+      {
+        "title": "He financed the big bet by showing progress",
+        "body": "Snow White ran far over budget. Disney won more bank financing by showing an unfinished cut, and the film's success paid for the studio's future.",
+        "sourceIds": [
+          "sep",
+          "history-snowwhite"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,457 @@
+{
+  "slug": "ralph-lauren",
+  "name": "Ralph Lauren",
+  "wallName": "LAUREN",
+  "initials": "RL",
+  "role": "Founder of Ralph Lauren Corporation",
+  "companies": [
+    "Polo",
+    "Ralph Lauren Corporation"
+  ],
+  "industry": "Fashion",
+  "group": "E",
+  "status": "published",
+  "descriptor": "\"The world is not ready for Ralph Lauren,\" his boss said. Five years later his company nearly went bankrupt.",
+  "lifespan": "b. 1939",
+  "portrait": {
+    "alt": "Initials of Ralph Lauren"
+  },
+  "failureTypes": [
+    "Rejected by employer",
+    "Near bankruptcy",
+    "Over-expansion"
+  ],
+  "lessonTags": [
+    "Trusting your taste",
+    "Bringing in an operator",
+    "Licensing"
+  ],
+  "summary": "Ralph Lauren, a tie salesman with no design training, wanted to make wide ties in an era of narrow ones. His employer refused. Lauren found a backer, launched Polo ties in 1967, and the next year started his own company with a $50,000 loan from clothier Norman Hilton. Growth outran management, and by 1972 Polo was close to collapse. Lauren put in his entire $100,000 savings, brought in Peter Strom as partner, and shifted toward licensing his name.",
+  "related": [
+    "vera-wang",
+    "daymond-john"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "not-ready",
+      "number": "01",
+      "title": "THE REJECTION",
+      "kind": "story",
+      "kicker": "1967",
+      "headline": "\"The world is not ready for Ralph Lauren\"",
+      "dek": "",
+      "years": "1967",
+      "sections": [
+        {
+          "paragraphs": [
+            "Working for tie maker A. Rivetz & Co., Lauren wanted to design wide ties in new fabrics, at a time when ties were about two and a half inches wide.",
+            "His boss replied that there was no such thing as a designer in that business: 'The world is not ready for Ralph Lauren.' Lauren left."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "tuck",
+            "encyclopedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "tuck",
+        "encyclopedia"
+      ]
+    },
+    {
+      "slug": "polo",
+      "number": "02",
+      "title": "THE START",
+      "kind": "story",
+      "kicker": "1967–1968",
+      "headline": "A drawer full of ties",
+      "dek": "",
+      "years": "1967–1968",
+      "sections": [
+        {
+          "paragraphs": [
+            "Ned Brower, president of tie maker Beau Brummell, gave him a small office in the Empire State Building and let him launch his own line. His brother Jerry suggested the name Polo. Lauren kept the ties in a drawer.",
+            "His ties were about four inches wide and priced well above standard ties. The next year he started his own company, Polo Fashions, with $50,000 from Norman Hilton."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "ebsco-polo",
+            "time-6",
+            "encyclopedia-2"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Keep selling standard ties for Rivetz, or make the wide ties himself?",
+        "options": [
+          {
+            "label": "Stay at Rivetz",
+            "note": "Steady sales job."
+          },
+          {
+            "label": "Launch Polo ties",
+            "note": "A design idea his boss rejected.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Stores loved the ties and he expanded into a menswear line.",
+        "status": "verified",
+        "sourceIds": [
+          "ebsco-polo",
+          "time-6",
+          "encyclopedia-2"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Tie width",
+          "value": "About 4 inches",
+          "status": "reported",
+          "sourceIds": [
+            "ebsco-polo",
+            "time-6",
+            "encyclopedia-2"
+          ]
+        },
+        {
+          "label": "Name suggested by",
+          "value": "His brother Jerry",
+          "status": "reported",
+          "sourceIds": [
+            "ebsco-polo",
+            "time-6",
+            "encyclopedia-2"
+          ]
+        },
+        {
+          "label": "Loan from Norman Hilton",
+          "value": "$50,000",
+          "status": "verified",
+          "sourceIds": [
+            "ebsco-polo",
+            "time-6",
+            "encyclopedia-2"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "ebsco-polo",
+        "time-6",
+        "encyclopedia-2"
+      ]
+    },
+    {
+      "slug": "growth",
+      "number": "03",
+      "title": "THE GROWTH",
+      "kind": "story",
+      "kicker": "1968–1971",
+      "headline": "Ties, then a whole menswear line",
+      "dek": "",
+      "years": "1968–1971",
+      "sections": [
+        {
+          "paragraphs": [
+            "Stores loved the ties and asked what else he could do. Lauren expanded into wide-collar shirts and wide-lapel suits, and the company designed, manufactured and distributed its whole collection."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "ralph-lauren",
+            "time-6",
+            "squarespace"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "I'd wanted a wide tie, so I made it.",
+        "speaker": "Ralph Lauren",
+        "context": "on Ralph Lauren's own site",
+        "sourceId": "ralph-lauren"
+      },
+      "sourceIds": [
+        "ralph-lauren",
+        "time-6",
+        "squarespace"
+      ]
+    },
+    {
+      "slug": "1972",
+      "number": "04",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "1972",
+      "headline": "Near-fatal growing pains",
+      "dek": "",
+      "years": "1972",
+      "sections": [
+        {
+          "paragraphs": [
+            "By 1972, overextended and badly managed, Polo was close to collapse."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "time-9",
+            "founder-profiles",
+            "icon"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "Taste versus management",
+          "body": "Polo's designs sold well. It nearly failed on management: it was overextended and badly run, which is why a partner was brought in to run the business."
+        }
+      ],
+      "breakdown": {
+        "situation": "A fast-growing menswear company.",
+        "decision": "Design, manufacture and distribute everything itself.",
+        "challenge": "It was overextended and badly managed.",
+        "consequence": "By 1972 Polo was close to collapse.",
+        "response": "Lauren put in his savings and brought in Peter Strom.",
+        "sourceIds": [
+          "time-9",
+          "founder-profiles",
+          "icon"
+        ]
+      },
+      "sourceIds": [
+        "time-9",
+        "founder-profiles",
+        "icon"
+      ]
+    },
+    {
+      "slug": "strom",
+      "number": "05",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1972–",
+      "headline": "His savings, and a partner",
+      "dek": "",
+      "years": "1972–",
+      "sections": [
+        {
+          "paragraphs": [
+            "To save the company, Lauren put his entire $100,000 savings into it and offered Peter Strom, a manager at Norman Hilton, a share to join him. Lauren kept 90% and Strom took 10%."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "time-9",
+            "encyclopedia",
+            "fundinguniverse",
+            "founder-profiles"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Strom insisted that stores carry the whole line, including the $350 Polo suit, which eliminated two-thirds of their accounts. The company also moved from owning factories toward licensing the Lauren name."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "time-9",
+            "encyclopedia",
+            "fundinguniverse",
+            "founder-profiles"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Lauren's savings put in",
+          "value": "$100,000",
+          "status": "verified",
+          "sourceIds": [
+            "time-9",
+            "encyclopedia",
+            "fundinguniverse",
+            "founder-profiles"
+          ]
+        },
+        {
+          "label": "Ownership after Strom joined",
+          "value": "Lauren 90%, Strom 10%",
+          "status": "reported",
+          "sourceIds": [
+            "time-9",
+            "encyclopedia",
+            "fundinguniverse",
+            "founder-profiles"
+          ]
+        },
+        {
+          "label": "Accounts dropped",
+          "value": "About two-thirds",
+          "status": "reported",
+          "sourceIds": [
+            "time-9",
+            "encyclopedia",
+            "fundinguniverse",
+            "founder-profiles"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "time-9",
+        "encyclopedia",
+        "fundinguniverse",
+        "founder-profiles"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Lauren came back",
+    "intro": "Lauren's taste built the brand, but his company nearly failed on management. He came back by betting his own money and bringing in someone to run the business.",
+    "steps": [
+      {
+        "title": "He left when his idea was refused",
+        "body": "He quit Rivetz to make wide ties elsewhere.",
+        "sourceIds": [
+          "tuck"
+        ]
+      },
+      {
+        "title": "He found a backer who'd take a chance",
+        "body": "Beau Brummell and then Norman Hilton funded him.",
+        "sourceIds": [
+          "ebsco-polo",
+          "encyclopedia-2"
+        ]
+      },
+      {
+        "title": "He put in everything he had",
+        "body": "His $100,000 savings went into the company in 1972.",
+        "sourceIds": [
+          "time-9"
+        ]
+      },
+      {
+        "title": "He brought in an operator",
+        "body": "Peter Strom joined as partner.",
+        "sourceIds": [
+          "encyclopedia"
+        ]
+      },
+      {
+        "title": "He protected the brand and licensed it",
+        "body": "Full-line stores and licensing let it grow.",
+        "sourceIds": [
+          "fundinguniverse",
+          "founder-profiles"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Taste is not management",
+      "body": "Polo's design was strong but its operations weren't.",
+      "practice": "Name the part of your business you're weakest at, and who could run it."
+    },
+    {
+      "title": "Protect how your brand is sold",
+      "body": "Strom dropped stores that wouldn't carry the full line.",
+      "practice": "Decide where you won't let your product be sold."
+    },
+    {
+      "title": "Licensing can fund growth",
+      "body": "Licensing let Polo grow without owning factories.",
+      "practice": "Ask what you could license instead of producing yourself."
+    }
+  ],
+  "sources": [
+    {
+      "id": "tuck",
+      "title": "Ralph Lauren: Superboss (case study)",
+      "publisher": "Tuck School of Business, Dartmouth",
+      "year": "",
+      "type": "archive",
+      "url": "https://faculty.tuck.dartmouth.edu/images/uploads/faculty/sydney-finkelstein/ralph_lauren_case_study.pdf"
+    },
+    {
+      "id": "encyclopedia",
+      "title": "Polo/Ralph Lauren Corporation",
+      "publisher": "Encyclopedia.com",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.encyclopedia.com/social-sciences-and-law/economics-business-and-labor/businesses-and-occupations/poloralph-lauren-corp"
+    },
+    {
+      "id": "encyclopedia-2",
+      "title": "Polo/Ralph Lauren Corporation (company history)",
+      "publisher": "Encyclopedia.com",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/poloralph-lauren-corporation-0"
+    },
+    {
+      "id": "ebsco-polo",
+      "title": "Lauren Creates the Polo Clothing Line",
+      "publisher": "EBSCO Research Starters",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.ebsco.com/research-starters/history/lauren-creates-polo-clothing-line"
+    },
+    {
+      "id": "time-6",
+      "title": "Selling a Dream of Elegance and the Good Life",
+      "publisher": "TIME",
+      "year": "1986",
+      "type": "article",
+      "url": "https://content.time.com/time/subscriber/article/0,33009,962179-6,00.html"
+    },
+    {
+      "id": "time-9",
+      "title": "Selling a Dream of Elegance and the Good Life (continued)",
+      "publisher": "TIME",
+      "year": "1986",
+      "type": "article",
+      "url": "https://content.time.com/time/subscriber/article/0,33009,962179-9,00.html"
+    },
+    {
+      "id": "ralph-lauren",
+      "title": "A Bronx Tale",
+      "publisher": "Ralph Lauren",
+      "year": "",
+      "type": "company",
+      "url": "https://www.ralphlauren.com/a-bronx-tale/ralph-lauren-bronx-tale.html"
+    },
+    {
+      "id": "squarespace",
+      "title": "Ralph Lauren: American Classic",
+      "publisher": "Ashley Davidson",
+      "year": "",
+      "type": "article",
+      "url": "https://ashley-davidson-o2fl.squarespace.com/blog/ralph-lauren-american-classic"
+    },
+    {
+      "id": "founder-profiles",
+      "title": "Ralph Lauren",
+      "publisher": "Founder Profiles",
+      "year": "",
+      "type": "article",
+      "url": "https://founder-profiles.vercel.app/ralph-lauren"
+    },
+    {
+      "id": "icon",
+      "title": "A history of American sportswear: Ralph Lauren",
+      "publisher": "Icon",
+      "year": "",
+      "type": "article",
+      "url": "https://icon.ink/articles/a-history-of-american-sportswear-ralph-lauren"
+    },
+    {
+      "id": "fundinguniverse",
+      "title": "Polo/Ralph Lauren Corporation History",
+      "publisher": "FundingUniverse",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.fundinguniverse.com/company-histories/polo-ralph-lauren-corporation-history/"
+    }
+  ],
+  "order": 44,
+  "wikipedia": "Ralph Lauren"
+}

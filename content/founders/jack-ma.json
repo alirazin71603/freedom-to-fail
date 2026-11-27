@@ -1,0 +1,771 @@
+{
+  "slug": "jack-ma",
+  "name": "Jack Ma",
+  "wallName": "JACK MA",
+  "initials": "JM",
+  "role": "Co-founder of Alibaba Group (one of 18 founders)",
+  "companies": [
+    "Hope Translation Agency",
+    "China Pages",
+    "Alibaba Group",
+    "Ant Group"
+  ],
+  "industry": "E-commerce & fintech",
+  "group": "A",
+  "status": "published",
+  "descriptor": "Failed the college entrance exam twice. His first internet company slipped from his control.",
+  "lifespan": "b. 1964",
+  "portrait": {
+    "alt": "Initials of Jack Ma"
+  },
+  "failureTypes": [
+    "Rejection",
+    "Exam failure",
+    "Lost control of company",
+    "Market crash",
+    "Regulatory setback"
+  ],
+  "lessonTags": [
+    "Surviving a downturn",
+    "Competing with a giant",
+    "Co-founder teams",
+    "Regulatory risk"
+  ],
+  "summary": "Jack Ma was an English teacher in Hangzhou who failed the national college entrance exam twice. His first internet business, China Pages, was squeezed by a state-backed competitor. Alibaba, started in 1999 by 18 people in his apartment, survived the dot-com crash and later held off eBay in China. In 2020 his fintech company's record IPO was halted by regulators.",
+  "researchNotes": [
+    "The famous rejections (the KFC job, Harvard 'ten times') come from Ma's own retellings. We label them as recollection and do not treat the counts as verified.",
+    "His story does not end with a clean comeback: the 2020 halt of Ant Group's IPO is part of the record."
+  ],
+  "lastReviewed": "2026-11",
+  "related": [
+    "steve-jobs",
+    "sara-blakely"
+  ],
+  "journey": [
+    {
+      "label": "English lecturer",
+      "years": "1988–1995",
+      "kind": "job",
+      "note": "Hangzhou."
+    },
+    {
+      "label": "Hope Translation",
+      "years": "1994",
+      "kind": "venture",
+      "note": "Translation agency."
+    },
+    {
+      "label": "China Pages",
+      "years": "1995–1997",
+      "kind": "venture",
+      "note": "Online business directory."
+    },
+    {
+      "label": "Squeezed out",
+      "years": "1997",
+      "kind": "setback",
+      "note": "Leaves after a forced joint venture."
+    },
+    {
+      "label": "Government e-commerce job",
+      "years": "1997–1999",
+      "kind": "job",
+      "note": "Beijing, trade ministry project."
+    },
+    {
+      "label": "Alibaba",
+      "years": "1999–",
+      "kind": "pivot",
+      "note": "B2B marketplace for small exporters."
+    },
+    {
+      "label": "IPO",
+      "years": "2014",
+      "kind": "success",
+      "note": "Record $25B listing."
+    },
+    {
+      "label": "Ant halted",
+      "years": "2020",
+      "kind": "setback",
+      "note": "IPO suspended by regulators."
+    }
+  ],
+  "timeline": [
+    {
+      "year": "1964",
+      "title": "Born in Hangzhou",
+      "detail": "Born Ma Yun on 10 September 1964.",
+      "kind": "context",
+      "status": "verified",
+      "chapter": "the-beginning",
+      "sourceIds": [
+        "clark"
+      ]
+    },
+    {
+      "year": "1982–84",
+      "title": "Fails the gaokao twice",
+      "detail": "Admitted to Hangzhou Teachers College on his third attempt.",
+      "kind": "setback",
+      "status": "reported",
+      "chapter": "the-rejections",
+      "sourceIds": [
+        "clark",
+        "entrepreneur-ma"
+      ]
+    },
+    {
+      "year": "1988",
+      "title": "Graduates; becomes an English lecturer",
+      "detail": "Teaches English in Hangzhou.",
+      "kind": "context",
+      "status": "verified",
+      "chapter": "the-beginning",
+      "sourceIds": [
+        "clark"
+      ]
+    },
+    {
+      "year": "1994",
+      "title": "Starts a translation agency",
+      "detail": "His first business.",
+      "kind": "milestone",
+      "status": "reported",
+      "chapter": "china-pages",
+      "sourceIds": [
+        "clark"
+      ]
+    },
+    {
+      "year": "1995",
+      "title": "First sees the internet; launches China Pages",
+      "detail": "After a US trip, opens China Pages with partner He Yibing in April 1995.",
+      "kind": "decision",
+      "status": "reported",
+      "chapter": "china-pages",
+      "sourceIds": [
+        "clark",
+        "erisman"
+      ]
+    },
+    {
+      "year": "1997",
+      "title": "Leaves China Pages",
+      "detail": "Competition from a state-owned telecom leads to a joint venture he does not control; he leaves.",
+      "kind": "setback",
+      "status": "reported",
+      "chapter": "losing-china-pages",
+      "sourceIds": [
+        "clark"
+      ]
+    },
+    {
+      "year": "1999",
+      "title": "Alibaba founded",
+      "detail": "18 founders pool about 500,000 yuan (roughly $60,000) in Ma's Hangzhou apartment.",
+      "kind": "milestone",
+      "status": "verified",
+      "chapter": "eighteen-founders",
+      "sourceIds": [
+        "clark",
+        "fortune-ipo"
+      ]
+    },
+    {
+      "year": "1999–2000",
+      "title": "First venture funding",
+      "detail": "About $25M in two rounds, led by Goldman Sachs and then SoftBank.",
+      "kind": "milestone",
+      "status": "reported",
+      "chapter": "eighteen-founders",
+      "sourceIds": [
+        "clark"
+      ]
+    },
+    {
+      "year": "2001",
+      "title": "Dot-com crash",
+      "detail": "Alibaba cuts costs and staff and pulls back from overseas expansion.",
+      "kind": "setback",
+      "status": "reported",
+      "chapter": "surviving-the-crash",
+      "sourceIds": [
+        "clark",
+        "erisman"
+      ]
+    },
+    {
+      "year": "2003",
+      "title": "Taobao launched",
+      "detail": "A consumer marketplace built to compete with eBay's China business.",
+      "kind": "decision",
+      "status": "verified",
+      "chapter": "surviving-the-crash",
+      "sourceIds": [
+        "clark",
+        "erisman"
+      ]
+    },
+    {
+      "year": "2014",
+      "title": "Record IPO",
+      "detail": "Lists on the NYSE on 19 September; the offering reaches about $25B.",
+      "kind": "milestone",
+      "status": "verified",
+      "chapter": "the-breakthrough",
+      "sourceIds": [
+        "fortune-ipo",
+        "fortune-greenshoe"
+      ]
+    },
+    {
+      "year": "2020",
+      "title": "Ant Group IPO halted",
+      "detail": "Suspended on 3 November, days after Ma's 24 October Bund Summit speech criticising regulators.",
+      "kind": "setback",
+      "status": "verified",
+      "chapter": "the-reckoning",
+      "sourceIds": [
+        "fortune-ant",
+        "aljazeera-ant"
+      ]
+    },
+    {
+      "year": "2021",
+      "title": "Alibaba fined",
+      "detail": "A record 18.2 billion yuan antitrust fine in April 2021.",
+      "kind": "setback",
+      "status": "verified",
+      "chapter": "the-reckoning",
+      "sourceIds": [
+        "cdt-fine"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "slug": "the-beginning",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1964–1988",
+      "headline": "Learning English from tourists",
+      "dek": "A Hangzhou student with weak maths and strong English.",
+      "years": "1964–1988",
+      "sections": [
+        {
+          "paragraphs": [
+            "Ma Yun was born in Hangzhou in 1964. In his own telling he practised English as a teenager by offering free tours to foreign visitors. He later graduated in English from Hangzhou Teachers College (now Hangzhou Normal University) in 1988 and became a lecturer."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "clark"
+          ]
+        }
+      ],
+      "showJourney": true,
+      "sourceIds": [
+        "clark"
+      ]
+    },
+    {
+      "slug": "the-rejections",
+      "number": "02",
+      "title": "THE REJECTIONS",
+      "kind": "story",
+      "kicker": "1980s–1990s",
+      "headline": "The exam, the jobs, and the stories he tells about them",
+      "dek": "Some of Ma's rejections are documented. Others come from his speeches and have grown with each retelling.",
+      "years": "1980s–1990s",
+      "sections": [
+        {
+          "heading": "Documented",
+          "paragraphs": [
+            "Ma failed China's national college entrance exam, the gaokao, twice, mainly because of maths. He was admitted on his third attempt. Biographers including Duncan Clark record this."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "clark"
+          ]
+        },
+        {
+          "heading": "His own account",
+          "paragraphs": [
+            "In interviews Ma has said he was turned down for dozens of jobs. In one story, 24 people applied when KFC opened in his city and he was the only one rejected. He has also said Harvard rejected him ten times. These stories come from him. We found no independent record of them."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "entrepreneur-ma"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "Why we label these",
+          "body": "Rejection counts like '30 jobs' or 'ten times' are founder recollections. They may well be true, but they are also part of a public persona. Treat them as his story, not as data."
+        }
+      ],
+      "sourceIds": [
+        "clark",
+        "entrepreneur-ma"
+      ]
+    },
+    {
+      "slug": "china-pages",
+      "number": "03",
+      "title": "THE FIRST VENTURE",
+      "kind": "story",
+      "kicker": "1994–1995",
+      "headline": "Putting Chinese businesses online before most of China was online",
+      "dek": "After seeing the internet on a US trip, Ma launched one of China's earliest internet businesses.",
+      "years": "1994–1995",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1994 Ma started a translation agency in Hangzhou. A trip to the United States in 1995 introduced him to the internet. Back home he launched China Pages with partner He Yibing, a business directory that built websites for Chinese companies.",
+            "The idea was early. Few Chinese businesses or customers were online, so selling the service meant first explaining what the internet was."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "clark",
+            "erisman"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "clark",
+        "erisman"
+      ]
+    },
+    {
+      "slug": "losing-china-pages",
+      "number": "04",
+      "title": "THE FAILURE",
+      "kind": "story",
+      "kicker": "1996–1999",
+      "headline": "Competing with the state, and losing",
+      "dek": "China Pages ran into a local state-owned telecom company. Ma ended up outside the business he had started.",
+      "years": "1996–1999",
+      "sections": [
+        {
+          "paragraphs": [
+            "According to Duncan Clark's history, a state-owned telecom company launched a competing service. China Pages was pushed into a joint venture in which Ma's side held a minority, and he lost control of its direction. He left in 1997.",
+            "He then spent about two years in Beijing on an e-commerce project linked to China's foreign trade ministry. In 1999 he returned to Hangzhou with a group of colleagues."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "clark"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "An early-stage internet company in a market with powerful state players.",
+        "decision": "Enter a joint venture with a state-owned rival.",
+        "challenge": "The partner held more capital and more power.",
+        "consequence": "Ma loses control and leaves in 1997.",
+        "response": "Learns government trade work in Beijing, then starts Alibaba with a loyal team.",
+        "sourceIds": [
+          "clark"
+        ]
+      },
+      "sourceIds": [
+        "clark"
+      ]
+    },
+    {
+      "slug": "eighteen-founders",
+      "number": "05",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1999–2000",
+      "headline": "Eighteen people in an apartment",
+      "dek": "Alibaba started as a marketplace connecting small Chinese manufacturers with overseas buyers.",
+      "years": "1999–2000",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1999, Ma and 17 others founded Alibaba in his Hangzhou apartment, pooling about 500,000 yuan, roughly $60,000. The target was small and medium-sized exporters, who had little access to global buyers.",
+            "Within months Alibaba raised about $25 million across two rounds, led first by Goldman Sachs and then SoftBank. The timing was lucky. The dot-com crash came soon after."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "clark",
+            "fortune-ipo"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Founders",
+          "value": "18",
+          "status": "verified",
+          "sourceIds": [
+            "clark"
+          ]
+        },
+        {
+          "label": "Starting capital",
+          "value": "~500,000 yuan (~$60K)",
+          "status": "reported",
+          "sourceIds": [
+            "clark",
+            "fortune-ipo"
+          ]
+        },
+        {
+          "label": "Early VC",
+          "value": "~$25M (1999–2000)",
+          "status": "reported",
+          "sourceIds": [
+            "clark"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "What changed from China Pages",
+          "body": "This time Ma kept a team that had followed him through earlier projects, and took outside capital early instead of leaning on a powerful local partner."
+        }
+      ],
+      "sourceIds": [
+        "clark",
+        "fortune-ipo"
+      ]
+    },
+    {
+      "slug": "surviving-the-crash",
+      "number": "06",
+      "title": "THE CRISIS",
+      "kind": "story",
+      "kicker": "2001–2006",
+      "headline": "Survive the crash, then take on eBay",
+      "dek": "Alibaba cut back hard in 2001. Two years later it launched a free consumer marketplace against the global leader.",
+      "years": "2001–2006",
+      "sections": [
+        {
+          "heading": "Retreat",
+          "paragraphs": [
+            "When the dot-com bubble burst, Alibaba cut costs, laid off staff and pulled back from offices abroad to concentrate on China. Porter Erisman, an early executive, documented this period in his film Crocodile in the Yangtze."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "erisman",
+            "clark"
+          ]
+        },
+        {
+          "heading": "Counter-attack",
+          "paragraphs": [
+            "In 2003 Alibaba launched Taobao, a consumer marketplace that did not charge listing fees, against eBay's Chinese business. Within a few years eBay had scaled back in China. Alibaba launched Alipay in 2004 to solve the trust problem in online payments."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "erisman",
+            "clark"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "Funding dries up across the internet industry.",
+        "decision": "Shrink to survive; focus on the home market.",
+        "challenge": "A global rival (eBay) entering China with deep pockets.",
+        "consequence": "Alibaba survives with a narrower focus.",
+        "response": "Launches Taobao (free listings) and Alipay (payment trust).",
+        "sourceIds": [
+          "erisman",
+          "clark"
+        ]
+      },
+      "sourceIds": [
+        "erisman",
+        "clark"
+      ],
+      "photo": {
+        "file": "Jack Ma 2008.jpg",
+        "alt": "Jack Ma speaking on a conference panel",
+        "caption": "Jack Ma at the World Economic Forum in Tianjin, September 2008, five years after Taobao launched."
+      }
+    },
+    {
+      "slug": "the-breakthrough",
+      "number": "07",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "2014",
+      "headline": "The largest IPO in history, at the time",
+      "dek": "Fifteen years after the apartment, Alibaba listed in New York.",
+      "years": "2014",
+      "sections": [
+        {
+          "paragraphs": [
+            "Alibaba began trading on the New York Stock Exchange on 19 September 2014 at an offer price of $68. After underwriters sold additional shares, the offering reached about $25 billion, a record at the time. Shares closed the first day up 38%."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "fortune-ipo",
+            "fortune-greenshoe"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Listing date",
+          "value": "19 Sep 2014",
+          "status": "verified",
+          "sourceIds": [
+            "fortune-ipo"
+          ]
+        },
+        {
+          "label": "Offer price",
+          "value": "$68",
+          "status": "verified",
+          "sourceIds": [
+            "fortune-ipo"
+          ]
+        },
+        {
+          "label": "IPO size",
+          "value": "~$25B (record then)",
+          "status": "verified",
+          "sourceIds": [
+            "fortune-greenshoe"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "fortune-ipo",
+        "fortune-greenshoe"
+      ],
+      "photo": {
+        "file": "Alibaba group Headquarters.jpg",
+        "alt": "Alibaba's headquarters buildings in Hangzhou",
+        "caption": "Alibaba's headquarters in Hangzhou."
+      }
+    },
+    {
+      "slug": "the-reckoning",
+      "number": "08",
+      "title": "THE RECKONING",
+      "kind": "story",
+      "kicker": "2020–2021",
+      "headline": "A record IPO, stopped days before it happened",
+      "dek": "Ma's success story has a later chapter that many retellings leave out.",
+      "years": "2020–2021",
+      "sections": [
+        {
+          "paragraphs": [
+            "On 24 October 2020, at the Bund Summit in Shanghai, Ma criticised China's financial regulation as stifling innovation. Ant Group, the fintech company behind Alipay, was days from an IPO expected to raise around $37 billion. On 3 November the Shanghai exchange suspended the listing, and Ant suspended its Hong Kong portion.",
+            "In April 2021 regulators fined Alibaba a record 18.2 billion yuan for anticompetitive practices. Ma largely withdrew from public view in the following period."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "fortune-ant",
+            "aljazeera-ant",
+            "cdt-fine"
+          ]
+        },
+        {
+          "heading": "Interpretation, kept separate",
+          "paragraphs": [
+            "Analysts disagree on how much the speech itself caused the halt, and how much new rules were already coming. What is clear is that a founder's public statements can affect a company's regulatory risk."
+          ],
+          "status": "interpretation",
+          "sourceIds": [
+            "fortune-ant"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "honesty",
+          "title": "Not every comeback has a perfect ending",
+          "body": "We include this chapter on purpose. Ma's journey shows that success at scale brings new kinds of risk, and that those risks can be outside a founder's control."
+        }
+      ],
+      "sourceIds": [
+        "fortune-ant",
+        "aljazeera-ant",
+        "cdt-fine"
+      ],
+      "photo": {
+        "file": "Enabling eCommerce- Small Enterprises, Global Players (39008130265).jpg",
+        "alt": "Jack Ma speaking at Davos",
+        "caption": "Ma at Davos in January 2018, two years before Ant Group's listing was halted."
+      }
+    },
+    {
+      "slug": "the-lessons",
+      "number": "09",
+      "title": "THE LESSONS",
+      "kind": "lessons",
+      "kicker": "What to take from it",
+      "headline": "What Ma's path teaches",
+      "dek": "Specific decisions, including the ones that went wrong.",
+      "sourceIds": [],
+      "sections": []
+    },
+    {
+      "slug": "sources",
+      "number": "10",
+      "title": "SOURCES",
+      "kind": "sources",
+      "kicker": "Research",
+      "headline": "Sources & further reading",
+      "dek": "Where each claim comes from, and how confident we are in it.",
+      "sourceIds": [],
+      "sections": []
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Be careful who you partner with",
+      "body": "China Pages lost its independence through a joint venture with a more powerful party.",
+      "practice": "Before partnering, ask what happens to your control if the partner's interests change."
+    },
+    {
+      "title": "Keep the team that stayed with you",
+      "body": "Alibaba's 18 founders included people who had followed Ma through earlier projects.",
+      "practice": "When you restart, bring the people who already proved they would stick around."
+    },
+    {
+      "title": "In a downturn, shrinking is a strategy",
+      "body": "Alibaba retreated to its home market and cut costs in 2001.",
+      "practice": "Set the cost level that lets you survive 18 months without new funding, and get there early."
+    },
+    {
+      "title": "Against a giant, change the price, not just the product",
+      "body": "Taobao competed with eBay by dropping listing fees.",
+      "practice": "Find the part of a rival's model customers dislike paying for, and remove it."
+    },
+    {
+      "title": "Public statements are a business risk",
+      "body": "Ma's 2020 speech came days before Ant's IPO.",
+      "practice": "Before big public moments, ask what your words could cost the company in its most sensitive week."
+    }
+  ],
+  "sources": [
+    {
+      "id": "clark",
+      "title": "Alibaba: The House That Jack Ma Built",
+      "author": "Duncan Clark",
+      "publisher": "Ecco",
+      "year": "2016",
+      "type": "book",
+      "note": "Main history of Ma's early ventures and Alibaba's growth."
+    },
+    {
+      "id": "erisman",
+      "title": "Crocodile in the Yangtze",
+      "author": "Porter Erisman",
+      "year": "2012",
+      "type": "documentary",
+      "note": "Documentary by a former Alibaba executive; covers the crash and the eBay battle."
+    },
+    {
+      "id": "entrepreneur-ma",
+      "title": "22 Crazy Things We've Learned About Alibaba Billionaire Jack Ma",
+      "publisher": "Entrepreneur",
+      "type": "article",
+      "url": "https://www.entrepreneur.com/slideshow/300854",
+      "note": "Collects Ma's own retold rejection stories. Used only as a source of recollections."
+    },
+    {
+      "id": "fortune-ipo",
+      "title": "Alibaba delivers on biggest U.S. IPO",
+      "author": "Laura Lorenzetti",
+      "publisher": "Fortune",
+      "year": "2014",
+      "type": "article",
+      "url": "https://fortune.com/2014/09/18/alibaba-delivers-on-biggest-u-s-ipo-with-21-8-billion-offering/",
+      "note": "Listing date, price, and the $60,000 starting capital."
+    },
+    {
+      "id": "fortune-greenshoe",
+      "title": "Alibaba is officially the biggest IPO ever after 'green shoe' released",
+      "publisher": "Fortune",
+      "year": "2014",
+      "type": "article",
+      "url": "https://fortune.com/2014/09/22/alibaba-is-officially-the-biggest-ipo-ever-after-green-shoe-released/",
+      "note": "Final ~$25B size."
+    },
+    {
+      "id": "fortune-ant",
+      "title": "Jack Ma is the poster child of Chinese tech. Why is Beijing reining him in—again?",
+      "author": "Naomi Xu Elegant & Clay Chandler",
+      "publisher": "Fortune",
+      "year": "2020",
+      "type": "article",
+      "url": "https://fortune.com/2020/11/07/jack-ma-ant-ipo-suspended-china",
+      "note": "Bund Summit speech and the suspension."
+    },
+    {
+      "id": "aljazeera-ant",
+      "title": "Listing interrupted: China suspends Ant Group's $37bn IPO",
+      "publisher": "Al Jazeera",
+      "year": "2020",
+      "type": "article",
+      "url": "https://www.aljazeera.com/amp/economy/2020/11/3/listing-interrupted-ant-group-ipo-suspended-by-shanghai-exchange",
+      "note": "Suspension details."
+    },
+    {
+      "id": "cdt-fine",
+      "title": "After months of speculation, regulators drop hammer on Jack Ma's business empire",
+      "publisher": "China Digital Times",
+      "year": "2021",
+      "type": "article",
+      "url": "https://chinadigitaltimes.net/2021/04/after-months-of-speculation-regulators-drop-hammer-on-jack-mas-business-empire/",
+      "note": "The 18.2 billion yuan fine."
+    }
+  ],
+  "order": 4,
+  "wikipedia": "Jack Ma",
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Ma came back",
+    "intro": "Ma lost control of his first internet company to a more powerful partner. His second attempt was built to avoid the same trap, and then to survive the crash that followed.",
+    "steps": [
+      {
+        "title": "He went and learned the system he had lost to",
+        "body": "After leaving China Pages in 1997, he spent about two years in Beijing on an e-commerce project linked to China's foreign trade ministry.",
+        "sourceIds": [
+          "clark"
+        ]
+      },
+      {
+        "title": "He restarted with the people who stayed",
+        "body": "In 1999 he returned to Hangzhou and founded Alibaba with 17 others in his apartment, pooling about 500,000 yuan. Several had followed him through earlier projects.",
+        "sourceIds": [
+          "clark",
+          "fortune-ipo"
+        ]
+      },
+      {
+        "title": "He took outside money early, not a powerful partner",
+        "body": "Within months Alibaba raised about $25 million from Goldman Sachs and then SoftBank, instead of depending on a local partner that could take control.",
+        "sourceIds": [
+          "clark"
+        ]
+      },
+      {
+        "title": "He shrank to survive the crash",
+        "body": "When the dot-com bubble burst, Alibaba cut costs, laid off staff and pulled back from offices abroad to concentrate on China.",
+        "sourceIds": [
+          "erisman",
+          "clark"
+        ]
+      },
+      {
+        "title": "He attacked the giant on price",
+        "body": "In 2003 Alibaba launched Taobao with no listing fees against eBay's Chinese business, then added Alipay in 2004 to solve trust in online payments. Within a few years eBay had scaled back in China.",
+        "sourceIds": [
+          "erisman",
+          "clark"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "slug": "jan-koum",
+  "name": "Jan Koum",
+  "wallName": "KOUM",
+  "initials": "JK",
+  "role": "Co-founder of WhatsApp (with Brian Acton)",
+  "companies": [
+    "WhatsApp"
+  ],
+  "industry": "Software",
+  "group": "D",
+  "status": "published",
+  "descriptor": "A teenage immigrant whose family relied on food stamps. Rejected by Facebook. Nearly quit WhatsApp in its first months.",
+  "lifespan": "b. 1976",
+  "portrait": {
+    "alt": "Initials of Jan Koum"
+  },
+  "failureTypes": [
+    "Poverty",
+    "Job rejection",
+    "Early product failure"
+  ],
+  "lessonTags": [
+    "Riding a platform shift",
+    "Co-founder support",
+    "Simplicity"
+  ],
+  "summary": "Jan Koum arrived in California from Ukraine at 16 with his mother, and the family relied on food stamps while he swept floors at a grocery store. After nine years at Yahoo, he and colleague Brian Acton left, and both were turned down for jobs at Facebook. Koum started WhatsApp in 2009. Its first version kept crashing and few people used it; Koum was ready to give up and find a job, but Acton talked him into continuing. In 2014 Facebook bought WhatsApp for about $19 billion.",
+  "researchNotes": [
+    "Accounts differ on whether Koum's Facebook rejection was in 2007 or 2009; Acton's is documented in his 2009 tweets."
+  ],
+  "related": [
+    "drew-houston",
+    "stewart-butterfield"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "arrival",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1992",
+      "headline": "Food stamps in Mountain View",
+      "dek": "",
+      "years": "1992",
+      "sections": [
+        {
+          "paragraphs": [
+            "Koum immigrated from Ukraine at 16 with his mother and grandmother. They lived in a small apartment in Northern California, getting by on babysitting, cleaning, welfare and food stamps."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "huffpost",
+            "nbc",
+            "bookipi"
+          ]
+        },
+        {
+          "paragraphs": [
+            "As a teenager he worked as a cleaner at a grocery store."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "huffpost",
+            "nbc",
+            "bookipi"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Age on arrival",
+          "value": "16",
+          "status": "verified",
+          "sourceIds": [
+            "huffpost",
+            "nbc",
+            "bookipi"
+          ]
+        },
+        {
+          "label": "From",
+          "value": "Ukraine",
+          "status": "verified",
+          "sourceIds": [
+            "huffpost",
+            "nbc",
+            "bookipi"
+          ]
+        },
+        {
+          "label": "Family income",
+          "value": "Babysitting, cleaning, food stamps",
+          "status": "reported",
+          "sourceIds": [
+            "huffpost",
+            "nbc",
+            "bookipi"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "huffpost",
+        "nbc",
+        "bookipi"
+      ]
+    },
+    {
+      "slug": "yahoo",
+      "number": "02",
+      "title": "THE DETOUR",
+      "kind": "story",
+      "kicker": "1997–2009",
+      "headline": "Nine years at Yahoo, then rejected by Facebook",
+      "dek": "",
+      "years": "1997–2009",
+      "sections": [
+        {
+          "paragraphs": [
+            "Programming led Koum to Yahoo, where he worked alongside Brian Acton for nine years. Both left and took time off to travel.",
+            "On returning, both applied for jobs at Facebook and were rejected. Acton tweeted in 2009: 'Facebook turned me down.' Twitter had turned him down too."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "huffpost",
+            "phys",
+            "dna"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "When Facebook said no",
+          "body": "Accounts differ on whether Koum's Facebook rejection was in 2007 or 2009. Brian Acton's is documented in his 2009 tweets."
+        }
+      ],
+      "facts": [
+        {
+          "label": "Years at Yahoo",
+          "value": "Nine",
+          "status": "verified",
+          "sourceIds": [
+            "huffpost",
+            "phys",
+            "dna"
+          ]
+        },
+        {
+          "label": "Rejected by",
+          "value": "Facebook (both founders)",
+          "status": "verified",
+          "sourceIds": [
+            "huffpost",
+            "phys",
+            "dna"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "huffpost",
+        "phys",
+        "dna"
+      ]
+    },
+    {
+      "slug": "the-iphone",
+      "number": "03",
+      "title": "THE IDEA",
+      "kind": "story",
+      "kicker": "2009",
+      "headline": "An app that shows your status",
+      "dek": "",
+      "years": "2009",
+      "sections": [
+        {
+          "paragraphs": [
+            "In January 2009 Koum bought an iPhone and realised the seven-month-old App Store would spawn a new industry. On his birthday, 24 February 2009, he incorporated WhatsApp Inc.",
+            "The name was a play on 'What's up?'."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "gitconnected",
+            "phys"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "gitconnected",
+        "phys"
+      ]
+    },
+    {
+      "slug": "crashing",
+      "number": "04",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "2009",
+      "headline": "Crashing, unpopular, ready to quit",
+      "dek": "",
+      "years": "2009",
+      "sections": [
+        {
+          "paragraphs": [
+            "WhatsApp's first version was unpopular and kept crashing. Frustrated, Koum almost gave up and planned to find a job.",
+            "Acton, jobless himself, encouraged him not to quit, and soon joined him."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "bookipi",
+            "entrepreneur",
+            "phys"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A brand-new app on a seven-month-old App Store.",
+        "decision": "Launch a first version quickly.",
+        "challenge": "It crashed often and few people used it.",
+        "consequence": "Koum planned to give up and find a job.",
+        "response": "Brian Acton persuaded him to keep going, and joined him.",
+        "sourceIds": [
+          "bookipi",
+          "entrepreneur",
+          "phys"
+        ]
+      },
+      "decision": {
+        "question": "Give up and get a job, or keep going?",
+        "options": [
+          {
+            "label": "Get a job",
+            "note": "What Koum planned to do."
+          },
+          {
+            "label": "Keep going",
+            "note": "What Acton urged.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Push notifications arrived months later and usage grew.",
+        "status": "reported",
+        "sourceIds": [
+          "bookipi",
+          "entrepreneur",
+          "phys"
+        ]
+      },
+      "sourceIds": [
+        "bookipi",
+        "entrepreneur",
+        "phys"
+      ]
+    },
+    {
+      "slug": "push",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "2009–2014",
+      "headline": "Push notifications, then $19 billion",
+      "dek": "",
+      "years": "2009–2014",
+      "sections": [
+        {
+          "paragraphs": [
+            "When Apple launched push notifications in June 2009, Koum updated WhatsApp so a status change pinged everyone in a user's network, and usage grew. Acton brought in $250,000 from former Yahoo colleagues."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "gitconnected",
+            "inc42",
+            "phys"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In 2014 Facebook agreed to buy WhatsApp for about $19 billion. Koum signed the deal at the building where he had once queued with his mother for food stamps."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "gitconnected",
+            "inc42",
+            "phys"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Seed money",
+          "value": "$250,000 from ex-Yahoo colleagues",
+          "status": "reported",
+          "sourceIds": [
+            "gitconnected",
+            "inc42",
+            "phys"
+          ]
+        },
+        {
+          "label": "Facebook paid",
+          "value": "About $19 billion, 2014",
+          "status": "verified",
+          "sourceIds": [
+            "gitconnected",
+            "inc42",
+            "phys"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "gitconnected",
+        "inc42",
+        "phys"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Koum came back",
+    "intro": "Koum's early app nearly died within months. He kept going because a friend persuaded him to, and because a platform change gave the product a reason to exist.",
+    "steps": [
+      {
+        "title": "He spotted a new platform early",
+        "body": "The App Store was seven months old when he started.",
+        "sourceIds": [
+          "gitconnected"
+        ]
+      },
+      {
+        "title": "He let a friend talk him out of quitting",
+        "body": "Acton persuaded him to keep going.",
+        "sourceIds": [
+          "bookipi"
+        ]
+      },
+      {
+        "title": "He adapted to a new feature fast",
+        "body": "Push notifications turned status updates into messaging.",
+        "sourceIds": [
+          "gitconnected"
+        ]
+      },
+      {
+        "title": "He raised from people who knew him",
+        "body": "Former Yahoo colleagues invested $250,000.",
+        "sourceIds": [
+          "inc42"
+        ]
+      },
+      {
+        "title": "He kept the product simple",
+        "body": "WhatsApp focused on messaging, without ads.",
+        "sourceIds": [
+          "phys"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Platform shifts create openings",
+      "body": "WhatsApp rode the new App Store.",
+      "practice": "Name a new platform or feature your idea could be first to use."
+    },
+    {
+      "title": "A co-founder can carry you through doubt",
+      "body": "Acton kept Koum going.",
+      "practice": "Decide who you'll call before you quit."
+    },
+    {
+      "title": "Rejection isn't a verdict",
+      "body": "Facebook later paid billions for the company of two people it didn't hire.",
+      "practice": "Write down one rejection and what it freed you to do."
+    }
+  ],
+  "sources": [
+    {
+      "id": "huffpost",
+      "title": "The American Dream",
+      "publisher": "HuffPost",
+      "year": "2014",
+      "type": "article",
+      "url": "https://www.huffpost.com/entry/the-american-dream_b_4853353/amp"
+    },
+    {
+      "id": "nbc",
+      "title": "WhatsApp Founders Include Facebook Reject, Ukrainian Immigrant",
+      "publisher": "NBC News",
+      "year": "2014",
+      "type": "article",
+      "url": "https://www.nbcnews.com/tech/internet/whatsapp-founders-include-facebook-reject-ukrainian-immigrant-n34541"
+    },
+    {
+      "id": "bookipi",
+      "title": "The inspiring story of WhatsApp co-founder Jan Koum",
+      "publisher": "Bookipi",
+      "year": "",
+      "type": "article",
+      "url": "https://bookipi.com/?p=2943"
+    },
+    {
+      "id": "phys",
+      "title": "WhatsApp founders swap struggle for billionaire status",
+      "publisher": "Phys.org (AFP)",
+      "year": "2014",
+      "type": "article",
+      "url": "https://phys.org/news/2014-02-whatsapp-founders-swap-struggle-billionaire.html"
+    },
+    {
+      "id": "dna",
+      "title": "WhatsApp founder Brian Acton was rejected by Facebook and Twitter before $19 billion deal",
+      "publisher": "DNA India",
+      "year": "2014",
+      "type": "article",
+      "url": "https://www.dnaindia.com/technology/report-whatsapp-founder-brian-acton-was-rejected-by-facebook-and-twitter-before-19-billion-deal-1963659"
+    },
+    {
+      "id": "gitconnected",
+      "title": "Facebook rejected two programmers who later built a $19 billion business",
+      "publisher": "Level Up Coding",
+      "year": "",
+      "type": "article",
+      "url": "https://levelup.gitconnected.com/facebook-rejected-two-programmers-who-later-built-a-19-billion-business-and-sold-it-back-to-them-3b6e2d103fd9"
+    },
+    {
+      "id": "entrepreneur",
+      "title": "The Entrepreneur Who Became a Billionaire After Being Rejected by Facebook",
+      "publisher": "Entrepreneur",
+      "year": "2019",
+      "type": "article",
+      "url": "https://entrepreneur.com/article/335531"
+    },
+    {
+      "id": "inc42",
+      "title": "Too Poor To Succeed: WhatsApp Co-founder Jan Koum's Story",
+      "publisher": "Inc42",
+      "year": "",
+      "type": "article",
+      "url": "https://inc42.com/entrepreneurship/poor-succeed-whatsaoo-co-founder-jan-koum"
+    }
+  ],
+  "order": 31,
+  "wikipedia": "Jan Koum"
+}

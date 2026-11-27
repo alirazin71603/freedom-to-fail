@@ -1,0 +1,466 @@
+{
+  "slug": "jeff-bezos",
+  "name": "Jeff Bezos",
+  "wallName": "BEZOS",
+  "initials": "JB",
+  "role": "Founder of Amazon",
+  "companies": [
+    "Amazon"
+  ],
+  "industry": "E-commerce",
+  "group": "A",
+  "status": "published",
+  "descriptor": "Watched Amazon's stock fall from $113 to about $6. Later wrote off $170 million on a phone nobody bought.",
+  "lifespan": "b. 1964",
+  "portrait": {
+    "alt": "Initials of Jeff Bezos"
+  },
+  "failureTypes": [
+    "Market crash",
+    "Failed investments",
+    "Product flop"
+  ],
+  "lessonTags": [
+    "Long-term thinking",
+    "Raising before you need it",
+    "Cutting losses",
+    "Bold bets"
+  ],
+  "summary": "Jeff Bezos left Wall Street in 1994 to sell books online from a garage near Seattle. Five years later Barron's called the company 'Amazon.bomb', and when the dot-com bubble burst its stock lost more than 90% of its value. Bezos kept growing customers, raised cash before the crash, and cut bad bets. In 2014 he lost again, on the Fire Phone, and treated it as the cost of trying.",
+  "related": [
+    "pierre-omidyar",
+    "michael-dell"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "the-leap",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1994–1997",
+      "headline": "Leaving Wall Street to sell books online",
+      "dek": "",
+      "years": "1994–1997",
+      "sections": [
+        {
+          "paragraphs": [
+            "In the early 1990s Bezos walked away from a Wall Street career to sell books on the World Wide Web, and launched Amazon in 1994."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "cnbc-dotcom",
+            "commoncog"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Raising early money was hard work. One investor thought Bezos's $6 million valuation was made up and talked him down to $5 million before investing."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "cnbc-dotcom",
+            "commoncog"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Launched",
+          "value": "1994",
+          "status": "verified",
+          "sourceIds": [
+            "cnbc-dotcom",
+            "commoncog"
+          ]
+        },
+        {
+          "label": "Valuation he asked",
+          "value": "$6 million",
+          "status": "reported",
+          "sourceIds": [
+            "cnbc-dotcom",
+            "commoncog"
+          ]
+        },
+        {
+          "label": "Valuation an investor gave",
+          "value": "$5 million",
+          "status": "reported",
+          "sourceIds": [
+            "cnbc-dotcom",
+            "commoncog"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cnbc-dotcom",
+        "commoncog"
+      ],
+      "photo": {
+        "file": "Amazon's founding site in Bellevue, Washington - garage.jpg",
+        "alt": "A suburban house garage in Bellevue, Washington",
+        "caption": "The garage of the Bellevue, Washington, house where Amazon was founded in 1994, photographed in 2024."
+      }
+    },
+    {
+      "slug": "amazon-bomb",
+      "number": "02",
+      "title": "THE DOUBTERS",
+      "kind": "story",
+      "kicker": "1999",
+      "headline": "'Amazon.bomb'",
+      "dek": "",
+      "years": "1999",
+      "sections": [
+        {
+          "paragraphs": [
+            "In May 1999 Barron's ran a cover story titled 'Amazon.bomb', with Bezos drawn on a cartoon bomb. Amazon was growing fast and losing money, and many investors saw it as one more bubble company.",
+            "Amazon had also invested in other start-ups of the era, including Pets.com and Kozmo."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "commoncog",
+            "cnbc-dotcom"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "commoncog",
+        "cnbc-dotcom"
+      ]
+    },
+    {
+      "slug": "the-crash",
+      "number": "03",
+      "title": "THE CRASH",
+      "kind": "story",
+      "kicker": "2000–2001",
+      "headline": "A stock down about 94%",
+      "dek": "",
+      "years": "2000–2001",
+      "sections": [
+        {
+          "paragraphs": [
+            "When the bubble burst, Amazon's shares fell from a peak of $113 to around $6. Pets.com and Kozmo, which Amazon had backed, collapsed. Bezos's letter to shareholders for 2000 began with one word: 'Ouch.'",
+            "In the same letter he pointed to the business underneath: customers had grown from 14 million to 20 million in a year. In early 2000, before the worst of the crash, Amazon had raised $672 million by selling convertible bonds to European investors."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "fool-2026",
+            "benzinga-2025",
+            "substack-erlichman",
+            "benzinga-2024",
+            "cnbc-dotcom"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "The stock is not the company.",
+        "speaker": "Jeff Bezos",
+        "context": "recalling the crash in a 2018 interview",
+        "sourceId": "benzinga-2025"
+      },
+      "breakdown": {
+        "situation": "A fast-growing, loss-making retailer when the dot-com bubble burst.",
+        "decision": "Keep investing in the core business through the downturn.",
+        "challenge": "The share price fell about 94% and start-ups it had backed collapsed.",
+        "consequence": "Amazon was widely written off.",
+        "response": "Bezos pointed investors to customer growth, helped by $672 million raised just before the crash.",
+        "sourceIds": [
+          "fool-2026",
+          "benzinga-2025",
+          "substack-erlichman",
+          "benzinga-2024",
+          "cnbc-dotcom"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Share price peak",
+          "value": "$113",
+          "status": "verified",
+          "sourceIds": [
+            "fool-2026",
+            "benzinga-2025",
+            "substack-erlichman",
+            "benzinga-2024",
+            "cnbc-dotcom"
+          ]
+        },
+        {
+          "label": "Low after the crash",
+          "value": "About $6",
+          "status": "verified",
+          "sourceIds": [
+            "fool-2026",
+            "benzinga-2025",
+            "substack-erlichman",
+            "benzinga-2024",
+            "cnbc-dotcom"
+          ]
+        },
+        {
+          "label": "Customers, 1999 → 2000",
+          "value": "14 million → 20 million",
+          "status": "verified",
+          "sourceIds": [
+            "fool-2026",
+            "benzinga-2025",
+            "substack-erlichman",
+            "benzinga-2024",
+            "cnbc-dotcom"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "fool-2026",
+        "benzinga-2025",
+        "substack-erlichman",
+        "benzinga-2024",
+        "cnbc-dotcom"
+      ]
+    },
+    {
+      "slug": "fire-phone",
+      "number": "04",
+      "title": "THE FLOP",
+      "kind": "story",
+      "kicker": "2014",
+      "headline": "A $170 million phone",
+      "dek": "",
+      "years": "2014",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 2014 Amazon launched the Fire Phone at $199 with a contract, as a rival to the iPhone. Within months the price was cut to 99 cents."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "fastcompany",
+            "fortune-flop"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Amazon took a $170 million write-down largely tied to the phone and still had about $83 million of unsold inventory. Bezos defended it as a bold bet that would take many iterations to get right."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "fastcompany",
+            "fortune-flop"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "A failure he defended in public",
+          "body": "Bezos described the Fire Phone as a bold bet that would take many iterations to get right, rather than distancing himself from it."
+        }
+      ],
+      "decision": {
+        "question": "Treat the Fire Phone as a failure to hide, or as an expensive experiment?",
+        "options": [
+          {
+            "label": "Hide it",
+            "note": "Avoid more embarrassment."
+          },
+          {
+            "label": "Call it a bold bet",
+            "note": "Defend experiments that might fail.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Amazon took a $170 million write-down and Bezos publicly defended the bet.",
+        "status": "reported",
+        "sourceIds": [
+          "fastcompany",
+          "fortune-flop"
+        ]
+      },
+      "sourceIds": [
+        "fastcompany",
+        "fortune-flop"
+      ],
+      "photo": {
+        "file": "Fire Phone.jpg",
+        "alt": "An Amazon Fire Phone smartphone",
+        "caption": "Amazon's Fire Phone, photographed in 2015."
+      }
+    },
+    {
+      "slug": "the-long-game",
+      "number": "05",
+      "title": "THE COMEBACK",
+      "kind": "story",
+      "kicker": "2009",
+      "headline": "A decade to beat the old high",
+      "dek": "",
+      "years": "2009",
+      "sections": [
+        {
+          "paragraphs": [
+            "Recovery took patience. Amazon's share price did not pass its dot-com high until 23 October 2009, almost ten years later."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "tunguz",
+            "cnbc-dotcom"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Through the 2000s the company rarely returned money to investors, reinvesting its revenue instead."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "tunguz",
+            "cnbc-dotcom"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "tunguz",
+        "cnbc-dotcom"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Bezos came back",
+    "intro": "Amazon survived the crash because the business underneath kept improving while the stock collapsed, and because Bezos had cash and the patience to wait.",
+    "steps": [
+      {
+        "title": "He raised money before he needed it",
+        "body": "In early 2000 Amazon sold $672 million of convertible bonds, just before funding dried up.",
+        "sourceIds": [
+          "substack-erlichman"
+        ]
+      },
+      {
+        "title": "He watched the business, not the share price",
+        "body": "While the stock fell about 94%, customers grew from 14 million to 20 million in a year.",
+        "sourceIds": [
+          "benzinga-2025",
+          "benzinga-2024"
+        ]
+      },
+      {
+        "title": "He admitted bad bets",
+        "body": "Investments like Pets.com and Kozmo failed, and the 2000 letter opened with 'Ouch.'",
+        "sourceIds": [
+          "cnbc-dotcom",
+          "substack-erlichman"
+        ]
+      },
+      {
+        "title": "He kept reinvesting",
+        "body": "Through the 2000s Amazon put its revenue back into the business rather than paying it out.",
+        "sourceIds": [
+          "cnbc-dotcom"
+        ]
+      },
+      {
+        "title": "He kept taking big swings",
+        "body": "The Fire Phone failed with a $170 million write-down, and he called it a bold bet rather than stopping experiments.",
+        "sourceIds": [
+          "fastcompany"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Raise before the storm",
+      "body": "Amazon's bond sale came just before markets closed.",
+      "practice": "If your runway is under 18 months, start raising or cutting now."
+    },
+    {
+      "title": "Track the numbers you control",
+      "body": "Customer growth told a different story from the share price.",
+      "practice": "Pick the two metrics that show real progress and report them every month."
+    },
+    {
+      "title": "Size your failures",
+      "body": "A $170 million flop did not threaten Amazon.",
+      "practice": "Before a big experiment, decide the most you can afford to lose."
+    }
+  ],
+  "sources": [
+    {
+      "id": "cnbc-dotcom",
+      "title": "Amazon stock lost more than 90% in the dotcom bubble, but long-term investors still got rich",
+      "publisher": "CNBC",
+      "year": "2018",
+      "type": "article",
+      "url": "https://www.cnbc.com/2018/12/18/dotcom-bubble-amazon-stock-lost-more-than-90percent-long-term-investors-still-got-rich.html"
+    },
+    {
+      "id": "commoncog",
+      "title": "How Amazon Survived the Dotcom Bust",
+      "publisher": "Commoncog",
+      "year": "",
+      "type": "article",
+      "url": "https://commoncog.com/c/cases/how-amazon-survived-dotcom-bust/"
+    },
+    {
+      "id": "fool-2026",
+      "title": "Jeff Bezos company stock price: Amazon",
+      "publisher": "The Motley Fool",
+      "year": "2026",
+      "type": "article",
+      "url": "https://www.fool.com/investing/2026/08/06/jeff-bezos-company-stock-price-amazon/"
+    },
+    {
+      "id": "benzinga-2025",
+      "title": "Jeff Bezos once watched Amazon's stock collapse from $113 to $6",
+      "publisher": "Benzinga",
+      "year": "2025",
+      "type": "article",
+      "url": "https://benzinga.com/tech/25/05/45426247/jeff-bezos-once-watched-amazons-stock-collapse-from-113-to-6-but-held-on-to-the-belief-that-the-stock-is-not-the-company-heres-how-he-weathered-that-st"
+    },
+    {
+      "id": "benzinga-2024",
+      "title": "Reflection on Jeff Bezos' 2000 dotcom comments",
+      "publisher": "Benzinga",
+      "year": "2024",
+      "type": "article",
+      "url": "https://benzinga.com/markets/24/08/40193531/global-market-crash-sparks-reflection-on-jeff-bezos-2000-dotcom-comments-after-amazons-80-plunge-wer"
+    },
+    {
+      "id": "substack-erlichman",
+      "title": "How Amazon survived the dot-com bust",
+      "publisher": "Jon Erlichman",
+      "year": "",
+      "type": "article",
+      "url": "https://jonerlichman.substack.com/p/how-amazon-survived-the-dot-com-bust"
+    },
+    {
+      "id": "fastcompany",
+      "title": "The Inside Story Of Jeff Bezos's Fire Phone Debacle",
+      "publisher": "Fast Company",
+      "year": "2015",
+      "type": "article",
+      "url": "https://www.fastcompany.com/3039887/amazon"
+    },
+    {
+      "id": "fortune-flop",
+      "title": "4 reasons Amazon's Fire Phone was a flop",
+      "publisher": "Fortune / TIME",
+      "year": "2014",
+      "type": "article",
+      "url": "https://fortune.com/2014/10/24/4-reasons-amazons-fire-phone-was-a-flop/"
+    },
+    {
+      "id": "tunguz",
+      "title": "Bezos' Shareholder Letter in 2000",
+      "publisher": "Tomasz Tunguz",
+      "year": "2022",
+      "type": "article",
+      "url": "https://tomtunguz.com/jeff-bezos-2000-letter/"
+    }
+  ],
+  "order": 7,
+  "wikipedia": "Jeff Bezos"
+}

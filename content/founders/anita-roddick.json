@@ -1,0 +1,498 @@
+{
+  "slug": "anita-roddick",
+  "name": "Anita Roddick",
+  "wallName": "RODDICK",
+  "initials": "AR",
+  "role": "Founder of The Body Shop",
+  "companies": [
+    "The Body Shop"
+  ],
+  "industry": "Beauty & retail",
+  "group": "C",
+  "status": "published",
+  "descriptor": "The bank turned her down in a Bob Dylan T-shirt. The undertakers next door threatened to sue over the name.",
+  "lifespan": "1942–2007",
+  "portrait": {
+    "alt": "Initials of Anita Roddick"
+  },
+  "failureTypes": [
+    "Bank rejection",
+    "Tiny budget",
+    "Legal threat"
+  ],
+  "lessonTags": [
+    "Constraints shape the brand",
+    "Selling equity early",
+    "Values as marketing"
+  ],
+  "summary": "Anita Roddick opened the first Body Shop in Brighton in 1976 to support herself and her two daughters while her husband was abroad. The bank refused her loan until her husband came back with her in a suit and the family hotel as collateral. Her shop sat between two funeral parlours whose owners objected to the name, and its green paint was chosen to cover damp walls. She raised money for a second shop by selling a stake to a local garage owner, and by 1991 there were 700 branches.",
+  "researchNotes": [
+    "The size of Ian McGlinn's stake is reported as 50% or 22%; we don't give a figure.",
+    "Journalist Jon Entine reported that Roddick borrowed the name and early materials from a Berkeley shop also called The Body Shop, later paid to rename itself. We note this as reported."
+  ],
+  "related": [
+    "estee-lauder",
+    "yvon-chouinard"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "why",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1976",
+      "headline": "A shop to feed two daughters",
+      "dek": "",
+      "years": "1976",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1976 Roddick's husband Gordon planned to ride a horse from Buenos Aires to New York and would be away for about two years."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "moneyweek",
+            "encyclopedia",
+            "wikipedia"
+          ]
+        },
+        {
+          "paragraphs": [
+            "She decided to open a shop selling natural skin and hair products, so she could earn a living and still be home with her daughters in the evenings."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "moneyweek",
+            "encyclopedia",
+            "wikipedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "moneyweek",
+        "encyclopedia",
+        "wikipedia"
+      ]
+    },
+    {
+      "slug": "the-bank",
+      "number": "02",
+      "title": "THE REJECTION",
+      "kind": "story",
+      "kicker": "1976",
+      "headline": "\"Declined\"",
+      "dek": "",
+      "years": "1976",
+      "sections": [
+        {
+          "paragraphs": [
+            "To raise the £4,000 she needed, Roddick went to her bank in jeans and a Bob Dylan T-shirt, with her daughters in tow. The manager listened and declined."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "entrepreneur-1996",
+            "irish-times"
+          ]
+        },
+        {
+          "paragraphs": [
+            "A week later she returned with her husband, both in business suits. The bank lent the £4,000, with the family's hotel as collateral."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "entrepreneur-1996",
+            "irish-times"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A first-time founder needing £4,000.",
+        "decision": "Go to the bank in jeans and a T-shirt with her daughters.",
+        "challenge": "The manager declined.",
+        "consequence": "No loan.",
+        "response": "She returned a week later with her husband, both in suits, and got the loan.",
+        "sourceIds": [
+          "entrepreneur-1996",
+          "irish-times"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Loan needed",
+          "value": "£4,000",
+          "status": "reported",
+          "sourceIds": [
+            "entrepreneur-1996",
+            "irish-times"
+          ]
+        },
+        {
+          "label": "Collateral",
+          "value": "The family hotel",
+          "status": "reported",
+          "sourceIds": [
+            "entrepreneur-1996",
+            "irish-times"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "entrepreneur-1996",
+        "irish-times"
+      ]
+    },
+    {
+      "slug": "funeral-parlours",
+      "number": "03",
+      "title": "THE GRIND",
+      "kind": "story",
+      "kicker": "1976",
+      "headline": "Between two undertakers",
+      "dek": "",
+      "years": "1976",
+      "sections": [
+        {
+          "paragraphs": [
+            "She opened on 27 March 1976 in Kensington Gardens, Brighton, with 15 products made with a herbalist she found in the phone book. The shop sat between two funeral parlours, whose owners had a solicitor object to the name 'The Body Shop'."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "brighton-museums",
+            "post-magazine",
+            "hartford",
+            "moneyweek"
+          ]
+        },
+        {
+          "paragraphs": [
+            "The premises were so damp that green paint was chosen to hide the mould; green became the brand colour."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "brighton-museums",
+            "post-magazine",
+            "hartford",
+            "moneyweek"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Opened",
+          "value": "27 March 1976",
+          "status": "verified",
+          "sourceIds": [
+            "brighton-museums",
+            "post-magazine",
+            "hartford",
+            "moneyweek"
+          ]
+        },
+        {
+          "label": "Products at launch",
+          "value": "15",
+          "status": "reported",
+          "sourceIds": [
+            "brighton-museums",
+            "post-magazine",
+            "hartford",
+            "moneyweek"
+          ]
+        },
+        {
+          "label": "Neighbours",
+          "value": "Two funeral parlours",
+          "status": "reported",
+          "sourceIds": [
+            "brighton-museums",
+            "post-magazine",
+            "hartford",
+            "moneyweek"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "brighton-museums",
+        "post-magazine",
+        "hartford",
+        "moneyweek"
+      ]
+    },
+    {
+      "slug": "second-shop",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1976",
+      "headline": "Selling a stake to a garage owner",
+      "dek": "",
+      "years": "1976",
+      "sections": [
+        {
+          "paragraphs": [
+            "The first shop did well enough that she wanted a second. With no more bank money available, she sold a stake in the business to Ian McGlinn, a local garage owner, for £4,000."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "ebsco",
+            "giftshop",
+            "h2g2"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "The cost of that cheque",
+          "body": "McGlinn's stake later became worth many millions. It is often cited as an example of how expensive early equity can be."
+        }
+      ],
+      "decision": {
+        "question": "Wait until she could borrow again, or sell part of the company now?",
+        "options": [
+          {
+            "label": "Wait",
+            "note": "Keep full ownership."
+          },
+          {
+            "label": "Sell a stake to Ian McGlinn",
+            "note": "Grow now, give up equity.",
+            "chosen": true
+          }
+        ],
+        "outcome": "The £4,000 funded a second shop; the stake later became worth many millions.",
+        "status": "reported",
+        "sourceIds": [
+          "ebsco",
+          "giftshop",
+          "h2g2"
+        ]
+      },
+      "sourceIds": [
+        "ebsco",
+        "giftshop",
+        "h2g2"
+      ]
+    },
+    {
+      "slug": "700",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1976–1991",
+      "headline": "700 branches in fifteen years",
+      "dek": "",
+      "years": "1976–1991",
+      "sections": [
+        {
+          "paragraphs": [
+            "The Body Shop refused to test products on animals and featured campaigns such as Greenpeace's anti-whaling campaign as early as 1977."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "ebsco",
+            "mg",
+            "brighton-museums"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Fifteen years after opening, the little shop on a Brighton back street had grown to 700 branches."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "ebsco",
+            "mg",
+            "brighton-museums"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "If you think you're too small to have an impact, try going to bed with a mosquito.",
+        "speaker": "Anita Roddick",
+        "context": "as quoted by Entrepreneur",
+        "sourceId": "entrepreneur-2008"
+      },
+      "sourceIds": [
+        "ebsco",
+        "mg",
+        "brighton-museums"
+      ],
+      "photo": {
+        "file": "Thebodyshop.JPG",
+        "alt": "A Body Shop store front in Darmstadt, Germany",
+        "caption": "A Body Shop store in Darmstadt, Germany, in 2007, one of hundreds worldwide by then."
+      }
+    }
+  ],
+  "comeback": {
+    "pronoun": "she",
+    "title": "How Roddick built The Body Shop",
+    "intro": "Roddick started with almost no money and a bank that wouldn't take her seriously. She turned her constraints into the brand, and traded equity for growth when debt ran out.",
+    "steps": [
+      {
+        "title": "She went back to the bank differently",
+        "body": "She returned in a suit with a partner and collateral.",
+        "sourceIds": [
+          "entrepreneur-1996"
+        ]
+      },
+      {
+        "title": "She kept the range tiny",
+        "body": "She opened with 15 products.",
+        "sourceIds": [
+          "h2g2"
+        ]
+      },
+      {
+        "title": "She made a virtue of poverty",
+        "body": "Cheap green paint over damp walls became the brand colour.",
+        "sourceIds": [
+          "moneyweek"
+        ]
+      },
+      {
+        "title": "She raised equity when loans ran out",
+        "body": "Selling a stake to Ian McGlinn funded the second shop.",
+        "sourceIds": [
+          "ebsco",
+          "giftshop"
+        ]
+      },
+      {
+        "title": "She made her values the marketing",
+        "body": "No animal testing and campaigns gave the brand meaning.",
+        "sourceIds": [
+          "ebsco",
+          "mg"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Constraints can become identity",
+      "body": "Green paint and simple bottles became the Body Shop look.",
+      "practice": "List one limitation you could present as a deliberate choice."
+    },
+    {
+      "title": "Know what early equity costs",
+      "body": "The stake that funded shop two became hugely valuable.",
+      "practice": "Before selling equity, calculate what it would be worth if you succeed."
+    },
+    {
+      "title": "Presentation matters to lenders",
+      "body": "The same plan got a different answer in a suit.",
+      "practice": "Prepare your pitch for how the listener judges risk, not how you see it."
+    }
+  ],
+  "sources": [
+    {
+      "id": "moneyweek",
+      "title": "How Anita Roddick turned principles into profits",
+      "publisher": "MoneyWeek",
+      "year": "2007",
+      "type": "article",
+      "url": "https://moneyweek.com/31236/how-anita-roddick-turned-principles-into-profits"
+    },
+    {
+      "id": "encyclopedia",
+      "title": "Roddick, Anita Lucia",
+      "publisher": "Encyclopedia.com",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.encyclopedia.com/education/economics-magazines/roddick-anita-lucia"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Anita Roddick",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Anita_Roddick"
+    },
+    {
+      "id": "entrepreneur-1996",
+      "title": "The Natural",
+      "publisher": "Entrepreneur (Business Start-Ups)",
+      "year": "1996",
+      "type": "article",
+      "url": "https://www.entrepreneur.com/magazine/businessstartupsmagazine/1996/october/13366.html"
+    },
+    {
+      "id": "entrepreneur-2008",
+      "title": "Anita Roddick: Cosmetics With A Conscience",
+      "publisher": "Entrepreneur",
+      "year": "2008",
+      "type": "article",
+      "url": "https://www.entrepreneur.com/article/197688"
+    },
+    {
+      "id": "irish-times",
+      "title": "Pioneering Body Shop founder who fought for green issues",
+      "publisher": "The Irish Times",
+      "year": "2007",
+      "type": "article",
+      "url": "https://www.irishtimes.com/news/pioneering-body-shop-founder-who-fought-for-green-issues-1.962440"
+    },
+    {
+      "id": "brighton-museums",
+      "title": "Dame Anita Roddick",
+      "publisher": "Brighton & Hove Museums",
+      "year": "",
+      "type": "archive",
+      "url": "https://brightonmuseums.org.uk/?p=4696"
+    },
+    {
+      "id": "post-magazine",
+      "title": "Dame Anita Roddick",
+      "publisher": "The Post Magazine (Brighton history)",
+      "year": "",
+      "type": "article",
+      "url": "https://www.thepostmagazine.co.uk/brightonhistory/dame-anita-roddick"
+    },
+    {
+      "id": "hartford",
+      "title": "One Body Not Short Of Soul",
+      "publisher": "Hartford Business Journal",
+      "year": "",
+      "type": "article",
+      "url": "https://hartfordbusiness.com/article/one-body-not-short-of-soul/"
+    },
+    {
+      "id": "ebsco",
+      "title": "Anita Roddick",
+      "publisher": "EBSCO Research Starters",
+      "year": "",
+      "type": "archive",
+      "url": "https://ebsco.com/research-starters/biography/anita-roddick"
+    },
+    {
+      "id": "giftshop",
+      "title": "Anita Roddick obituary",
+      "publisher": "Gift Shop Magazine",
+      "year": "2007",
+      "type": "article",
+      "url": "https://giftshopmag.com/?p=38875"
+    },
+    {
+      "id": "h2g2",
+      "title": "Dame Anita Roddick: Founder of The Body Shop",
+      "publisher": "h2g2",
+      "year": "",
+      "type": "article",
+      "url": "https://www.h2g2.com/edited_entry/A28303850"
+    },
+    {
+      "id": "mg",
+      "title": "Dame body politic",
+      "publisher": "Mail & Guardian",
+      "year": "2007",
+      "type": "article",
+      "url": "https://mg.co.za/?p=304530"
+    }
+  ],
+  "order": 30,
+  "wikipedia": "Anita Roddick"
+}

@@ -1,0 +1,478 @@
+{
+  "slug": "soichiro-honda",
+  "name": "Soichiro Honda",
+  "wallName": "HONDA",
+  "initials": "SH",
+  "role": "Founder of Honda Motor Co.",
+  "companies": [
+    "Tokai Seiki",
+    "Honda"
+  ],
+  "industry": "Automotive",
+  "group": "B",
+  "status": "published",
+  "descriptor": "Toyota rejected 47 of his first 50 piston rings. Later a bombing raid and an earthquake destroyed his factories.",
+  "lifespan": "1906–1991",
+  "portrait": {
+    "alt": "Initials of Soichiro Honda"
+  },
+  "failureTypes": [
+    "Product rejected",
+    "Factories destroyed",
+    "Sold his company"
+  ],
+  "lessonTags": [
+    "Learning the hard skill",
+    "Starting over from scraps",
+    "Partnering for strengths"
+  ],
+  "summary": "Soichiro Honda's first manufacturing company made piston rings, and his first batch for Toyota mostly failed inspection. He fixed the process and built a 2,000-person supplier, only to lose one plant to a 1944 bombing raid and another to a 1945 earthquake. He sold what was left to Toyota, took a year off, and in 1946 started again making motors for bicycles. That became Honda Motor Co.",
+  "related": [
+    "henry-ford",
+    "james-dyson"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "piston-rings",
+      "number": "01",
+      "title": "THE FIRST FAILURE",
+      "kind": "story",
+      "kicker": "1936–1937",
+      "headline": "Three good rings out of fifty",
+      "dek": "",
+      "years": "1936–1937",
+      "sections": [
+        {
+          "paragraphs": [
+            "Honda was a successful mechanic in Hamamatsu, but wanted to manufacture rather than repair. In 1936 he started Tokai Seiki to make piston rings, working on them at night after a full day at his garage."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "honda-75",
+            "asme",
+            "aas"
+          ]
+        },
+        {
+          "paragraphs": [
+            "He had no formal training in metallurgy. When he submitted 50 rings to Toyota, only three passed inspection; the rest lacked enough silicon to seal properly."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "honda-75",
+            "asme",
+            "aas"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A mechanic trying to become a manufacturer.",
+        "decision": "Make piston rings without training in metallurgy.",
+        "challenge": "Only three of 50 rings passed Toyota's inspection.",
+        "consequence": "He had no product he could sell.",
+        "response": "He refined the process until the rings worked.",
+        "sourceIds": [
+          "honda-75",
+          "asme",
+          "aas"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Company",
+          "value": "Tokai Seiki, 1936",
+          "status": "verified",
+          "sourceIds": [
+            "honda-75",
+            "asme",
+            "aas"
+          ]
+        },
+        {
+          "label": "Rings submitted to Toyota",
+          "value": "50",
+          "status": "reported",
+          "sourceIds": [
+            "honda-75",
+            "asme",
+            "aas"
+          ]
+        },
+        {
+          "label": "Passed inspection",
+          "value": "3",
+          "status": "reported",
+          "sourceIds": [
+            "honda-75",
+            "asme",
+            "aas"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "honda-75",
+        "asme",
+        "aas"
+      ]
+    },
+    {
+      "slug": "the-fix",
+      "number": "02",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1937–1941",
+      "headline": "Learning the science, then supplying Toyota",
+      "dek": "",
+      "years": "1937–1941",
+      "sections": [
+        {
+          "paragraphs": [
+            "Honda refined the process until the rings worked. He would later hold around 100 patents, including one for piston design.",
+            "Tokai Seiki grew into a supplier of about 2,000 employees, making parts for Toyota and the aircraft maker Nakajima."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "asme",
+            "honda-75"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Patents in his career",
+          "value": "About 100",
+          "status": "reported",
+          "sourceIds": [
+            "asme",
+            "honda-75"
+          ]
+        },
+        {
+          "label": "Employees at Tokai Seiki",
+          "value": "About 2,000",
+          "status": "reported",
+          "sourceIds": [
+            "asme",
+            "honda-75"
+          ]
+        },
+        {
+          "label": "Customers",
+          "value": "Toyota, Nakajima",
+          "status": "reported",
+          "sourceIds": [
+            "asme",
+            "honda-75"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "asme",
+        "honda-75"
+      ]
+    },
+    {
+      "slug": "destroyed",
+      "number": "03",
+      "title": "THE COLLAPSE",
+      "kind": "story",
+      "kicker": "1941–1945",
+      "headline": "A bombing raid, then an earthquake",
+      "dek": "",
+      "years": "1941–1945",
+      "sections": [
+        {
+          "paragraphs": [
+            "During the war the government took control of Tokai Seiki. In 1944 a US B-29 raid destroyed its Yamashita plant. On 13 January 1945 the Mikawa earthquake collapsed the Iwata plant.",
+            "After the war Honda sold the salvageable remains of the company to Toyota for ¥450,000."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "spacedaily",
+            "honda-75"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Yamashita plant",
+          "value": "Destroyed by a B-29 raid, 1944",
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "spacedaily",
+            "honda-75"
+          ]
+        },
+        {
+          "label": "Iwata plant",
+          "value": "Collapsed in the 13 January 1945 earthquake",
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "spacedaily",
+            "honda-75"
+          ]
+        },
+        {
+          "label": "Sold remains to Toyota for",
+          "value": "¥450,000",
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "spacedaily",
+            "honda-75"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wikipedia",
+        "spacedaily",
+        "honda-75"
+      ]
+    },
+    {
+      "slug": "human-holiday",
+      "number": "04",
+      "title": "THE RESET",
+      "kind": "story",
+      "kicker": "1945–1946",
+      "headline": "A year off, then a shack and some engines",
+      "dek": "",
+      "years": "1945–1946",
+      "sections": [
+        {
+          "paragraphs": [
+            "With his company gone, Honda took what he called a year-long 'human holiday' and asked his wife to support him while he decided what to do next."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "yahoo",
+            "honda-heritage",
+            "wikipedia"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In October 1946 he used the proceeds of the sale to found the Honda Technical Research Institute in a small plant built from scrounged materials on the ruins of the old Yamashita site."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "yahoo",
+            "honda-heritage",
+            "wikipedia"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "A pause, not a quit",
+          "body": "Honda's year off is described in his own words as a 'human holiday'. He used the proceeds of the sale to Toyota to start again in 1946."
+        }
+      ],
+      "decision": {
+        "question": "Rebuild the parts business at once, or stop and decide what to make next?",
+        "options": [
+          {
+            "label": "Rebuild immediately",
+            "note": "Return to supplying parts."
+          },
+          {
+            "label": "Take a year off to think",
+            "note": "A 'human holiday', supported by his wife.",
+            "chosen": true
+          }
+        ],
+        "outcome": "In October 1946 he founded the Honda Technical Research Institute.",
+        "status": "recollection",
+        "sourceIds": [
+          "yahoo",
+          "honda-heritage",
+          "wikipedia"
+        ]
+      },
+      "sourceIds": [
+        "yahoo",
+        "honda-heritage",
+        "wikipedia"
+      ]
+    },
+    {
+      "slug": "honda-motor",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1948",
+      "headline": "Honda Motor Co.",
+      "dek": "",
+      "years": "1948",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1948 Honda began producing the Type A, a complete motorized bicycle with an engine of his own design. Honda Motor Co. was incorporated on 24 September 1948.",
+            "He reconnected with Takeo Fujisawa, whom he had known as a supplier, and the two built the company together, Honda on engineering and Fujisawa on business."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "detroitbureau",
+            "honda-75"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "Success is 99 percent failure.",
+        "speaker": "Soichiro Honda",
+        "context": "as quoted by Honda",
+        "sourceId": "honda-uk"
+      },
+      "sourceIds": [
+        "wikipedia",
+        "detroitbureau",
+        "honda-75"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Honda came back",
+    "intro": "Honda failed first on knowledge, then lost everything to events he could not control. Each time he restarted from what he still had: his skills and whatever money the ruins brought.",
+    "steps": [
+      {
+        "title": "He fixed the gap in his knowledge",
+        "body": "After Toyota rejected most of his rings, he refined the process until it worked.",
+        "sourceIds": [
+          "aas",
+          "asme"
+        ]
+      },
+      {
+        "title": "He sold what was left instead of clinging to it",
+        "body": "After the bombing and earthquake, he sold Tokai Seiki's remains to Toyota for ¥450,000.",
+        "sourceIds": [
+          "wikipedia"
+        ]
+      },
+      {
+        "title": "He stopped long enough to choose",
+        "body": "He took a year off before deciding what to build next.",
+        "sourceIds": [
+          "yahoo"
+        ]
+      },
+      {
+        "title": "He started small with the proceeds",
+        "body": "In 1946 he founded the Honda Technical Research Institute in a makeshift plant.",
+        "sourceIds": [
+          "wikipedia",
+          "honda-heritage"
+        ]
+      },
+      {
+        "title": "He found a partner for the business side",
+        "body": "Takeo Fujisawa joined him as Honda Motor Co. was formed in 1948.",
+        "sourceIds": [
+          "wikipedia",
+          "detroitbureau"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Rejection can point to a missing skill",
+      "body": "Toyota's inspection showed Honda what he did not know.",
+      "practice": "Ask the person who rejected you exactly what fell short, and learn that."
+    },
+    {
+      "title": "Sell the ruins, keep the knowledge",
+      "body": "Honda turned a destroyed company into seed money.",
+      "practice": "List the assets of a failed venture that still have a buyer."
+    },
+    {
+      "title": "Pair engineers with operators",
+      "body": "Fujisawa ran the business so Honda could build.",
+      "practice": "If you are the builder, find the person who loves running the numbers."
+    }
+  ],
+  "sources": [
+    {
+      "id": "honda-75",
+      "title": "75 Years History, Chapter I",
+      "publisher": "Honda Motor Co.",
+      "year": "",
+      "type": "company",
+      "url": "https://global.honda/en/about/history-digest/75years-history/chapter1/section1/"
+    },
+    {
+      "id": "honda-heritage",
+      "title": "Do You Remember September 24, 1948?",
+      "publisher": "Honda Motor Co.",
+      "year": "",
+      "type": "company",
+      "url": "https://global.honda/en/heritage/episodes/1948doyouremember.html"
+    },
+    {
+      "id": "honda-uk",
+      "title": "World of Honda: history",
+      "publisher": "Honda UK",
+      "year": "",
+      "type": "company",
+      "url": "https://www.honda.co.uk/cars/world-of-honda/past/history.html"
+    },
+    {
+      "id": "asme",
+      "title": "Soichiro Honda",
+      "publisher": "ASME",
+      "year": "",
+      "type": "article",
+      "url": "https://www.asme.org/topics-resources/content/soichiro-honda"
+    },
+    {
+      "id": "aas",
+      "title": "Honda Soichiro and the Rise of Japan's Postwar Motor Vehicle Industry",
+      "publisher": "Association for Asian Studies",
+      "year": "",
+      "type": "article",
+      "url": "https://www.asianstudies.org/eaa/honda-soichiro-and-the-rise-of-japans-postwar-motor-vehicle-industry/",
+      "author": "Jeffrey W. Alexander"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Soichiro Honda",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Soichiro_Honda"
+    },
+    {
+      "id": "spacedaily",
+      "title": "Honda's founding",
+      "publisher": "SpaceDaily",
+      "year": "2026",
+      "type": "article",
+      "url": "https://spacedaily.com/?p=769337"
+    },
+    {
+      "id": "yahoo",
+      "title": "September 24: Soichiro Honda incorporates the Honda Motor Co.",
+      "publisher": "Yahoo Autos",
+      "year": "",
+      "type": "article",
+      "url": "https://autos.yahoo.com/blogs/motoramic/sept-24-soichiro-honda-incorporates-honda-motor-co-125937751.html"
+    },
+    {
+      "id": "detroitbureau",
+      "title": "Honda history",
+      "publisher": "The Detroit Bureau",
+      "year": "",
+      "type": "article",
+      "url": "https://thedetroitbureau.com/?p=244145"
+    }
+  ],
+  "order": 16,
+  "wikipedia": "Soichiro Honda"
+}

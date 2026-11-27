@@ -1,0 +1,474 @@
+{
+  "slug": "estee-lauder",
+  "name": "Estée Lauder",
+  "wallName": "LAUDER",
+  "initials": "EL",
+  "role": "Co-founder of Estée Lauder Companies (with Joseph Lauder)",
+  "companies": [
+    "Estée Lauder Companies"
+  ],
+  "industry": "Beauty",
+  "group": "C",
+  "status": "published",
+  "descriptor": "Saks Fifth Avenue's buyer had no interest, no space and no budget for her creams. She kept asking.",
+  "lifespan": "1908–2004",
+  "portrait": {
+    "alt": "Initials of Estée Lauder"
+  },
+  "failureTypes": [
+    "Retail rejection",
+    "Tiny start",
+    "Years of slow growth"
+  ],
+  "lessonTags": [
+    "Free samples",
+    "Persistence with one key buyer",
+    "Selling in person"
+  ],
+  "summary": "Estée Lauder learned to make face creams from her uncle, a chemist, and spent years selling them to friends and beauty salons. She wanted her products in Saks Fifth Avenue, whose buyer at first had no interest. In 1946 she and her husband launched their company from a former restaurant kitchen, and in 1947 Saks placed an $800 order that sold out in two days.",
+  "researchNotes": [
+    "Sources give 1946 or 1947 for the first Saks order; we follow the company's own history (1947).",
+    "Lauder's story is one of rejection and slow building rather than a business collapse."
+  ],
+  "related": [
+    "madam-cj-walker",
+    "mary-kay-ash"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "uncle-john",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1924",
+      "headline": "An uncle with a laboratory in the stable",
+      "dek": "",
+      "years": "1924",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1924, when Estée (then Esty) was about 16, her uncle John Schotz, a chemist, arrived from Hungary and set up New Way Laboratories to make creams and shampoos."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "fee",
+            "elc",
+            "entrepreneur"
+          ]
+        },
+        {
+          "paragraphs": [
+            "He made his products first in the family kitchen and then in a stable behind the house. She watched, learned how to formulate creams, and sold them to classmates."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "fee",
+            "elc",
+            "entrepreneur"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "fee",
+        "elc",
+        "entrepreneur"
+      ]
+    },
+    {
+      "slug": "salons",
+      "number": "02",
+      "title": "THE GRIND",
+      "kind": "story",
+      "kicker": "1930s",
+      "headline": "Free samples in beauty salons",
+      "dek": "",
+      "years": "1930s",
+      "sections": [
+        {
+          "paragraphs": [
+            "For years she refined her uncle's creams on her kitchen stove and sold them to beauty salons, where she also gave facials.",
+            "She built a loyal following by handing out free samples, a practice she kept for the rest of her career."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "encyclopedia-2",
+            "encyclopedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "encyclopedia-2",
+        "encyclopedia"
+      ]
+    },
+    {
+      "slug": "saks-no",
+      "number": "03",
+      "title": "THE REJECTION",
+      "kind": "story",
+      "kicker": "1940s",
+      "headline": "Saks didn't want her",
+      "dek": "",
+      "years": "1940s",
+      "sections": [
+        {
+          "paragraphs": [
+            "Lauder decided to sell only through upscale department stores, and her first target was Saks Fifth Avenue.",
+            "The store's cosmetics buyer had no interest, no space and no budget for her tiny product line."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "entrepreneur",
+            "fee-2"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A small cream line aiming for prestige stores.",
+        "decision": "Sell only through upscale department stores, starting with Saks.",
+        "challenge": "Saks's buyer had no interest, space or budget.",
+        "consequence": "Years more of salon sales before the first order.",
+        "response": "She kept building demand and kept going back.",
+        "sourceIds": [
+          "entrepreneur",
+          "fee-2"
+        ]
+      },
+      "sourceIds": [
+        "entrepreneur",
+        "fee-2"
+      ]
+    },
+    {
+      "slug": "the-kitchen",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1945–1946",
+      "headline": "A company run from a restaurant kitchen",
+      "dek": "",
+      "years": "1945–1946",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1945 Estée and her husband Joseph rented the kitchen of a former restaurant to make their products, and in 1946 they launched Estée Lauder."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "albawaba",
+            "elc-founder",
+            "jwa"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Joseph ran production and the finances; Estée ran sales and marketing. Their son Leonard ran errands."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "albawaba",
+            "elc-founder",
+            "jwa"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Company launched",
+          "value": "1946",
+          "status": "verified",
+          "sourceIds": [
+            "albawaba",
+            "elc-founder",
+            "jwa"
+          ]
+        },
+        {
+          "label": "First factory",
+          "value": "A former restaurant kitchen",
+          "status": "reported",
+          "sourceIds": [
+            "albawaba",
+            "elc-founder",
+            "jwa"
+          ]
+        },
+        {
+          "label": "Roles",
+          "value": "Estée: sales; Joseph: production and money",
+          "status": "reported",
+          "sourceIds": [
+            "albawaba",
+            "elc-founder",
+            "jwa"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "albawaba",
+        "elc-founder",
+        "jwa"
+      ]
+    },
+    {
+      "slug": "jars-of-hope",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1947",
+      "headline": "$800 at Saks, sold out in two days",
+      "dek": "",
+      "years": "1947",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1947 Saks Fifth Avenue placed its first order, $800 of products. It sold out in two days."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "elc-founder",
+            "beautylish",
+            "lipress"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Lauder gave free samples with each purchase, a technique that later became standard in the industry."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "elc-founder",
+            "beautylish",
+            "lipress"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "We were selling jars of hope.",
+        "speaker": "Estée Lauder",
+        "context": "recalling the early years",
+        "sourceId": "lipress"
+      },
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "1946 or 1947?",
+          "body": "Sources give 1946 or 1947 for the first Saks order. We follow the company's own history (1947)."
+        }
+      ],
+      "decision": {
+        "question": "Rely on the store to sell her line, or make the first order sell herself?",
+        "options": [
+          {
+            "label": "Leave it to the store",
+            "note": "Wait and hope."
+          },
+          {
+            "label": "Give samples with every purchase",
+            "note": "Make customers try the product.",
+            "chosen": true
+          }
+        ],
+        "outcome": "The order sold out in two days, and sampling became her signature.",
+        "status": "reported",
+        "sourceIds": [
+          "elc-founder",
+          "beautylish",
+          "lipress"
+        ]
+      },
+      "facts": [
+        {
+          "label": "First Saks order",
+          "value": "$800, 1947",
+          "status": "verified",
+          "sourceIds": [
+            "elc-founder",
+            "beautylish",
+            "lipress"
+          ]
+        },
+        {
+          "label": "Sold out in",
+          "value": "Two days",
+          "status": "reported",
+          "sourceIds": [
+            "elc-founder",
+            "beautylish",
+            "lipress"
+          ]
+        },
+        {
+          "label": "Sales method",
+          "value": "Free samples with every purchase",
+          "status": "reported",
+          "sourceIds": [
+            "elc-founder",
+            "beautylish",
+            "lipress"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "elc-founder",
+        "beautylish",
+        "lipress"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "she",
+    "title": "How Lauder broke through",
+    "intro": "Lauder's breakthrough took about two decades of small sales. She won Saks by building proof the store couldn't ignore, then using samples to make the order sell.",
+    "steps": [
+      {
+        "title": "She learned the product from the inside",
+        "body": "Her uncle taught her to make creams, so she could improve them herself.",
+        "sourceIds": [
+          "elc",
+          "fee"
+        ]
+      },
+      {
+        "title": "She built demand one customer at a time",
+        "body": "Facials and free samples in salons built a following.",
+        "sourceIds": [
+          "encyclopedia-2"
+        ]
+      },
+      {
+        "title": "She aimed at one prestige buyer",
+        "body": "She targeted Saks Fifth Avenue and kept at it after being turned away.",
+        "sourceIds": [
+          "entrepreneur",
+          "fee-2"
+        ]
+      },
+      {
+        "title": "She kept costs tiny",
+        "body": "The company started in a rented former restaurant kitchen, with the family as staff.",
+        "sourceIds": [
+          "albawaba",
+          "jwa"
+        ]
+      },
+      {
+        "title": "She made the first order sell",
+        "body": "Free samples helped Saks's $800 order sell out in two days.",
+        "sourceIds": [
+          "beautylish"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Samples beat pitches",
+      "body": "Lauder let customers feel the product.",
+      "practice": "Give away a small version of your product to the people whose word matters most."
+    },
+    {
+      "title": "Pick the buyer that changes everything",
+      "body": "One Saks order made Lauder credible.",
+      "practice": "Name the one customer whose 'yes' would convince all the others."
+    },
+    {
+      "title": "Know your product well enough to make it",
+      "body": "Lauder could reformulate her own creams.",
+      "practice": "Learn the core of how your product is made, even if others produce it."
+    }
+  ],
+  "sources": [
+    {
+      "id": "fee",
+      "title": "Josephine Esther: America's First Cosmetics Queen",
+      "publisher": "Foundation for Economic Education",
+      "year": "",
+      "type": "article",
+      "url": "https://fee.org/articles/josephine-esther-americas-first-cosmetics-queen/"
+    },
+    {
+      "id": "fee-2",
+      "title": "Estée Lauder and Saks Fifth Avenue",
+      "publisher": "Foundation for Economic Education",
+      "year": "",
+      "type": "article",
+      "url": "https://fee.org/?p=16408"
+    },
+    {
+      "id": "elc",
+      "title": "Our Founder: The Estée Story",
+      "publisher": "The Estée Lauder Companies",
+      "year": "",
+      "type": "company",
+      "url": "https://www.elcompanies.com/es/who-we-are/the-lauder-family/the-estee-story"
+    },
+    {
+      "id": "elc-founder",
+      "title": "Our Founder",
+      "publisher": "The Estée Lauder Companies",
+      "year": "",
+      "type": "company",
+      "url": "https://www.elcompanies.com/en-gb/who-we-are/our-heritage/our-founder"
+    },
+    {
+      "id": "entrepreneur",
+      "title": "Estee Lauder Biography",
+      "publisher": "Entrepreneur",
+      "year": "",
+      "type": "article",
+      "url": "https://www.entrepreneur.com/growing-a-business/estee-lauder/197658"
+    },
+    {
+      "id": "encyclopedia",
+      "title": "Estee Lauder",
+      "publisher": "Encyclopedia.com",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/estee-lauder"
+    },
+    {
+      "id": "encyclopedia-2",
+      "title": "Lauder, Estee",
+      "publisher": "Encyclopedia.com",
+      "year": "",
+      "type": "archive",
+      "url": "https://encyclopedia.com/education/economics-magazines/lauder-estee"
+    },
+    {
+      "id": "albawaba",
+      "title": "Facts about Estée Lauder",
+      "publisher": "Albawaba",
+      "year": "",
+      "type": "article",
+      "url": "https://www.albawaba.com/business/facts-estee-lauder-1436333"
+    },
+    {
+      "id": "jwa",
+      "title": "Estée Lauder",
+      "publisher": "Jewish Women's Archive",
+      "year": "",
+      "type": "archive",
+      "url": "https://jwa.org/comment/2861"
+    },
+    {
+      "id": "beautylish",
+      "title": "History of the Estée Lauder brand",
+      "publisher": "Beautylish",
+      "year": "",
+      "type": "article",
+      "url": "https://www.beautylish.com/a/vxqrv/history-of-estee-lauder-brand"
+    },
+    {
+      "id": "lipress",
+      "title": "How Estée Lauder Built a Makeup Empire With Long Island Ties",
+      "publisher": "Long Island Press",
+      "year": "2021",
+      "type": "article",
+      "url": "https://longislandpress.com/2021/05/17/how-estee-lauder-built-a-makeup-empire-with-long-island-ties"
+    }
+  ],
+  "order": 22,
+  "wikipedia": "Estée Lauder"
+}

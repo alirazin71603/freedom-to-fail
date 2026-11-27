@@ -1,0 +1,432 @@
+{
+  "slug": "evan-williams",
+  "name": "Evan Williams",
+  "wallName": "WILLIAMS",
+  "initials": "EW",
+  "role": "Co-founder of Pyra Labs (Blogger), Twitter and Medium",
+  "companies": [
+    "Pyra Labs / Blogger",
+    "Odeo",
+    "Twitter",
+    "Medium"
+  ],
+  "industry": "Media & software",
+  "group": "D",
+  "status": "published",
+  "descriptor": "His podcasting startup was flattened by iTunes. He bought it back from investors with his own money, and kept the side project: Twitter.",
+  "lifespan": "b. 1972",
+  "portrait": {
+    "alt": "Initials of Evan Williams"
+  },
+  "failureTypes": [
+    "Product made obsolete",
+    "Startup failure",
+    "Investor exit"
+  ],
+  "lessonTags": [
+    "Pivoting",
+    "Treating investors fairly",
+    "Side projects"
+  ],
+  "summary": "Evan Williams, a Nebraska farm boy who dropped out of college, had several business failures before co-founding Pyra Labs, which created Blogger and sold to Google. He then backed and ran Odeo, a podcasting startup, just before Apple built podcasts into iTunes and made Odeo irrelevant. In 2006 he used his own money to buy the company back from its investors so they got their money back. Inside it was a side project called Twitter.",
+  "researchNotes": [
+    "Twitter's origin story is disputed; accounts differ on the roles of Noah Glass, Jack Dorsey, Biz Stone and Williams. We describe Odeo as co-founded by Glass and Williams.",
+    "Reports put the buy-back at about $2 million to $5 million."
+  ],
+  "related": [
+    "reid-hoffman",
+    "stewart-butterfield"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "blogger",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1999–2003",
+      "headline": "Pyra Labs and Blogger",
+      "dek": "",
+      "years": "1999–2003",
+      "sections": [
+        {
+          "paragraphs": [
+            "After several business failures, Williams co-founded Pyra Labs in 1999 with Meg Hourihan to make project-management software.",
+            "Inside Pyra, Williams built a tool for publishing personal commentary on the web, called Blogger. Google bought it in 2003."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "hibt",
+            "britannica",
+            "wikipedia"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Pyra Labs founded",
+          "value": "1999",
+          "status": "verified",
+          "sourceIds": [
+            "hibt",
+            "britannica",
+            "wikipedia"
+          ]
+        },
+        {
+          "label": "Product",
+          "value": "Blogger",
+          "status": "reported",
+          "sourceIds": [
+            "hibt",
+            "britannica",
+            "wikipedia"
+          ]
+        },
+        {
+          "label": "Bought by",
+          "value": "Google, 2003",
+          "status": "verified",
+          "sourceIds": [
+            "hibt",
+            "britannica",
+            "wikipedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hibt",
+        "britannica",
+        "wikipedia"
+      ]
+    },
+    {
+      "slug": "odeo",
+      "number": "02",
+      "title": "THE NEXT BET",
+      "kind": "story",
+      "kicker": "2004–2005",
+      "headline": "Odeo, a podcasting platform",
+      "dek": "",
+      "years": "2004–2005",
+      "sections": [
+        {
+          "paragraphs": [
+            "Williams left Google in 2004 to co-found Odeo, a podcasting company built on technology by Noah Glass and funded by Charles River Ventures.",
+            "Biz Stone joined in 2005."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "britannica",
+            "odeo-wiki",
+            "nbc"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "britannica",
+        "odeo-wiki",
+        "nbc"
+      ]
+    },
+    {
+      "slug": "itunes",
+      "number": "03",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "2005–2006",
+      "headline": "Apple moves into podcasts",
+      "dek": "",
+      "years": "2005–2006",
+      "sections": [
+        {
+          "paragraphs": [
+            "Soon after Odeo launched in 2005, Apple added podcasting to iTunes, making Odeo's platform irrelevant."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "nbc",
+            "techcrunch-buyback",
+            "lithub"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Odeo faced dozens of competitors. Williams spoke publicly about its mistakes, and the company appeared to be going nowhere."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "nbc",
+            "techcrunch-buyback",
+            "lithub"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A podcasting start-up just after launch.",
+        "decision": "Build a podcast platform.",
+        "challenge": "Apple added podcasting to iTunes.",
+        "consequence": "Odeo's platform became irrelevant.",
+        "response": "The team experimented with new ideas, including Twttr.",
+        "sourceIds": [
+          "nbc",
+          "techcrunch-buyback",
+          "lithub"
+        ]
+      },
+      "sourceIds": [
+        "nbc",
+        "techcrunch-buyback",
+        "lithub"
+      ]
+    },
+    {
+      "slug": "buyback",
+      "number": "04",
+      "title": "THE HARD CHOICE",
+      "kind": "story",
+      "kicker": "2006",
+      "headline": "Buying the failure back",
+      "dek": "",
+      "years": "2006",
+      "sections": [
+        {
+          "paragraphs": [
+            "Meanwhile, an Odeo side project called Twttr launched in July 2006. Williams told investors about it, and offered to buy back their stock to save them a loss.",
+            "In autumn 2006 he and the staff formed Obvious Corp, which bought Odeo's assets, including Twitter, for a price that returned the investors' money."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "techcrunch-2008",
+            "techcrunch-buyback",
+            "jarvis",
+            "fortune"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "Whose idea was Twitter?",
+          "body": "Accounts differ on the roles of Noah Glass, Jack Dorsey, Biz Stone and Evan Williams in creating Twitter."
+        }
+      ],
+      "decision": {
+        "question": "Let Odeo fail, or buy it back so investors got their money?",
+        "options": [
+          {
+            "label": "Let it fail",
+            "note": "Investors lose their money."
+          },
+          {
+            "label": "Buy back the stock",
+            "note": "Pay out of his own pocket.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Obvious Corp bought Odeo's assets, including Twitter.",
+        "status": "verified",
+        "sourceIds": [
+          "techcrunch-2008",
+          "techcrunch-buyback",
+          "jarvis",
+          "fortune"
+        ]
+      },
+      "sourceIds": [
+        "techcrunch-2008",
+        "techcrunch-buyback",
+        "jarvis",
+        "fortune"
+      ]
+    },
+    {
+      "slug": "twitter",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "2007–",
+      "headline": "The side project",
+      "dek": "",
+      "years": "2007–",
+      "sections": [
+        {
+          "paragraphs": [
+            "Twitter was spun out as its own company and grew into one of the world's best-known social networks."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "fortune",
+            "techcrunch-2010"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Some Odeo investors had chosen to take their money back rather than keep a stake in Twitter."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "fortune",
+            "techcrunch-2010"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "fortune",
+        "techcrunch-2010"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Williams came back",
+    "intro": "Odeo lost its market overnight. Williams came back by letting the team look for new ideas, then taking the risk off his investors and onto himself.",
+    "steps": [
+      {
+        "title": "He admitted the mistakes publicly",
+        "body": "He spoke openly about where Odeo went wrong.",
+        "sourceIds": [
+          "techcrunch-buyback"
+        ]
+      },
+      {
+        "title": "He let a side project grow",
+        "body": "Twttr launched inside Odeo in 2006.",
+        "sourceIds": [
+          "techcrunch-2008"
+        ]
+      },
+      {
+        "title": "He told investors the truth",
+        "body": "He described the Twitter project and offered a buy-back.",
+        "sourceIds": [
+          "jarvis"
+        ]
+      },
+      {
+        "title": "He paid out of his own pocket",
+        "body": "The buy-back made investors whole.",
+        "sourceIds": [
+          "techcrunch-buyback",
+          "fortune"
+        ]
+      },
+      {
+        "title": "He gave the new idea its own company",
+        "body": "Obvious Corp held Twitter, which was later spun out.",
+        "sourceIds": [
+          "techcrunch-2008"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "A giant can erase your market",
+      "body": "iTunes made Odeo irrelevant.",
+      "practice": "Ask what happens to you if the biggest player builds your feature for free."
+    },
+    {
+      "title": "Protect your reputation with investors",
+      "body": "Williams made his investors whole.",
+      "practice": "Decide in advance how you'd treat backers if the business fails."
+    },
+    {
+      "title": "Give side projects room",
+      "body": "Twitter started as an experiment.",
+      "practice": "Set aside a small amount of team time for experiments."
+    }
+  ],
+  "sources": [
+    {
+      "id": "hibt",
+      "title": "Twitter, Medium and Blogger: Ev Williams",
+      "publisher": "How I Built This with Guy Raz",
+      "year": "2024",
+      "type": "interview",
+      "url": "https://metacast.app/podcast/how-i-built-this-with-guy-raz/CAByD7vI/twitter-medium-and-blogger-ev-williams/SUbHJbY3"
+    },
+    {
+      "id": "britannica",
+      "title": "Evan Williams",
+      "publisher": "Britannica",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.britannica.com/biography/Evan-Williams"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Evan Williams (Internet entrepreneur)",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Evan_Williams_(Internet_entrepreneur)"
+    },
+    {
+      "id": "odeo-wiki",
+      "title": "Odeo",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Odeo"
+    },
+    {
+      "id": "nbc",
+      "title": "How Twitter was founded",
+      "publisher": "NBC News (Business Insider)",
+      "year": "2011",
+      "type": "article",
+      "url": "https://www.nbcnews.com/id/wbna42577600"
+    },
+    {
+      "id": "techcrunch-buyback",
+      "title": "Odeo Bought Back From Investors",
+      "publisher": "TechCrunch",
+      "year": "2006",
+      "type": "article",
+      "url": "https://techcrunch.com/?p=3449"
+    },
+    {
+      "id": "techcrunch-2008",
+      "title": "Odeo Giving It Another Go",
+      "publisher": "TechCrunch",
+      "year": "2008",
+      "type": "article",
+      "url": "https://techcrunch.com/?p=19863"
+    },
+    {
+      "id": "techcrunch-2010",
+      "title": "Nailed It (Not): Our First Twitter Post, Circa 2006",
+      "publisher": "TechCrunch",
+      "year": "2010",
+      "type": "article",
+      "url": "https://techcrunch.com/2010/09/02/nailed-it-not-our-first-twitter-post-circa-2006/amp/"
+    },
+    {
+      "id": "lithub",
+      "title": "'What is That? It's Nothing.' On the Unlikely Origins of Twitter",
+      "publisher": "Literary Hub",
+      "year": "",
+      "type": "article",
+      "url": "https://lithub.com/what-is-that-its-nothing-on-the-unlikely-origins-of-twitter"
+    },
+    {
+      "id": "jarvis",
+      "title": "Before they were famous: startup pivots (Twitter)",
+      "publisher": "Alexander Jarvis",
+      "year": "",
+      "type": "article",
+      "url": "https://www.alexanderjarvis.com/before-they-were-famous-15-startup-pivot-to-fame-6-twitter-and-turntable/"
+    },
+    {
+      "id": "fortune",
+      "title": "I was wrong about Twitter",
+      "publisher": "Fortune",
+      "year": "2013",
+      "type": "article",
+      "url": "https://fortune.com/2013/09/13/i-was-wrong-about-twitter/"
+    }
+  ],
+  "order": 33,
+  "wikipedia": "Evan Williams (Internet entrepreneur)"
+}

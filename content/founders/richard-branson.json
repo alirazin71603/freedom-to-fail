@@ -1,0 +1,426 @@
+{
+  "slug": "richard-branson",
+  "name": "Richard Branson",
+  "wallName": "BRANSON",
+  "initials": "RB",
+  "role": "Founder of Virgin Group",
+  "companies": [
+    "Student magazine",
+    "Virgin Records",
+    "Virgin Group"
+  ],
+  "industry": "Conglomerate",
+  "group": "E",
+  "status": "published",
+  "descriptor": "Arrested at 20 for a tax scheme. Twenty years later his bankers forced him to sell the record company he loved.",
+  "lifespan": "b. 1950",
+  "portrait": {
+    "alt": "Initials of Richard Branson"
+  },
+  "failureTypes": [
+    "Arrest",
+    "Cash crisis",
+    "Forced sale"
+  ],
+  "lessonTags": [
+    "Owning mistakes",
+    "Brand building",
+    "Sacrificing to survive"
+  ],
+  "summary": "Richard Branson struggled at school with dyslexia, failed at growing Christmas trees and breeding budgerigars, and left school at 16 to run Student magazine. Its record ads became a mail-order business called Virgin. In 1971, short of cash, he sold records declared for export without paying purchase tax; he was arrested, spent a night in jail, and agreed to pay a large settlement, with his mother pledging her home. In 1992, with Virgin Atlantic in financial trouble, his bankers pushed him to sell Virgin Music to Thorn EMI.",
+  "researchNotes": [
+    "Sources give £60,000 or about $90,000 for the 1971 settlement."
+  ],
+  "related": [
+    "frederick-smith",
+    "anita-roddick"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "early-failures",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1960s",
+      "headline": "Christmas trees, budgies and Student",
+      "dek": "",
+      "years": "1960s",
+      "sections": [
+        {
+          "paragraphs": [
+            "Branson struggled at school because of dyslexia. As a teenager he tried growing Christmas trees and breeding budgerigars; both failed.",
+            "At 16 he left school to run Student, a youth magazine he launched in 1966 with Nik Powell. Its first edition sold $8,000 of advertising."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wral",
+            "wikipedia",
+            "biography"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wral",
+        "wikipedia",
+        "biography"
+      ]
+    },
+    {
+      "slug": "virgin",
+      "number": "02",
+      "title": "THE START",
+      "kind": "story",
+      "kicker": "1970–1971",
+      "headline": "Records by mail",
+      "dek": "",
+      "years": "1970–1971",
+      "sections": [
+        {
+          "paragraphs": [
+            "Record adverts in Student did so well that Branson started a discount mail-order record business, Virgin, in 1970, to keep the magazine afloat.",
+            "When a postal strike threatened mail order, he and Powell opened a record shop on Oxford Street in London."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "encyclopedia",
+            "wral"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "encyclopedia",
+        "wral"
+      ]
+    },
+    {
+      "slug": "arrest",
+      "number": "03",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "1971",
+      "headline": "A night in jail",
+      "dek": "",
+      "years": "1971",
+      "sections": [
+        {
+          "paragraphs": [
+            "To pay off an overdraft, Branson pretended to buy records for export to avoid the purchase tax on sales within Britain. The scheme was quickly uncovered.",
+            "He was arrested and spent a night in jail. His mother secured his bail by pledging her home. He agreed to pay £60,000 to avoid prosecution."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "success",
+            "entrepreneur",
+            "encyclopedia"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "How much he paid",
+          "body": "Sources give £60,000 or about $90,000 for the 1971 settlement."
+        }
+      ],
+      "breakdown": {
+        "situation": "A young record business with an overdraft.",
+        "decision": "Avoid purchase tax by faking export sales.",
+        "challenge": "The scheme was quickly uncovered.",
+        "consequence": "He spent a night in jail and agreed to pay £60,000.",
+        "response": "He paid it and kept building Virgin legitimately.",
+        "sourceIds": [
+          "success",
+          "entrepreneur",
+          "encyclopedia"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Year",
+          "value": "1971",
+          "status": "verified",
+          "sourceIds": [
+            "success",
+            "entrepreneur",
+            "encyclopedia"
+          ]
+        },
+        {
+          "label": "Settlement",
+          "value": "£60,000",
+          "status": "verified",
+          "sourceIds": [
+            "success",
+            "entrepreneur",
+            "encyclopedia"
+          ]
+        },
+        {
+          "label": "Bail secured by",
+          "value": "His mother pledging her home",
+          "status": "verified",
+          "sourceIds": [
+            "success",
+            "entrepreneur",
+            "encyclopedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "success",
+        "entrepreneur",
+        "encyclopedia"
+      ]
+    },
+    {
+      "slug": "airline",
+      "number": "04",
+      "title": "THE GROWTH",
+      "kind": "story",
+      "kicker": "1972–1991",
+      "headline": "Tubular Bells to Virgin Atlantic",
+      "dek": "",
+      "years": "1972–1991",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1973 the Virgin label's first signed artist, Mike Oldfield, released Tubular Bells, which spent 247 weeks on the UK charts."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wral-2",
+            "entrepreneur"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In 1984 Branson formed Virgin Atlantic. By the early 1990s the airline's finances were shaky."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "wral-2",
+            "entrepreneur"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Tubular Bells on UK charts",
+          "value": "247 weeks",
+          "status": "verified",
+          "sourceIds": [
+            "wral-2",
+            "entrepreneur"
+          ]
+        },
+        {
+          "label": "Virgin Atlantic formed",
+          "value": "1984",
+          "status": "verified",
+          "sourceIds": [
+            "wral-2",
+            "entrepreneur"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wral-2",
+        "entrepreneur"
+      ],
+      "photo": {
+        "file": "Virgin Atlantic G-VIRG by Steve Fitzgerald.jpg",
+        "alt": "Virgin Atlantic Boeing 747 Maiden Voyager, G-VIRG, in 1985",
+        "caption": "Maiden Voyager, the Boeing 747 that flew Virgin Atlantic's first scheduled service in June 1984 (photographed 1985)."
+      }
+    },
+    {
+      "slug": "the-sale",
+      "number": "05",
+      "title": "THE HARD CHOICE",
+      "kind": "story",
+      "kicker": "1992",
+      "headline": "Selling the record business",
+      "dek": "",
+      "years": "1992",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1992 Branson's bankers pushed him to sell Virgin Music to Thorn EMI to raise cash for the airline. He did so, against his wife's advice, for about £500 million."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "entrepreneur",
+            "success",
+            "wikiwand"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Branson said he wept when the sale was completed, because the record business was where Virgin began."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "entrepreneur",
+            "success",
+            "wikiwand"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Keep Virgin Music, or sell it to save the airline?",
+        "options": [
+          {
+            "label": "Keep the record company",
+            "note": "The business he loved."
+          },
+          {
+            "label": "Sell to Thorn EMI",
+            "note": "About £500 million for the airline.",
+            "chosen": true
+          }
+        ],
+        "outcome": "The airline survived; Branson said he wept at the sale.",
+        "status": "verified",
+        "sourceIds": [
+          "entrepreneur",
+          "success",
+          "wikiwand"
+        ]
+      },
+      "sourceIds": [
+        "entrepreneur",
+        "success",
+        "wikiwand"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Branson came back",
+    "intro": "Branson's comebacks came from paying for his mistakes and, later, giving up something he loved to keep the larger group alive.",
+    "steps": [
+      {
+        "title": "He kept trying after small failures",
+        "body": "Trees and budgies came before Student.",
+        "sourceIds": [
+          "wikipedia"
+        ]
+      },
+      {
+        "title": "He paid for his mistake",
+        "body": "He settled the 1971 tax case rather than go to trial.",
+        "sourceIds": [
+          "success"
+        ]
+      },
+      {
+        "title": "He followed what was working",
+        "body": "Record ads became a record business.",
+        "sourceIds": [
+          "encyclopedia"
+        ]
+      },
+      {
+        "title": "He used one brand across industries",
+        "body": "Virgin moved from records into airlines.",
+        "sourceIds": [
+          "wral-2"
+        ]
+      },
+      {
+        "title": "He sold what he loved to save the rest",
+        "body": "Selling Virgin Music kept the airline flying.",
+        "sourceIds": [
+          "entrepreneur",
+          "wikiwand"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Follow the part that works",
+      "body": "Student's record ads outperformed the magazine.",
+      "practice": "Find which part of your business makes the most money and why."
+    },
+    {
+      "title": "Shortcuts have a price",
+      "body": "The tax scheme nearly ended Virgin.",
+      "practice": "List any shortcut you're tempted by and what it would cost if caught."
+    },
+    {
+      "title": "Be willing to sell to survive",
+      "body": "Selling Virgin Music saved the airline.",
+      "practice": "Decide which asset you would sell first in a crisis."
+    }
+  ],
+  "sources": [
+    {
+      "id": "wral",
+      "title": "Richard Branson fast facts",
+      "publisher": "CNN (via WRAL)",
+      "year": "",
+      "type": "article",
+      "url": "https://www.wral.com/richard-branson-fast-facts/20943356/"
+    },
+    {
+      "id": "wral-2",
+      "title": "Richard Branson fast facts (timeline)",
+      "publisher": "CNN (via WRAL)",
+      "year": "",
+      "type": "article",
+      "url": "https://www.wral.com/richard-branson-fast-facts/18203012/"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Richard Branson",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Richard_Branson"
+    },
+    {
+      "id": "wikiwand",
+      "title": "Richard Branson",
+      "publisher": "Wikipedia (via Wikiwand)",
+      "year": "",
+      "type": "archive",
+      "url": "https://wikiwand.com/en/articles/Richard_Branson"
+    },
+    {
+      "id": "biography",
+      "title": "Richard Branson",
+      "publisher": "Biography.com",
+      "year": "",
+      "type": "article",
+      "url": "https://www.biography.com/people/richard-branson-9224520"
+    },
+    {
+      "id": "encyclopedia",
+      "title": "Branson, Richard",
+      "publisher": "Encyclopedia.com",
+      "year": "",
+      "type": "archive",
+      "url": "https://encyclopedia.com/education/economics-magazines/branson-richard"
+    },
+    {
+      "id": "success",
+      "title": "Richard Branson: Virgin Entrepreneur",
+      "publisher": "SUCCESS",
+      "year": "",
+      "type": "article",
+      "url": "https://success.com/?p=7068"
+    },
+    {
+      "id": "entrepreneur",
+      "title": "Richard Branson biography",
+      "publisher": "Entrepreneur",
+      "year": "2008",
+      "type": "article",
+      "url": "https://www.entrepreneur.com/living/richard-branson-biography/197616"
+    }
+  ],
+  "order": 49,
+  "wikipedia": "Richard Branson"
+}

@@ -1,0 +1,445 @@
+{
+  "slug": "john-paul-dejoria",
+  "name": "John Paul DeJoria",
+  "wallName": "DEJORIA",
+  "initials": "JP",
+  "role": "Co-founder of John Paul Mitchell Systems and Patrón Spirits",
+  "companies": [
+    "John Paul Mitchell Systems",
+    "Patrón"
+  ],
+  "industry": "Consumer goods",
+  "group": "E",
+  "status": "published",
+  "descriptor": "A $500,000 investor pulled out at the last minute. He started Paul Mitchell with $700 while living in his car.",
+  "lifespan": "b. 1944",
+  "portrait": {
+    "alt": "Initials of John Paul DeJoria"
+  },
+  "failureTypes": [
+    "Homelessness",
+    "Investor pulled out",
+    "No capital"
+  ],
+  "lessonTags": [
+    "Handling rejection",
+    "Bootstrapping",
+    "Believing in the product"
+  ],
+  "summary": "John Paul DeJoria was homeless twice: once in his early twenties with a young son, and again in 1980 when he co-founded John Paul Mitchell Systems with hairdresser Paul Mitchell. A European investor who had promised $500,000 changed his mind, leaving them with $700 between them. DeJoria lived in his car and sold shampoo door to door, using everything he'd learned selling encyclopedias. The company grew into one of the largest salon hair-care businesses.",
+  "related": [
+    "mary-kay-ash",
+    "daymond-john"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "doors",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1950s–1970s",
+      "headline": "Door after door",
+      "dek": "",
+      "years": "1950s–1970s",
+      "sections": [
+        {
+          "paragraphs": [
+            "DeJoria sold Christmas cards door to door at nine and later sold encyclopedias. He pumped gas, repaired bicycles and worked as a janitor.",
+            "He was first homeless at about 22, with a two-year-old son."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "entrepreneur-2009",
+            "celeb",
+            "lv-sun"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "You still need to be as enthusiastic at door No. 16 as you were at door No. 1.",
+        "speaker": "John Paul DeJoria",
+        "context": "interview with Fortune, 2012",
+        "sourceId": "fortune"
+      },
+      "sourceIds": [
+        "entrepreneur-2009",
+        "celeb",
+        "lv-sun"
+      ]
+    },
+    {
+      "slug": "the-plan",
+      "number": "02",
+      "title": "THE PLAN",
+      "kind": "story",
+      "kicker": "1980",
+      "headline": "30%, 30% and a $500,000 investor",
+      "dek": "",
+      "years": "1980",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1980 his friend Paul Mitchell, a highly regarded hairdresser, was struggling. DeJoria suggested they go into business together.",
+            "The plan: each would own 30%, and a European investor putting in $500,000 would own 40%."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "fortune",
+            "celeb"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Founded",
+          "value": "1980",
+          "status": "verified",
+          "sourceIds": [
+            "fortune",
+            "celeb"
+          ]
+        },
+        {
+          "label": "Planned split",
+          "value": "30% / 30% / 40% investor",
+          "status": "reported",
+          "sourceIds": [
+            "fortune",
+            "celeb"
+          ]
+        },
+        {
+          "label": "Investor's promise",
+          "value": "$500,000",
+          "status": "reported",
+          "sourceIds": [
+            "fortune",
+            "celeb"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "fortune",
+        "celeb"
+      ]
+    },
+    {
+      "slug": "pulled-out",
+      "number": "03",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "1980",
+      "headline": "The investor changed his mind",
+      "dek": "",
+      "years": "1980",
+      "sections": [
+        {
+          "paragraphs": [
+            "The investor pulled out at the last minute. At the same time DeJoria's marriage was ending; he gave his wife the money he had and moved out.",
+            "Too proud to tell friends he had only a few hundred dollars, he lived in his car, an old Rolls-Royce, in Los Angeles. He learned to live on about $2.50 a day."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "fortune",
+            "bjt",
+            "aol"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "His account",
+          "body": "Details of the investor's withdrawal and living in his car come from DeJoria's own interviews."
+        }
+      ],
+      "breakdown": {
+        "situation": "A new company relying on one investor.",
+        "decision": "Plan the launch around a $500,000 commitment.",
+        "challenge": "The investor pulled out at the last minute.",
+        "consequence": "DeJoria ended up living in his car.",
+        "response": "He started anyway, with $700.",
+        "sourceIds": [
+          "fortune",
+          "bjt",
+          "aol"
+        ]
+      },
+      "sourceIds": [
+        "fortune",
+        "bjt",
+        "aol"
+      ]
+    },
+    {
+      "slug": "700",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1980",
+      "headline": "$700, a PO box and an answering machine",
+      "dek": "",
+      "years": "1980",
+      "sections": [
+        {
+          "paragraphs": [
+            "DeJoria scraped together $350 and Mitchell another $350. They set up a PO box and an answering machine at a friend's house and sold shampoo and conditioner door to door to salons."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "cnn-2018",
+            "entrepreneur-2020"
+          ]
+        },
+        {
+          "paragraphs": [
+            "The logo was black and white because they couldn't afford to print in colour."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "cnn-2018",
+            "entrepreneur-2020"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Wait for another investor, or start with $700?",
+        "options": [
+          {
+            "label": "Wait for funding",
+            "note": "Try to replace the investor."
+          },
+          {
+            "label": "Start with $700",
+            "note": "PO box, answering machine, door-to-door sales.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Salons took to the products and the company grew.",
+        "status": "reported",
+        "sourceIds": [
+          "cnn-2018",
+          "entrepreneur-2020"
+        ]
+      },
+      "facts": [
+        {
+          "label": "DeJoria's share",
+          "value": "$350",
+          "status": "reported",
+          "sourceIds": [
+            "cnn-2018",
+            "entrepreneur-2020"
+          ]
+        },
+        {
+          "label": "Mitchell's share",
+          "value": "$350",
+          "status": "reported",
+          "sourceIds": [
+            "cnn-2018",
+            "entrepreneur-2020"
+          ]
+        },
+        {
+          "label": "Logo colours",
+          "value": "Black and white (no money for colour)",
+          "status": "reported",
+          "sourceIds": [
+            "cnn-2018",
+            "entrepreneur-2020"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cnn-2018",
+        "entrepreneur-2020"
+      ]
+    },
+    {
+      "slug": "growth",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1980s–",
+      "headline": "From a car to a hair-care giant",
+      "dek": "",
+      "years": "1980s–",
+      "sections": [
+        {
+          "paragraphs": [
+            "Their products, including a shampoo that needed only one application, caught on with salons."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "celeb-2",
+            "helloskip",
+            "entrepreneur-2009"
+          ]
+        },
+        {
+          "paragraphs": [
+            "John Paul Mitchell Systems grew into a hair-care company with sales of hundreds of millions of dollars a year. DeJoria later co-founded Patrón tequila."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "celeb-2",
+            "helloskip",
+            "entrepreneur-2009"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "celeb-2",
+        "helloskip",
+        "entrepreneur-2009"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How DeJoria came back",
+    "intro": "DeJoria lost his investor and his home in the same moment. He came back by doing what years of door-to-door selling had taught him: keep knocking.",
+    "steps": [
+      {
+        "title": "He used his sales training",
+        "body": "Encyclopedia selling taught him to handle rejection.",
+        "sourceIds": [
+          "cnn-2018",
+          "fortune"
+        ]
+      },
+      {
+        "title": "He launched without the investor",
+        "body": "They started with $700 instead of $500,000.",
+        "sourceIds": [
+          "fortune"
+        ]
+      },
+      {
+        "title": "He cut costs to the bone",
+        "body": "A PO box, an answering machine, a black-and-white logo.",
+        "sourceIds": [
+          "cnn-2018",
+          "entrepreneur-2020"
+        ]
+      },
+      {
+        "title": "He sold directly",
+        "body": "He sold to salons door to door.",
+        "sourceIds": [
+          "cnn-2018"
+        ]
+      },
+      {
+        "title": "He believed in the product",
+        "body": "He knew they had one of the best products.",
+        "sourceIds": [
+          "cnn-2018"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Don't depend on one investor",
+      "body": "A single withdrawal nearly ended the company.",
+      "practice": "Ask what you'd do if your main funder pulled out tomorrow."
+    },
+    {
+      "title": "Rejection resistance is a skill",
+      "body": "Door-to-door sales trained DeJoria.",
+      "practice": "Make ten sales calls this week and record what you learn."
+    },
+    {
+      "title": "Constraints shape the brand",
+      "body": "The black-and-white logo came from having no money.",
+      "practice": "Look for one limitation you could turn into a signature."
+    }
+  ],
+  "sources": [
+    {
+      "id": "entrepreneur-2009",
+      "title": "Homelessness, hair care and 12,000 bottles of tequila",
+      "publisher": "Entrepreneur",
+      "year": "2009",
+      "type": "interview",
+      "url": "https://www.entrepreneur.com/growing-a-business/homelessness-hair-care-and-12000-bottles-of-tequila/202258"
+    },
+    {
+      "id": "entrepreneur-2020",
+      "title": "How selling Christmas cards door-to-door led to billion-dollar empires",
+      "publisher": "Entrepreneur",
+      "year": "2020",
+      "type": "article",
+      "url": "https://www.entrepreneur.com/leadership/how-selling-christmas-cards-door-to-door-led-to/361073"
+    },
+    {
+      "id": "celeb",
+      "title": "Homeless dreamer to billionaire: John Paul DeJoria",
+      "publisher": "Celebrity Net Worth",
+      "year": "",
+      "type": "article",
+      "url": "https://www.celebritynetworth.com/articles/entertainment-articles/homeless-dreamer-billionaire-tequila-beauty-tycoon-inspiring-rags-riches-story-john-paul-dejoria/"
+    },
+    {
+      "id": "celeb-2",
+      "title": "John Paul DeJoria went from homeless to making billions",
+      "publisher": "Celebrity Net Worth",
+      "year": "",
+      "type": "article",
+      "url": "https://www.celebritynetworth.com/articles/billionaire-news/john-paul-dejoria-went-from-homeless-to-making-billions-from-shampoo-and-tequila/"
+    },
+    {
+      "id": "lv-sun",
+      "title": "Hair care giant John Paul DeJoria calls Las Vegas home",
+      "publisher": "Las Vegas Sun",
+      "year": "2000",
+      "type": "interview",
+      "url": "https://lasvegassun.com/news/2000/aug/08/hair-care-giant-john-paul-dejoria-calls-las-vegas-/"
+    },
+    {
+      "id": "fortune",
+      "title": "Paul Mitchell's John Paul DeJoria",
+      "publisher": "Fortune (via CNNMoney)",
+      "year": "2012",
+      "type": "interview",
+      "url": "https://money.cnn.com/2012/04/24/smallbusiness/paul_mitchell_dejoria.fortune/"
+    },
+    {
+      "id": "bjt",
+      "title": "John Paul DeJoria",
+      "publisher": "Business Jet Traveler",
+      "year": "",
+      "type": "interview",
+      "url": "https://bjtonline.com/business-jet-news/john-paul-dejoria"
+    },
+    {
+      "id": "aol",
+      "title": "'I learned how to live off of $2.50 a day'",
+      "publisher": "AOL",
+      "year": "",
+      "type": "interview",
+      "url": "https://www.aol.com/finance/learned-live-off-2-50-121300296.html"
+    },
+    {
+      "id": "cnn-2018",
+      "title": "John Paul DeJoria's rebound",
+      "publisher": "CNNMoney",
+      "year": "2018",
+      "type": "article",
+      "url": "https://money.cnn.com/2018/04/09/news/companies/john-paul-dejoria-rebound/index.html"
+    },
+    {
+      "id": "helloskip",
+      "title": "The owner of Patrón used to be homeless",
+      "publisher": "Skip",
+      "year": "",
+      "type": "article",
+      "url": "https://helloskip.com/blog/the-owner-of-patron-used-to-be-homeless-heres-his-story"
+    }
+  ],
+  "order": 46,
+  "wikipedia": "John Paul DeJoria"
+}

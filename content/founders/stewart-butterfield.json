@@ -1,0 +1,445 @@
+{
+  "slug": "stewart-butterfield",
+  "name": "Stewart Butterfield",
+  "wallName": "BUTTERFIELD",
+  "initials": "SB",
+  "role": "Co-founder of Flickr and Slack",
+  "companies": [
+    "Ludicorp / Flickr",
+    "Tiny Speck",
+    "Slack"
+  ],
+  "industry": "Software",
+  "group": "B",
+  "status": "published",
+  "descriptor": "Built two online games that failed. The tools his teams made along the way became Flickr and Slack.",
+  "lifespan": "b. 1973",
+  "portrait": {
+    "alt": "Initials of Stewart Butterfield"
+  },
+  "failureTypes": [
+    "Product failed twice",
+    "Shut down a funded company's product",
+    "No retention"
+  ],
+  "lessonTags": [
+    "Pivoting",
+    "Looking at what you already built",
+    "Honest metrics"
+  ],
+  "summary": "Stewart Butterfield's first start-up set out to make an online game, Game Neverending, that never launched; a photo-sharing feature from it became Flickr, which Yahoo bought. He left Yahoo, raised about $17 million and built another game, Glitch, which closed in 2012 because too few new players stayed. Instead of returning the money, he turned the team's internal chat tool into Slack.",
+  "related": [
+    "evan-williams",
+    "drew-houston"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "game-neverending",
+      "number": "01",
+      "title": "THE FIRST FAILURE",
+      "kind": "story",
+      "kicker": "2002–2004",
+      "headline": "A game that never launched",
+      "dek": "",
+      "years": "2002–2004",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 2002 Butterfield co-founded Ludicorp with Caterina Fake and Jason Classon to build Game Neverending, a massively multiplayer online game. It never launched.",
+            "Inside the game, players could share images with each other. The team rebuilt that feature as a standalone photo-sharing service."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "killscreen",
+            "hustle",
+            "hackernoon"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "killscreen",
+        "hustle",
+        "hackernoon"
+      ]
+    },
+    {
+      "slug": "flickr",
+      "number": "02",
+      "title": "THE FIRST PIVOT",
+      "kind": "story",
+      "kicker": "2004–2008",
+      "headline": "Flickr",
+      "dek": "",
+      "years": "2004–2008",
+      "sections": [
+        {
+          "paragraphs": [
+            "The photo tool became Flickr, launched in 2004. Yahoo acquired it in 2005.",
+            "Butterfield worked at Yahoo until 2008, when he left to start again."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "inc",
+            "techcrunch"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Launched",
+          "value": "2004",
+          "status": "verified",
+          "sourceIds": [
+            "inc",
+            "techcrunch"
+          ]
+        },
+        {
+          "label": "Bought by",
+          "value": "Yahoo, 2005",
+          "status": "verified",
+          "sourceIds": [
+            "inc",
+            "techcrunch"
+          ]
+        },
+        {
+          "label": "Left Yahoo",
+          "value": "2008",
+          "status": "verified",
+          "sourceIds": [
+            "inc",
+            "techcrunch"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "inc",
+        "techcrunch"
+      ]
+    },
+    {
+      "slug": "glitch",
+      "number": "03",
+      "title": "THE SECOND FAILURE",
+      "kind": "story",
+      "kicker": "2009–2012",
+      "headline": "Another game, and $17 million",
+      "dek": "",
+      "years": "2009–2012",
+      "sections": [
+        {
+          "paragraphs": [
+            "After leaving Yahoo, Butterfield spent about a year raising $17.5 million for Tiny Speck, a new games company, from investors including Andreessen Horowitz and Accel. Its game, Glitch, launched on 27 September 2011, then returned to beta that November, citing accessibility and depth problems."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "npr",
+            "inc",
+            "glitch-wiki",
+            "techcrunch"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Glitch had devoted fans and some income, but most new players quit before spending the 15 or so minutes it took to understand it. Tiny Speck announced its closure in November 2012, and the game world shut on 9 December 2012."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "npr",
+            "inc",
+            "glitch-wiki",
+            "techcrunch"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "",
+        "decision": "",
+        "challenge": "New players left before they understood the game.",
+        "consequence": "A well-funded product with loyal fans had to close.",
+        "response": "He looked at what else the team had built.",
+        "sourceIds": [
+          "npr",
+          "inc",
+          "glitch-wiki",
+          "techcrunch"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Raised",
+          "value": "$17.5 million",
+          "status": "verified",
+          "sourceIds": [
+            "npr",
+            "inc",
+            "glitch-wiki",
+            "techcrunch"
+          ]
+        },
+        {
+          "label": "Launched",
+          "value": "27 September 2011",
+          "status": "verified",
+          "sourceIds": [
+            "npr",
+            "inc",
+            "glitch-wiki",
+            "techcrunch"
+          ]
+        },
+        {
+          "label": "World shut",
+          "value": "9 December 2012",
+          "status": "verified",
+          "sourceIds": [
+            "npr",
+            "inc",
+            "glitch-wiki",
+            "techcrunch"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "npr",
+        "inc",
+        "glitch-wiki",
+        "techcrunch"
+      ]
+    },
+    {
+      "slug": "the-choice",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "2012–2013",
+      "headline": "Return the money, or try something else",
+      "dek": "",
+      "years": "2012–2013",
+      "sections": [
+        {
+          "paragraphs": [
+            "Butterfield had options: build another game, return the investors' money, or do something completely different. He chose the last."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "inc",
+            "techcrunch",
+            "killscreen"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Between late 2012 and early 2013 he told investors the company would pivot to workplace software, built around the messaging tool the team had used to make Glitch."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "inc",
+            "techcrunch",
+            "killscreen"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Build another game, return the money, or do something completely different?",
+        "options": [
+          {
+            "label": "Another game",
+            "note": "Try again in the same market."
+          },
+          {
+            "label": "Return the money",
+            "note": "Close cleanly."
+          },
+          {
+            "label": "Pivot to the team's internal chat tool",
+            "note": "Use what they'd built for themselves.",
+            "chosen": true
+          }
+        ],
+        "outcome": "In August 2013 he announced Slack.",
+        "status": "verified",
+        "sourceIds": [
+          "inc",
+          "techcrunch",
+          "killscreen"
+        ]
+      },
+      "sourceIds": [
+        "inc",
+        "techcrunch",
+        "killscreen"
+      ]
+    },
+    {
+      "slug": "slack",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "2013–2014",
+      "headline": "Slack",
+      "dek": "",
+      "years": "2013–2014",
+      "sections": [
+        {
+          "paragraphs": [
+            "In August 2013 Butterfield announced Slack. The lessons from Glitch about getting new users started quickly went into the new product.",
+            "Tiny Speck renamed itself after its product, becoming Slack Technologies."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "killscreen",
+            "npr"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "Two pivots from two games",
+          "body": "Flickr came out of the failed Game Neverending and Slack out of Glitch. Both times the useful part was a tool built along the way."
+        }
+      ],
+      "sourceIds": [
+        "wikipedia",
+        "killscreen",
+        "npr"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Butterfield came back",
+    "intro": "Butterfield's two biggest successes both came out of failed games. His comeback each time was to stop, look honestly at the numbers, and keep the part people actually used.",
+    "steps": [
+      {
+        "title": "He shut down what wasn't working",
+        "body": "Glitch closed in 2012 despite loyal fans and funding.",
+        "sourceIds": [
+          "glitch-wiki",
+          "techcrunch"
+        ]
+      },
+      {
+        "title": "He looked at the real problem",
+        "body": "New players quit within about 15 minutes; he took that seriously.",
+        "sourceIds": [
+          "npr"
+        ]
+      },
+      {
+        "title": "He looked at what the team had already built",
+        "body": "The internal chat tool used to build Glitch became the new product, as Flickr had come from Game Neverending.",
+        "sourceIds": [
+          "killscreen",
+          "hackernoon"
+        ]
+      },
+      {
+        "title": "He kept his investors in the bet",
+        "body": "Instead of returning the money, he told them the company would pivot to workplace software.",
+        "sourceIds": [
+          "inc",
+          "techcrunch"
+        ]
+      },
+      {
+        "title": "He applied the old lessons",
+        "body": "Getting new users started quickly, Glitch's failure, shaped Slack.",
+        "sourceIds": [
+          "killscreen"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Check what you built along the way",
+      "body": "Both Flickr and Slack started as side tools.",
+      "practice": "List the internal tools your team relies on. Would anyone pay for one?"
+    },
+    {
+      "title": "Retention tells the truth",
+      "body": "Glitch's fans couldn't outweigh new players leaving.",
+      "practice": "Measure how many new users are still active after a week."
+    },
+    {
+      "title": "Talk to investors early about a pivot",
+      "body": "Butterfield took his investors with him into Slack.",
+      "practice": "If you are about to change direction, tell your backers why before you do it."
+    }
+  ],
+  "sources": [
+    {
+      "id": "techcrunch",
+      "title": "The Slack origin story",
+      "publisher": "TechCrunch",
+      "year": "2019",
+      "type": "article",
+      "url": "https://techcrunch.com/2019/05/30/the-slack-origin-story"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Stewart Butterfield",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Stewart_Butterfield"
+    },
+    {
+      "id": "glitch-wiki",
+      "title": "Glitch (video game)",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Glitch_(video_game)"
+    },
+    {
+      "id": "npr",
+      "title": "After Flickr, Startup Guru Smells The Sweet Success Of Failure",
+      "publisher": "NPR",
+      "year": "2014",
+      "type": "article",
+      "url": "https://www.npr.org/2014/06/17/322603410/after-flickr-startup-guru-smells-the-sweet-success-of-failure"
+    },
+    {
+      "id": "inc",
+      "title": "Q&A: Stewart Butterfield, Slack and Flickr co-founder",
+      "publisher": "Inc.",
+      "year": "",
+      "type": "interview",
+      "url": "https://www.inc.com/eric-markowitz/qanda-stewart-butterfield-slack-flickr-cofounder.html",
+      "author": "Eric Markowitz"
+    },
+    {
+      "id": "killscreen",
+      "title": "We talk videogames with tech pioneer Stewart Butterfield",
+      "publisher": "Kill Screen",
+      "year": "",
+      "type": "interview",
+      "url": "https://www.killscreen.com/we-talk-videogames-tech-pioneer-stewart-butterfield.md",
+      "author": "Jamin Warren"
+    },
+    {
+      "id": "hustle",
+      "title": "From a failed game to photo-sharing success",
+      "publisher": "The Hustle",
+      "year": "",
+      "type": "article",
+      "url": "https://thehustle.co/news/from-a-failed-game-to-photo-sharing-success"
+    },
+    {
+      "id": "hackernoon",
+      "title": "How One Feature From a Failed Startup Can Become a Billion Dollar Idea",
+      "publisher": "HackerNoon",
+      "year": "2022",
+      "type": "article",
+      "url": "https://hackernoon.com/lite/how-one-feature-from-a-failed-startup-can-become-a-billion-dollar-idea"
+    }
+  ],
+  "order": 20,
+  "wikipedia": "Stewart Butterfield"
+}

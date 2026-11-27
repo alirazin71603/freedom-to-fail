@@ -1,0 +1,480 @@
+{
+  "slug": "sam-walton",
+  "name": "Sam Walton",
+  "wallName": "WALTON",
+  "initials": "SW",
+  "role": "Founder of Walmart",
+  "companies": [
+    "Ben Franklin franchise",
+    "Walmart"
+  ],
+  "industry": "Retail",
+  "group": "A",
+  "status": "published",
+  "descriptor": "Built the best store in his region, then lost it because his lease had no renewal clause.",
+  "lifespan": "1918–1992",
+  "portrait": {
+    "alt": "Initials of Sam Walton"
+  },
+  "failureTypes": [
+    "Lost his business",
+    "Bad contract",
+    "Forced relocation"
+  ],
+  "lessonTags": [
+    "Reading the fine print",
+    "Starting again quickly",
+    "Learning from competitors"
+  ],
+  "summary": "Sam Walton's first store, a Ben Franklin franchise in Newport, Arkansas, became the top performer in its six-state region within five years. Then his landlord refused to renew the lease, which had no renewal clause, and took the store for his own son. Walton sold up, moved to Bentonville, insisted on a 99-year lease, and built the chain that became Walmart.",
+  "related": [
+    "ray-kroc",
+    "colonel-sanders"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "newport",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1945",
+      "headline": "A $25,000 variety store in Newport",
+      "dek": "",
+      "years": "1945",
+      "sections": [
+        {
+          "paragraphs": [
+            "After leaving the army in 1945, Walton bought a Ben Franklin variety store franchise in Newport, Arkansas, for $25,000. He put up $5,000 of his own money and borrowed $20,000 from his father-in-law.",
+            "The store opened on 1 September 1945. Walton was 27."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "entrepreneur",
+            "shsmo",
+            "ark-encyclopedia"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Price",
+          "value": "$25,000",
+          "status": "verified",
+          "sourceIds": [
+            "entrepreneur",
+            "shsmo",
+            "ark-encyclopedia"
+          ]
+        },
+        {
+          "label": "His own money",
+          "value": "$5,000",
+          "status": "reported",
+          "sourceIds": [
+            "entrepreneur",
+            "shsmo",
+            "ark-encyclopedia"
+          ]
+        },
+        {
+          "label": "Borrowed",
+          "value": "$20,000 from his father-in-law",
+          "status": "reported",
+          "sourceIds": [
+            "entrepreneur",
+            "shsmo",
+            "ark-encyclopedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "entrepreneur",
+        "shsmo",
+        "ark-encyclopedia"
+      ]
+    },
+    {
+      "slug": "the-best-store",
+      "number": "02",
+      "title": "THE SUCCESS",
+      "kind": "story",
+      "kicker": "1945–1950",
+      "headline": "The top store in six states",
+      "dek": "",
+      "years": "1945–1950",
+      "sections": [
+        {
+          "paragraphs": [
+            "By pricing below other retailers and studying competitors, Walton grew sales from $80,000 to $225,000 in three years. By his fifth year the store sold about $250,000 a year and made a profit of $30,000 to $40,000.",
+            "By 1950 it led its Ben Franklin region of six states in sales and profit."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "ark-encyclopedia",
+            "hbs",
+            "ebsco"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Sales, year 1 → year 3",
+          "value": "$80,000 → $225,000",
+          "status": "reported",
+          "sourceIds": [
+            "ark-encyclopedia",
+            "hbs",
+            "ebsco"
+          ]
+        },
+        {
+          "label": "Annual profit by year 5",
+          "value": "$30,000–$40,000",
+          "status": "reported",
+          "sourceIds": [
+            "ark-encyclopedia",
+            "hbs",
+            "ebsco"
+          ]
+        },
+        {
+          "label": "Region",
+          "value": "Six states",
+          "status": "reported",
+          "sourceIds": [
+            "ark-encyclopedia",
+            "hbs",
+            "ebsco"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "ark-encyclopedia",
+        "hbs",
+        "ebsco"
+      ]
+    },
+    {
+      "slug": "the-lease",
+      "number": "03",
+      "title": "THE FAILURE",
+      "kind": "story",
+      "kicker": "1950",
+      "headline": "Lost on a missing clause",
+      "dek": "",
+      "years": "1950",
+      "sections": [
+        {
+          "paragraphs": [
+            "The lease Walton had signed in 1945 contained no renewal clause. His landlord, P. K. Holmes, refused to renew it and wanted the store for his own son."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "hbs",
+            "ebsco",
+            "entrepreneur",
+            "wikiwand"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Walton had no choice but to sell. Holmes paid $50,000 for the inventory and fixtures, a price Walton called fair. He had built the best store in the region and lost it on a contract detail."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "hbs",
+            "ebsco",
+            "entrepreneur",
+            "wikiwand"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "And then, in a heartbeat, he lost everything.",
+        "speaker": "Harvard Business School Working Knowledge",
+        "context": "on Walton's Newport lease",
+        "sourceId": "hbs"
+      },
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "A contract detail, not a business failure",
+          "body": "Walton's store was the best in its region. He lost it because the lease had no renewal clause, which is why he insisted on a 99-year lease in Bentonville."
+        }
+      ],
+      "breakdown": {
+        "situation": "The top Ben Franklin store in six states.",
+        "decision": "Sign a lease without a renewal clause.",
+        "challenge": "The landlord refused to renew and wanted the store for his son.",
+        "consequence": "Walton had to sell for $50,000.",
+        "response": "He started over in Bentonville, this time with a 99-year lease.",
+        "sourceIds": [
+          "hbs",
+          "ebsco",
+          "entrepreneur",
+          "wikiwand"
+        ]
+      },
+      "sourceIds": [
+        "hbs",
+        "ebsco",
+        "entrepreneur",
+        "wikiwand"
+      ]
+    },
+    {
+      "slug": "bentonville",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1950",
+      "headline": "A new town, and a 99-year lease",
+      "dek": "",
+      "years": "1950",
+      "sections": [
+        {
+          "paragraphs": [
+            "Walton searched northwest Arkansas for a new location. He moved to Bentonville on 1 May 1950 and, with his father-in-law's help, bought Harrison's Variety store, reopening it within days.",
+            "This time he insisted on a 99-year lease. He called it Walton's Five and Dime."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "ark-encyclopedia-2",
+            "entrepreneur",
+            "walmart-museum"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Stay out of retail, or start again in a new town?",
+        "options": [
+          {
+            "label": "Give up the store business",
+            "note": "Avoid another landlord dispute."
+          },
+          {
+            "label": "Start again in Bentonville",
+            "note": "With a 99-year lease this time.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Walton's Five and Dime opened within days, the start of the chain that led to Wal-Mart.",
+        "status": "verified",
+        "sourceIds": [
+          "ark-encyclopedia-2",
+          "entrepreneur",
+          "walmart-museum"
+        ]
+      },
+      "sourceIds": [
+        "ark-encyclopedia-2",
+        "entrepreneur",
+        "walmart-museum"
+      ],
+      "photo": {
+        "file": "Walton's Five and Dime store, Bentonville, Arkansas.jpg",
+        "alt": "The Walton's 5-10 storefront on Bentonville's town square",
+        "caption": "Walton's Five and Dime on the Bentonville square, now the Walmart Museum, photographed in 2006."
+      }
+    },
+    {
+      "slug": "walmart",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1950–1969",
+      "headline": "Fifteen stores, then Walmart",
+      "dek": "",
+      "years": "1950–1969",
+      "sections": [
+        {
+          "paragraphs": [
+            "Walton opened more franchise stores with his brother Bud, owning fifteen by 1961. In 1962 he launched Wal-Mart, built on low prices and high volume.",
+            "In 1969 the eighteenth Wal-Mart opened in Newport, the town where he had lost his first store."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "okhistory",
+            "ebsco",
+            "ark-encyclopedia-2"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Stores by 1961",
+          "value": "15",
+          "status": "reported",
+          "sourceIds": [
+            "okhistory",
+            "ebsco",
+            "ark-encyclopedia-2"
+          ]
+        },
+        {
+          "label": "First Wal-Mart",
+          "value": "1962",
+          "status": "verified",
+          "sourceIds": [
+            "okhistory",
+            "ebsco",
+            "ark-encyclopedia-2"
+          ]
+        },
+        {
+          "label": "Store no. 18",
+          "value": "Newport, 1969",
+          "status": "reported",
+          "sourceIds": [
+            "okhistory",
+            "ebsco",
+            "ark-encyclopedia-2"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "okhistory",
+        "ebsco",
+        "ark-encyclopedia-2"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Walton came back",
+    "intro": "Walton lost his best store through no fault in how he ran it. He came back by keeping everything he had learned and fixing the one mistake that cost him.",
+    "steps": [
+      {
+        "title": "He took a fair price and moved on",
+        "body": "Rather than fight, he sold the Newport inventory and fixtures for $50,000.",
+        "sourceIds": [
+          "wikiwand"
+        ]
+      },
+      {
+        "title": "He found a new town fast",
+        "body": "Within months he had moved to Bentonville and bought a variety store there.",
+        "sourceIds": [
+          "ark-encyclopedia-2"
+        ]
+      },
+      {
+        "title": "He fixed the mistake that cost him",
+        "body": "He insisted on a 99-year lease in Bentonville.",
+        "sourceIds": [
+          "entrepreneur"
+        ]
+      },
+      {
+        "title": "He kept the methods that worked",
+        "body": "Low prices and close study of competitors carried over from Newport.",
+        "sourceIds": [
+          "entrepreneur",
+          "ebsco"
+        ]
+      },
+      {
+        "title": "He scaled with family",
+        "body": "With his brother Bud he owned fifteen stores by 1961, then launched Wal-Mart in 1962.",
+        "sourceIds": [
+          "okhistory",
+          "ebsco"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Read the contract before you build on it",
+      "body": "A missing renewal clause cost Walton his best store.",
+      "practice": "Check every lease and supplier contract for renewal and termination terms."
+    },
+    {
+      "title": "Skills move with you",
+      "body": "Everything Walton learned in Newport went to Bentonville.",
+      "practice": "Write down what you know how to do that no landlord or partner can take."
+    },
+    {
+      "title": "Restart fast",
+      "body": "He reopened within weeks of moving.",
+      "practice": "If you lose a business, set a date to start again before you finish grieving it."
+    }
+  ],
+  "sources": [
+    {
+      "id": "entrepreneur",
+      "title": "Sam Walton Biography",
+      "publisher": "Entrepreneur",
+      "year": "",
+      "type": "article",
+      "url": "https://www.entrepreneur.com/article/197560"
+    },
+    {
+      "id": "shsmo",
+      "title": "Sam and Bud Walton",
+      "publisher": "State Historical Society of Missouri",
+      "year": "",
+      "type": "archive",
+      "url": "https://historicmissourians.shsmo.org/waltons/"
+    },
+    {
+      "id": "ark-encyclopedia",
+      "title": "Sam Walton",
+      "publisher": "CALS Encyclopedia of Arkansas",
+      "year": "",
+      "type": "archive",
+      "url": "https://encyclopediaofarkansas.net/?p=3701"
+    },
+    {
+      "id": "ark-encyclopedia-2",
+      "title": "Sam Walton (1918–1992)",
+      "publisher": "CALS Encyclopedia of Arkansas",
+      "year": "",
+      "type": "archive",
+      "url": "https://encyclopediaofarkansas.net/entries/samuel-moore-walton-1792/"
+    },
+    {
+      "id": "hbs",
+      "title": "Sam Walton: Great From the Start",
+      "publisher": "Harvard Business School Working Knowledge",
+      "year": "",
+      "type": "article",
+      "url": "https://www.library.hbs.edu/working-knowledge/sam-walton-great-from-the-start"
+    },
+    {
+      "id": "ebsco",
+      "title": "Sam Walton",
+      "publisher": "EBSCO Research Starters",
+      "year": "",
+      "type": "archive",
+      "url": "https://ebsco.com/research-starters/history/sam-walton"
+    },
+    {
+      "id": "wikiwand",
+      "title": "Sam Walton",
+      "publisher": "Wikipedia (via Wikiwand)",
+      "year": "",
+      "type": "archive",
+      "url": "https://wikiwand.com/en/articles/Sam_Walton"
+    },
+    {
+      "id": "walmart-museum",
+      "title": "Sam's first store",
+      "publisher": "Walmart Museum",
+      "year": "",
+      "type": "company",
+      "url": "https://one.walmart.com/content/walmartmuseum/en_us/timeline/decades/1950/artifact/2343"
+    },
+    {
+      "id": "okhistory",
+      "title": "Walton, Samuel Moore",
+      "publisher": "Encyclopedia of Oklahoma History and Culture",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.okhistory.org/publications/enc/entry?entry=WA015"
+    }
+  ],
+  "order": 12,
+  "wikipedia": "Sam Walton"
+}

@@ -1,0 +1,508 @@
+{
+  "slug": "kevin-plank",
+  "name": "Kevin Plank",
+  "wallName": "PLANK",
+  "initials": "KP",
+  "role": "Founder of Under Armour",
+  "companies": [
+    "Under Armour"
+  ],
+  "industry": "Apparel",
+  "group": "D",
+  "status": "published",
+  "descriptor": "Five maxed-out credit cards, a grandmother's basement, and $17,000 in sales in year one. By 1997 he was broke.",
+  "lifespan": "b. 1972",
+  "portrait": {
+    "alt": "Initials of Kevin Plank"
+  },
+  "failureTypes": [
+    "Credit card debt",
+    "Slow first year",
+    "Broke"
+  ],
+  "lessonTags": [
+    "Bootstrapping",
+    "Seeding with insiders",
+    "Persistence in sales"
+  ],
+  "summary": "Kevin Plank, a University of Maryland football player tired of sweat-soaked cotton shirts, started Under Armour in 1996 from his grandmother's house in Georgetown. He funded it with savings from a college rose-delivery business, about $40,000 on five credit cards and a small business loan. The first year brought $17,000 in sales, and he was broke. Former teammates in the NFL spread the shirts, a sale to Georgia Tech opened doors, and the next year brought about $100,000 in orders.",
+  "researchNotes": [
+    "Sources differ on Plank's starting cash ($15,000 to $20,000) and on first-year details; we use ranges and Plank's own figures where possible."
+  ],
+  "related": [
+    "phil-knight",
+    "daymond-john"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "roses",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "early 1990s",
+      "headline": "Cupid's Valentine",
+      "dek": "",
+      "years": "early 1990s",
+      "sections": [
+        {
+          "paragraphs": [
+            "At the University of Maryland, Plank ran a Valentine's Day rose-delivery business called Cupid's Valentine. In his senior year it made about $17,000 profit on $50,000 in sales.",
+            "As a player, he was tired of cotton T-shirts soaked with sweat during practice."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "inc",
+            "cnbc",
+            "fox"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Business",
+          "value": "Cupid's Valentine roses",
+          "status": "reported",
+          "sourceIds": [
+            "inc",
+            "cnbc",
+            "fox"
+          ]
+        },
+        {
+          "label": "Senior-year sales",
+          "value": "About $50,000",
+          "status": "recollection",
+          "sourceIds": [
+            "inc",
+            "cnbc",
+            "fox"
+          ]
+        },
+        {
+          "label": "Profit",
+          "value": "About $17,000",
+          "status": "recollection",
+          "sourceIds": [
+            "inc",
+            "cnbc",
+            "fox"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "inc",
+        "cnbc",
+        "fox"
+      ]
+    },
+    {
+      "slug": "basement",
+      "number": "02",
+      "title": "THE START",
+      "kind": "story",
+      "kicker": "1996",
+      "headline": "Grandmother's basement",
+      "dek": "",
+      "years": "1996",
+      "sections": [
+        {
+          "paragraphs": [
+            "After several prototypes he settled on a form-fitting shirt of stretchy, moisture-wicking fabric."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "nzherald",
+            "si"
+          ]
+        },
+        {
+          "paragraphs": [
+            "He ran the business from his grandmother's house in Georgetown, Washington, D.C., funding it with his savings, about $40,000 on five credit cards and a Small Business Administration loan."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "wikipedia",
+            "nzherald",
+            "si"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wikipedia",
+        "nzherald",
+        "si"
+      ]
+    },
+    {
+      "slug": "broke",
+      "number": "03",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "1996–1997",
+      "headline": "$17,000 in sales, and broke",
+      "dek": "",
+      "years": "1996–1997",
+      "sections": [
+        {
+          "paragraphs": [
+            "In its first year Under Armour made $17,000 in sales, out of the Georgetown townhouse. Plank carried about $43,000 in personal debt."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "nzherald",
+            "entrepreneur",
+            "fundable",
+            "fast-company"
+          ]
+        },
+        {
+          "paragraphs": [
+            "By 1997 he was broke. He worried buyers wouldn't take a company run on credit cards from a basement seriously."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "nzherald",
+            "entrepreneur",
+            "fundable",
+            "fast-company"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "Figures that vary",
+          "body": "Sources differ on Plank's starting cash ($15,000 to $20,000) and on first-year details; we use ranges and his own figures where possible."
+        }
+      ],
+      "breakdown": {
+        "situation": "A one-product company run from a basement.",
+        "decision": "Fund it on savings and credit cards.",
+        "challenge": "Year-one sales were $17,000.",
+        "consequence": "By 1997 he was broke.",
+        "response": "He sold through former teammates and landed Georgia Tech.",
+        "sourceIds": [
+          "nzherald",
+          "entrepreneur",
+          "fundable",
+          "fast-company"
+        ]
+      },
+      "facts": [
+        {
+          "label": "First-year sales",
+          "value": "$17,000",
+          "status": "reported",
+          "sourceIds": [
+            "nzherald",
+            "entrepreneur",
+            "fundable",
+            "fast-company"
+          ]
+        },
+        {
+          "label": "Personal debt",
+          "value": "About $43,000",
+          "status": "reported",
+          "sourceIds": [
+            "nzherald",
+            "entrepreneur",
+            "fundable",
+            "fast-company"
+          ]
+        },
+        {
+          "label": "Credit cards",
+          "value": "Five",
+          "status": "reported",
+          "sourceIds": [
+            "nzherald",
+            "entrepreneur",
+            "fundable",
+            "fast-company"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "nzherald",
+        "entrepreneur",
+        "fundable",
+        "fast-company"
+      ]
+    },
+    {
+      "slug": "teammates",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1996–1997",
+      "headline": "Former teammates as a sales force",
+      "dek": "",
+      "years": "1996–1997",
+      "sections": [
+        {
+          "paragraphs": [
+            "Plank sent shirts to former Maryland teammates who had gone on to the NFL, asking them to share with their teammates."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "entrepreneur-trojan",
+            "fox",
+            "wikipedia",
+            "cnbc"
+          ]
+        },
+        {
+          "paragraphs": [
+            "His first big team sale was to Georgia Tech. He carried two business cards, one as president and one as sales manager."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "entrepreneur-trojan",
+            "fox",
+            "wikipedia",
+            "cnbc"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Wait for stores to find the shirts, or get them to players he knew?",
+        "options": [
+          {
+            "label": "Wait for retailers",
+            "note": "The usual route."
+          },
+          {
+            "label": "Send shirts to former teammates in the NFL",
+            "note": "Let players spread the word.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Teams started ordering, starting with Georgia Tech.",
+        "status": "reported",
+        "sourceIds": [
+          "entrepreneur-trojan",
+          "fox",
+          "wikipedia",
+          "cnbc"
+        ]
+      },
+      "sourceIds": [
+        "entrepreneur-trojan",
+        "fox",
+        "wikipedia",
+        "cnbc"
+      ]
+    },
+    {
+      "slug": "growth",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1997–2010",
+      "headline": "From $17,000 to $1 billion",
+      "dek": "",
+      "years": "1997–2010",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1997 Plank had about $100,000 in orders and found a factory in Ohio to make them. Second-year revenue was about $110,000."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "ua-wiki",
+            "virginia",
+            "fox"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Under Armour moved to Baltimore and in 2010 passed $1 billion in annual sales."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "ua-wiki",
+            "virginia",
+            "fox"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "ua-wiki",
+        "virginia",
+        "fox"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Plank came back",
+    "intro": "Plank's first year ended with tiny sales and heavy debt. He survived by selling relentlessly through the people who already trusted him.",
+    "steps": [
+      {
+        "title": "He used money he had earned himself",
+        "body": "Profits from the rose business funded the start.",
+        "sourceIds": [
+          "inc",
+          "benzinga"
+        ]
+      },
+      {
+        "title": "He kept costs near zero",
+        "body": "He worked from his grandmother's house.",
+        "sourceIds": [
+          "wikipedia"
+        ]
+      },
+      {
+        "title": "He seeded the product with insiders",
+        "body": "Former teammates in the NFL spread the shirts.",
+        "sourceIds": [
+          "entrepreneur-trojan",
+          "fox"
+        ]
+      },
+      {
+        "title": "He landed one credible team",
+        "body": "Georgia Tech's order opened doors.",
+        "sourceIds": [
+          "wikipedia"
+        ]
+      },
+      {
+        "title": "He scaled production only when orders came",
+        "body": "He found an Ohio factory once $100,000 in orders arrived.",
+        "sourceIds": [
+          "ua-wiki"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Start with the people who know you",
+      "body": "Teammates were Under Armour's first marketing.",
+      "practice": "List ten people in your network who'd use your product and could tell others."
+    },
+    {
+      "title": "Small first-year sales aren't fatal",
+      "body": "$17,000 grew to $110,000 the next year.",
+      "practice": "Set a realistic year-one target and judge progress against it."
+    },
+    {
+      "title": "Debt needs a plan",
+      "body": "Plank's credit card debt nearly ended the company.",
+      "practice": "Write down how much personal debt you can carry, and for how long."
+    }
+  ],
+  "sources": [
+    {
+      "id": "inc",
+      "title": "Why You Won't Forget Under Armour CEO Kevin Plank's Message to Graduates",
+      "publisher": "Inc.",
+      "year": "",
+      "type": "speech",
+      "url": "https://www.inc.com/ilan-mochari/kevin-plank-under-armour-university-maryland-commencement-speech.html"
+    },
+    {
+      "id": "cnbc",
+      "title": "I Am American Business: Kevin Plank",
+      "publisher": "CNBC",
+      "year": "",
+      "type": "interview",
+      "url": "https://www.cnbc.com/id/100000662"
+    },
+    {
+      "id": "fox",
+      "title": "How Under Armour was founded",
+      "publisher": "Fox Business",
+      "year": "",
+      "type": "article",
+      "url": "https://www.foxbusiness.com/retail/how-under-armour-was-founded"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Kevin Plank",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Kevin_Plank"
+    },
+    {
+      "id": "ua-wiki",
+      "title": "Under Armour",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Under_Armour"
+    },
+    {
+      "id": "nzherald",
+      "title": "Under Armour boss has come a long way",
+      "publisher": "New Zealand Herald",
+      "year": "",
+      "type": "interview",
+      "url": "https://nzherald.co.nz/business/under-armour-boss-has-come-a-long-way-and-hes-just-started/YXU24CHPXDKQCEW4W2TM6DRYNQ"
+    },
+    {
+      "id": "si",
+      "title": "No sweat: Kevin Plank's apparel business",
+      "publisher": "Sports Illustrated",
+      "year": "2000",
+      "type": "article",
+      "url": "https://vault.si.com/vault/2000/09/04/no-sweat-kevin-planks-apparel-business-is-based-on-keeping-perspiring-athletes-dry"
+    },
+    {
+      "id": "entrepreneur",
+      "title": "Under Armour's CEO was broke after year one",
+      "publisher": "Entrepreneur",
+      "year": "",
+      "type": "article",
+      "url": "https://www.entrepreneur.com/leadership/under-armours-ceo-was-broke-after-year-one-heres-what/369543"
+    },
+    {
+      "id": "entrepreneur-trojan",
+      "title": "Under Armour's early sales strategy",
+      "publisher": "Entrepreneur",
+      "year": "",
+      "type": "article",
+      "url": "https://entm.ag/fMxEyI"
+    },
+    {
+      "id": "fundable",
+      "title": "Under Armour startup story",
+      "publisher": "Fundable",
+      "year": "",
+      "type": "article",
+      "url": "https://fundable.com/learn/startup-stories/under-armour"
+    },
+    {
+      "id": "fast-company",
+      "title": "Kevin Plank, Fast 50 2003",
+      "publisher": "Fast Company",
+      "year": "2003",
+      "type": "interview",
+      "url": "https://www.fastcompany.com/1538856/kevin-plank-fast-50-2003"
+    },
+    {
+      "id": "virginia",
+      "title": "Kevin Plank at UVA",
+      "publisher": "UVA Today",
+      "year": "",
+      "type": "speech",
+      "url": "https://news.virginia.edu/node/135637"
+    },
+    {
+      "id": "benzinga",
+      "title": "Kevin Plank on starting Under Armour",
+      "publisher": "Benzinga",
+      "year": "",
+      "type": "article",
+      "url": "https://benzinga.com/z/35995818"
+    }
+  ],
+  "order": 35,
+  "wikipedia": "Kevin Plank"
+}

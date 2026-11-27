@@ -1,0 +1,484 @@
+{
+  "slug": "henry-ford",
+  "name": "Henry Ford",
+  "wallName": "FORD",
+  "initials": "HF",
+  "role": "Founder of Ford Motor Company",
+  "companies": [
+    "Detroit Automobile Company",
+    "Henry Ford Company",
+    "Ford Motor Company"
+  ],
+  "industry": "Automotive",
+  "group": "B",
+  "status": "published",
+  "descriptor": "His first car company was dissolved. He was forced out of his second. The third was Ford Motor Company.",
+  "lifespan": "1863–1947",
+  "portrait": {
+    "alt": "Initials of Henry Ford"
+  },
+  "failureTypes": [
+    "Company dissolved",
+    "Forced out by investors",
+    "Lost his name's company"
+  ],
+  "lessonTags": [
+    "Rebuilding credibility",
+    "Investor fit",
+    "Third attempt"
+  ],
+  "summary": "Henry Ford left a secure job in 1899 to build cars. The Detroit Automobile Company was dissolved in 1901 after making a poor vehicle; the Henry Ford Company, formed months later, split with him in 1902 and became Cadillac. Ford won back credibility by racing, found new backers, and founded Ford Motor Company in 1903. The Model T followed in 1908.",
+  "researchNotes": [
+    "This case study covers Ford's early business failures. His later life includes widely documented antisemitic publications, which are outside the scope of this business story and are not endorsed here."
+  ],
+  "related": [
+    "soichiro-honda",
+    "lee-iacocca"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "the-leap",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1896–1899",
+      "headline": "Leaving Edison to build cars",
+      "dek": "",
+      "years": "1896–1899",
+      "sections": [
+        {
+          "paragraphs": [
+            "Ford built his first vehicle, the Quadricycle, in 1896 while working as an engineer at the Edison Illuminating Company in Detroit.",
+            "On 15 August 1899 he resigned as chief engineer at Edison's main plant to concentrate on automobiles, joining the new Detroit Automobile Company as its chief engineer."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "history-com",
+            "fromtheroad"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Stay as chief engineer at Edison, or leave to build cars?",
+        "options": [
+          {
+            "label": "Stay at Edison",
+            "note": "A secure, senior job."
+          },
+          {
+            "label": "Leave for the Detroit Automobile Company",
+            "note": "Bet on automobiles.",
+            "chosen": true
+          }
+        ],
+        "outcome": "He resigned on 15 August 1899; the new company failed within 18 months.",
+        "status": "verified",
+        "sourceIds": [
+          "history-com",
+          "fromtheroad"
+        ]
+      },
+      "sourceIds": [
+        "history-com",
+        "fromtheroad"
+      ]
+    },
+    {
+      "slug": "detroit-automobile",
+      "number": "02",
+      "title": "THE FIRST FAILURE",
+      "kind": "story",
+      "kicker": "1899–1901",
+      "headline": "A company dissolved by its own stockholders",
+      "dek": "",
+      "years": "1899–1901",
+      "sections": [
+        {
+          "paragraphs": [
+            "Early car assembly was slow, and Ford's push for better vehicles clashed with his backers' priorities. According to The Henry Ford museum, the company failed because it offered a poor vehicle."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "fromtheroad",
+            "thehenryford",
+            "wikipedia-ford"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In January 1901 the stockholders voted to dissolve the Detroit Automobile Company."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "fromtheroad",
+            "thehenryford",
+            "wikipedia-ford"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "Ford's first car company, with backers who wanted cars to sell.",
+        "decision": "Keep improving the car instead of shipping it.",
+        "challenge": "Assembly was slow and the vehicle was poor.",
+        "consequence": "Stockholders dissolved the company in January 1901.",
+        "response": "Ford built a race car to win back his reputation.",
+        "sourceIds": [
+          "fromtheroad",
+          "thehenryford",
+          "wikipedia-ford"
+        ]
+      },
+      "sourceIds": [
+        "fromtheroad",
+        "thehenryford",
+        "wikipedia-ford"
+      ]
+    },
+    {
+      "slug": "the-race",
+      "number": "03",
+      "title": "THE SECOND FAILURE",
+      "kind": "story",
+      "kicker": "1901–1902",
+      "headline": "Forced out of the company with his name on it",
+      "dek": "",
+      "years": "1901–1902",
+      "sections": [
+        {
+          "paragraphs": [
+            "To restore his reputation, Ford built a race car and won a race at Grosse Pointe in October 1901. The win attracted investors, who formed the Henry Ford Company that November.",
+            "Disputes with the investors returned. When they brought in Henry Leland as a consultant, Ford left in 1902 with the rights to his name and $900. The company was renamed Cadillac."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "thehenryford",
+            "wikipedia-hfc",
+            "wikipedia-ford"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "",
+        "decision": "",
+        "challenge": "Investors wanted cars on the market; Ford wanted to keep improving the design.",
+        "consequence": "He lost control twice in two years.",
+        "response": "He looked for backers who would let him build his car.",
+        "sourceIds": [
+          "thehenryford",
+          "wikipedia-hfc",
+          "wikipedia-ford"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Race win",
+          "value": "Grosse Pointe, October 1901",
+          "status": "verified",
+          "sourceIds": [
+            "thehenryford",
+            "wikipedia-hfc",
+            "wikipedia-ford"
+          ]
+        },
+        {
+          "label": "Left with",
+          "value": "His name and $900",
+          "status": "verified",
+          "sourceIds": [
+            "thehenryford",
+            "wikipedia-hfc",
+            "wikipedia-ford"
+          ]
+        },
+        {
+          "label": "Company renamed",
+          "value": "Cadillac",
+          "status": "verified",
+          "sourceIds": [
+            "thehenryford",
+            "wikipedia-hfc",
+            "wikipedia-ford"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "thehenryford",
+        "wikipedia-hfc",
+        "wikipedia-ford"
+      ],
+      "photo": {
+        "file": "Henry Ford Museum August 2012 19 (1901 Ford 'Sweepstakes').jpg",
+        "alt": "An early open race car with large spoked wheels",
+        "caption": "The 1901 'Sweepstakes', the race car Ford drove to win at Grosse Pointe, at The Henry Ford museum."
+      }
+    },
+    {
+      "slug": "ford-motor",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1903",
+      "headline": "Third time, with $28,000",
+      "dek": "",
+      "years": "1903",
+      "sections": [
+        {
+          "paragraphs": [
+            "On 16 June 1903, Ford Motor Company was incorporated with 12 investors and a modest $28,000 in capital. Ford and his partner Alexander Malcomson kept 51%.",
+            "A month later, on 15 July, the first Model A was sold for $850."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "detroitbureau",
+            "wikipedia-history"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Founded",
+          "value": "16 June 1903",
+          "status": "reported",
+          "sourceIds": [
+            "detroitbureau",
+            "wikipedia-history"
+          ]
+        },
+        {
+          "label": "Starting capital",
+          "value": "$28,000",
+          "status": "reported",
+          "sourceIds": [
+            "detroitbureau",
+            "wikipedia-history"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "detroitbureau",
+        "wikipedia-history"
+      ]
+    },
+    {
+      "slug": "model-t",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1908",
+      "headline": "The Model T",
+      "dek": "",
+      "years": "1908",
+      "sections": [
+        {
+          "paragraphs": [
+            "Ford kept improving the cars. The Model N, at $500, became the best-selling car in America."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "thehenryford-2",
+            "autoblog",
+            "history-com"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In 1908 he introduced the Model T, which went on to sell more than 15 million units and made Ford Motor Company a leading carmaker."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "thehenryford-2",
+            "autoblog",
+            "history-com"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "honesty",
+          "title": "What this case study does not cover",
+          "body": "Ford's later life includes widely documented antisemitic publications. This case study covers his early business failures only."
+        }
+      ],
+      "facts": [
+        {
+          "label": "Model N price",
+          "value": "$500",
+          "status": "reported",
+          "sourceIds": [
+            "thehenryford-2",
+            "autoblog",
+            "history-com"
+          ]
+        },
+        {
+          "label": "Model T launched",
+          "value": "1908",
+          "status": "verified",
+          "sourceIds": [
+            "thehenryford-2",
+            "autoblog",
+            "history-com"
+          ]
+        },
+        {
+          "label": "Model T sold",
+          "value": "Over 15 million",
+          "status": "verified",
+          "sourceIds": [
+            "thehenryford-2",
+            "autoblog",
+            "history-com"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "thehenryford-2",
+        "autoblog",
+        "history-com"
+      ],
+      "photo": {
+        "file": "H.Ford et sa Ford T.jpg",
+        "alt": "Henry Ford standing beside a Model T",
+        "caption": "Henry Ford with a Model T (Ford Motor Company photograph)."
+      }
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Ford came back",
+    "intro": "Ford failed twice in three years, both times over control. His comeback came from rebuilding his reputation in public, then starting a company on terms that let him build the car he wanted.",
+    "steps": [
+      {
+        "title": "He proved himself where people could see it",
+        "body": "After the first company folded, he built a race car and won in October 1901.",
+        "sourceIds": [
+          "thehenryford",
+          "wikipedia-ford"
+        ]
+      },
+      {
+        "title": "He used the win to raise money",
+        "body": "The victory attracted the investors behind the Henry Ford Company.",
+        "sourceIds": [
+          "thehenryford"
+        ]
+      },
+      {
+        "title": "He walked away when control was lost",
+        "body": "When investors brought in Leland, he left with his name and $900.",
+        "sourceIds": [
+          "wikipedia-hfc"
+        ]
+      },
+      {
+        "title": "He kept control the third time",
+        "body": "In 1903 he and Malcomson held 51% of Ford Motor Company.",
+        "sourceIds": [
+          "wikipedia-history"
+        ]
+      },
+      {
+        "title": "He kept improving until the car was right",
+        "body": "Models A through N led to the Model T in 1908.",
+        "sourceIds": [
+          "thehenryford-2",
+          "history-com"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Pick investors who want what you want",
+      "body": "Ford's first two companies split over priorities.",
+      "practice": "Before taking money, agree in writing on what the product is and when it ships."
+    },
+    {
+      "title": "Rebuild credibility in public",
+      "body": "A race win restored Ford's name.",
+      "practice": "After a failure, find one visible result you can deliver in the next 90 days."
+    },
+    {
+      "title": "Keep control of the work",
+      "body": "Ford kept a majority in his third company.",
+      "practice": "Know which decisions you must keep, and protect them in the share structure."
+    }
+  ],
+  "sources": [
+    {
+      "id": "history-com",
+      "title": "Henry Ford leaves Edison to start automobile company",
+      "publisher": "HISTORY.com",
+      "year": "",
+      "type": "article",
+      "url": "https://www.history.com/this-day-in-history/August-15/henry-ford-leaves-edison-to-start-automobile-company"
+    },
+    {
+      "id": "fromtheroad",
+      "title": "Henry Ford: three attempts at business revolution",
+      "publisher": "Ford Motor Company (From the Road)",
+      "year": "2026",
+      "type": "company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/henry-ford-three-attempts-at-business-revolution.html"
+    },
+    {
+      "id": "thehenryford",
+      "title": "Henry Ford: Henry Ford's Failures",
+      "publisher": "The Henry Ford",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.thehenryford.org/collections-and-research/digital-collections/expert-sets/7142"
+    },
+    {
+      "id": "thehenryford-2",
+      "title": "Henry Ford's Failures (collection set)",
+      "publisher": "The Henry Ford",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.thehenryford.org/collections/explore/sets/detail/henry-ford-henry-fords-failures"
+    },
+    {
+      "id": "wikipedia-ford",
+      "title": "Henry Ford",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Henry_Ford"
+    },
+    {
+      "id": "wikipedia-hfc",
+      "title": "Henry Ford Company",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Henry_Ford_Company"
+    },
+    {
+      "id": "wikipedia-history",
+      "title": "History of Ford Motor Company",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/History_of_Ford_Motor_Company"
+    },
+    {
+      "id": "detroitbureau",
+      "title": "The Rearview Mirror: The third time is a charm",
+      "publisher": "The Detroit Bureau",
+      "year": "2023",
+      "type": "article",
+      "url": "https://thedetroitbureau.com/2023/06/the-rearview-mirror-the-third-time-is-a-charm/"
+    },
+    {
+      "id": "autoblog",
+      "title": "Before the Model T, Henry Ford Failed Twice",
+      "publisher": "Autoblog",
+      "year": "",
+      "type": "article",
+      "url": "https://ts.autoblog.com/news/before-the-model-t-henry-ford-failed-twice-and-one-company-became-cadillac"
+    }
+  ],
+  "order": 14,
+  "wikipedia": "Henry Ford"
+}

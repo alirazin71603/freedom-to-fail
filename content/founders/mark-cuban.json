@@ -1,0 +1,438 @@
+{
+  "slug": "mark-cuban",
+  "name": "Mark Cuban",
+  "wallName": "CUBAN",
+  "initials": "MC",
+  "role": "Co-founder of MicroSolutions and Broadcast.com; investor",
+  "companies": [
+    "MicroSolutions",
+    "Broadcast.com",
+    "Dallas Mavericks"
+  ],
+  "industry": "Technology & investing",
+  "group": "D",
+  "status": "published",
+  "descriptor": "Sleeping on a floor with five roommates, fired for chasing a sale. The next day he started his first company.",
+  "lifespan": "b. 1958",
+  "portrait": {
+    "alt": "Initials of Mark Cuban"
+  },
+  "failureTypes": [
+    "Fired",
+    "Failed side venture",
+    "Broke"
+  ],
+  "lessonTags": [
+    "Learning on the job",
+    "Customer-funded start",
+    "Sweat equity"
+  ],
+  "summary": "Mark Cuban moved to Dallas in 1982 and slept on the floor of a shared apartment while bartending. He failed with a powdered-milk venture, then got a job at a software store, where he taught himself the products. He was fired for going to close a $15,000 sale instead of opening the store. He started MicroSolutions with help from his former customers, and with a first client who paid upfront. He sold it to CompuServe in 1990 for $6 million.",
+  "researchNotes": [
+    "Accounts differ slightly on the length of the software job (nine months to under a year)."
+  ],
+  "related": [
+    "michael-dell",
+    "reid-hoffman"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "dallas",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1982",
+      "headline": "The floor of a three-bedroom flat",
+      "dek": "",
+      "years": "1982",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1982 Cuban moved to Dallas and shared a three-bedroom apartment with five other men, often sleeping on the floor. He bartended at a bar called Elan.",
+            "He was so short of money he once couldn't raise the minimum to open a bank account."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "fortune-2025",
+            "benzinga-floor",
+            "benzinga-broke"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "I slept on the floor. If someone was out of town, I got a bed.",
+        "speaker": "Mark Cuban",
+        "context": "interview with The San Francisco Standard",
+        "sourceId": "yardbarker"
+      },
+      "sourceIds": [
+        "fortune-2025",
+        "benzinga-floor",
+        "benzinga-broke"
+      ]
+    },
+    {
+      "slug": "powdered-milk",
+      "number": "02",
+      "title": "THE FIRST FAILURE",
+      "kind": "story",
+      "kicker": "early 1980s",
+      "headline": "A powdered-milk business",
+      "dek": "",
+      "years": "early 1980s",
+      "sections": [
+        {
+          "paragraphs": [
+            "At 24, eager to strike out on his own, Cuban tried selling powdered milk. It failed within about a month."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "nbc"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "nbc"
+      ]
+    },
+    {
+      "slug": "fired",
+      "number": "03",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "1982–1983",
+      "headline": "Fired for closing a sale",
+      "dek": "",
+      "years": "1982–1983",
+      "sections": [
+        {
+          "paragraphs": [
+            "Cuban got a job at Your Business Software, one of Dallas's first PC software stores, and taught himself the products by coming in early and staying late."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "cuban-bio",
+            "tip",
+            "bi",
+            "wikipedia"
+          ]
+        },
+        {
+          "paragraphs": [
+            "When he went to meet a client about a $15,000 sale instead of opening the store, his boss fired him."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "cuban-bio",
+            "tip",
+            "bi",
+            "wikipedia"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "How long the job lasted",
+          "body": "Accounts differ slightly on the length of the software job, from nine months to under a year."
+        }
+      ],
+      "breakdown": {
+        "situation": "A self-taught salesman at a software store.",
+        "decision": "Go to close a $15,000 sale instead of opening the store.",
+        "challenge": "His boss fired him.",
+        "consequence": "He lost his job.",
+        "response": "He started MicroSolutions the next day.",
+        "sourceIds": [
+          "cuban-bio",
+          "tip",
+          "bi",
+          "wikipedia"
+        ]
+      },
+      "sourceIds": [
+        "cuban-bio",
+        "tip",
+        "bi",
+        "wikipedia"
+      ]
+    },
+    {
+      "slug": "microsolutions",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1983",
+      "headline": "MicroSolutions",
+      "dek": "",
+      "years": "1983",
+      "sections": [
+        {
+          "paragraphs": [
+            "Cuban said the firing was the determining factor in his business life. The next day he started MicroSolutions, a systems integrator and software reseller, with support from his former customers."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "culturemap",
+            "cuban-bio",
+            "wikipedia"
+          ]
+        },
+        {
+          "paragraphs": [
+            "His first client, Architectural Lighting, paid him upfront for the software it needed. That advance was enough to start."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "culturemap",
+            "cuban-bio",
+            "wikipedia"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Look for another job, or start his own company?",
+        "options": [
+          {
+            "label": "Find another job",
+            "note": "The safe option."
+          },
+          {
+            "label": "Start MicroSolutions",
+            "note": "With his customers' support.",
+            "chosen": true
+          }
+        ],
+        "outcome": "His first client paid upfront, enough to start.",
+        "status": "verified",
+        "sourceIds": [
+          "culturemap",
+          "cuban-bio",
+          "wikipedia"
+        ]
+      },
+      "sourceIds": [
+        "culturemap",
+        "cuban-bio",
+        "wikipedia"
+      ]
+    },
+    {
+      "slug": "compuserve",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1983–1990",
+      "headline": "Sold for $6 million",
+      "dek": "",
+      "years": "1983–1990",
+      "sections": [
+        {
+          "paragraphs": [
+            "Cuban didn't take a vacation for seven years while building MicroSolutions, which grew to about $30 million a year in revenue."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "fortune-2025",
+            "cnbc"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In 1990 he sold it to CompuServe for $6 million."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "fortune-2025",
+            "cnbc"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Revenue",
+          "value": "About $30 million a year",
+          "status": "reported",
+          "sourceIds": [
+            "fortune-2025",
+            "cnbc"
+          ]
+        },
+        {
+          "label": "Sold to",
+          "value": "CompuServe, 1990",
+          "status": "verified",
+          "sourceIds": [
+            "fortune-2025",
+            "cnbc"
+          ]
+        },
+        {
+          "label": "Price",
+          "value": "$6 million",
+          "status": "verified",
+          "sourceIds": [
+            "fortune-2025",
+            "cnbc"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "fortune-2025",
+        "cnbc"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Cuban came back",
+    "intro": "Cuban turned a firing into a start-up by using what the job had taught him and the customers it had introduced him to.",
+    "steps": [
+      {
+        "title": "He learned the trade on the job",
+        "body": "He taught himself every product at the store.",
+        "sourceIds": [
+          "tip"
+        ]
+      },
+      {
+        "title": "He started the next day",
+        "body": "He began MicroSolutions right after being fired.",
+        "sourceIds": [
+          "cuban-bio"
+        ]
+      },
+      {
+        "title": "He brought his customers with him",
+        "body": "Former customers supported the new company.",
+        "sourceIds": [
+          "wikipedia"
+        ]
+      },
+      {
+        "title": "He got a client to fund the start",
+        "body": "Architectural Lighting paid upfront.",
+        "sourceIds": [
+          "cuban-bio"
+        ]
+      },
+      {
+        "title": "He put in the hours",
+        "body": "Seven years without a vacation.",
+        "sourceIds": [
+          "fortune-2025"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "A job can be your training",
+      "body": "The software store taught Cuban the business.",
+      "practice": "List what your current job teaches you that you could use on your own."
+    },
+    {
+      "title": "Customer advances beat loans",
+      "body": "An upfront payment launched MicroSolutions.",
+      "practice": "Ask your first client for a deposit."
+    },
+    {
+      "title": "Small failures are cheap lessons",
+      "body": "The powdered-milk venture cost little.",
+      "practice": "Test your next idea for under $100 first."
+    }
+  ],
+  "sources": [
+    {
+      "id": "fortune-2025",
+      "title": "Billionaire Mark Cuban was broke, fired and living with five roommates",
+      "publisher": "Fortune",
+      "year": "2025",
+      "type": "article",
+      "url": "https://fortune.com/2025/06/16/billionaire-mark-cuban-broke-no-vacation-roommates-work-ethic-fired/"
+    },
+    {
+      "id": "benzinga-floor",
+      "title": "Mark Cuban's early days in Dallas",
+      "publisher": "Benzinga",
+      "year": "",
+      "type": "article",
+      "url": "https://benzinga.com/z/42193386"
+    },
+    {
+      "id": "benzinga-broke",
+      "title": "Mark Cuban was once so broke",
+      "publisher": "Benzinga",
+      "year": "",
+      "type": "article",
+      "url": "https://benzinga.com/z/41403246"
+    },
+    {
+      "id": "yardbarker",
+      "title": "Mark Cuban slept in a 'nasty' Dallas apartment before riches",
+      "publisher": "Yardbarker",
+      "year": "",
+      "type": "article",
+      "url": "https://www.yardbarker.com/nba/articles/mark_cuban_slept_in_a_nasty_dallas_apartment_before_riches/s1_17396_41034947"
+    },
+    {
+      "id": "nbc",
+      "title": "Mark Cuban: I spent under $20 to launch a business at age 24 and it failed in a month",
+      "publisher": "CNBC (via NBC Los Angeles)",
+      "year": "",
+      "type": "article",
+      "url": "https://www.nbclosangeles.com/news/business/money-report/mark-cuban-i-spent-under-20-to-launch-a-business-at-age-24-and-it-failed-in-a-month-what-i-learned-about-operating-with-no-money/3754391/"
+    },
+    {
+      "id": "cuban-bio",
+      "title": "Mark's Bio",
+      "publisher": "Mark Cuban Companies",
+      "year": "",
+      "type": "company",
+      "url": "https://markcubancompanies.com/marks-bio/"
+    },
+    {
+      "id": "tip",
+      "title": "TIP208: Lessons from billionaire Mark Cuban",
+      "publisher": "The Investor's Podcast",
+      "year": "2018",
+      "type": "interview",
+      "url": "https://www.theinvestorspodcast.com/episodes/mark-cuban-lessons/"
+    },
+    {
+      "id": "bi",
+      "title": "Mark Cuban was sleeping on the floor of a 'nasty' Dallas apartment",
+      "publisher": "Business Insider India",
+      "year": "2024",
+      "type": "article",
+      "url": "https://businessinsider.in/policy/economy/news/mark-cuban-was-sleeping-on-the-floor-of-a-nasty-dallas-apartment-less-than-a-decade-before-he-became-a-millionaire/amp_articleshow/114062435.cms"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Mark Cuban",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Mark_Cuban"
+    },
+    {
+      "id": "culturemap",
+      "title": "Just Look at Him Now",
+      "publisher": "CultureMap Dallas",
+      "year": "2013",
+      "type": "article",
+      "url": "https://dallas.culturemap.com/news/innovation/03-29-13-innovation-mark-cuban-the-village-apartments-horrible-bosses-forbes"
+    },
+    {
+      "id": "cnbc",
+      "title": "How Mark Cuban nearly went broke and became a millionaire five years later",
+      "publisher": "CNBC",
+      "year": "2023",
+      "type": "article",
+      "url": "https://www.cnbc.com/2023/08/10/how-mark-cuban-nearly-went-broke-became-millionaire-five-years-later.html"
+    }
+  ],
+  "order": 40,
+  "wikipedia": "Mark Cuban"
+}

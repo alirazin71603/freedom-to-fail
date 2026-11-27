@@ -1,0 +1,434 @@
+{
+  "slug": "warren-buffett",
+  "name": "Warren Buffett",
+  "wallName": "BUFFETT",
+  "initials": "WB",
+  "role": "Investor; chairman and CEO of Berkshire Hathaway (not a startup founder)",
+  "companies": [
+    "Buffett Partnership",
+    "Berkshire Hathaway"
+  ],
+  "industry": "Investing",
+  "group": "A",
+  "status": "published",
+  "descriptor": "Rejected by Harvard Business School. Later called buying Berkshire Hathaway a $200 billion mistake.",
+  "lifespan": "b. 1930",
+  "portrait": {
+    "alt": "Initials of Warren Buffett"
+  },
+  "failureTypes": [
+    "Rejection",
+    "Bad acquisition",
+    "Sunk-cost trap"
+  ],
+  "lessonTags": [
+    "Admitting mistakes",
+    "Capital allocation",
+    "Good businesses over cheap ones"
+  ],
+  "summary": "Warren Buffett was turned down by Harvard Business School at 19 and went to Columbia instead. In the 1960s he took control of Berkshire Hathaway, a failing New England textile company, and spent about 20 years trying to save its mills before closing them in 1985. He has called it his biggest mistake. The company survived because he moved its money into insurance and other businesses.",
+  "researchNotes": [
+    "Buffett is an investor and CEO, not a start-up founder. His case is included for how he handled a long, costly mistake.",
+    "The Harvard rejection is told mainly through Buffett's own retellings and Alice Schroeder's biography, and is labelled as recollection."
+  ],
+  "related": [
+    "michael-dell",
+    "masayoshi-son"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "harvard-no",
+      "number": "01",
+      "title": "THE REJECTION",
+      "kind": "story",
+      "kicker": "1950",
+      "headline": "Turned down by Harvard at 19",
+      "dek": "",
+      "years": "1950",
+      "sections": [
+        {
+          "paragraphs": [
+            "At 19, with good but not outstanding grades, Buffett expected to get into Harvard Business School. After his interview, he was rejected."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "inc",
+            "benzinga",
+            "bi"
+          ]
+        },
+        {
+          "paragraphs": [
+            "He enrolled at Columbia instead. According to his biographer Alice Schroeder, he later came to see the rejection as the pivotal episode of his life."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "inc",
+            "benzinga",
+            "bi"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "inc",
+        "benzinga",
+        "bi"
+      ]
+    },
+    {
+      "slug": "berkshire",
+      "number": "02",
+      "title": "THE DECISION",
+      "kind": "story",
+      "kicker": "1962–1965",
+      "headline": "Buying a dying textile company",
+      "dek": "",
+      "years": "1962–1965",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1962, running his own fund, Buffett began buying cheap shares of Berkshire Hathaway. The plan was to sell them back as the company closed mills."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "gobankingrates",
+            "nasdaq",
+            "fool-2024"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Instead he took control of the business. By his own account, he bought more after feeling insulted during a negotiation to sell his shares."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "gobankingrates",
+            "nasdaq",
+            "fool-2024"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "honesty",
+          "title": "Why an investor is on this wall",
+          "body": "Buffett is an investor and CEO, not a start-up founder. He is included for how he handled a long, costly mistake of his own making."
+        }
+      ],
+      "decision": {
+        "question": "Sell his Berkshire shares back at the agreed price, or keep buying?",
+        "options": [
+          {
+            "label": "Sell back",
+            "note": "The original plan: a small, quick profit."
+          },
+          {
+            "label": "Buy control",
+            "note": "Take over a declining textile company.",
+            "chosen": true
+          }
+        ],
+        "outcome": "He took control of Berkshire Hathaway, a decision he later called a costly mistake.",
+        "status": "recollection",
+        "sourceIds": [
+          "gobankingrates",
+          "nasdaq",
+          "fool-2024"
+        ]
+      },
+      "sourceIds": [
+        "gobankingrates",
+        "nasdaq",
+        "fool-2024"
+      ],
+      "photo": {
+        "file": "Hathaway Mills.jpg",
+        "alt": "A large brick textile mill building",
+        "caption": "The Hathaway Mills in New Bedford, Massachusetts, one of the companies behind Berkshire Hathaway, photographed in 2007."
+      }
+    },
+    {
+      "slug": "the-mistake",
+      "number": "03",
+      "title": "THE FAILURE",
+      "kind": "story",
+      "kicker": "1965–1985",
+      "headline": "Twenty years fighting the textile business",
+      "dek": "",
+      "years": "1965–1985",
+      "sections": [
+        {
+          "paragraphs": [
+            "Buffett kept the mills running for about two decades. He even bought another textile company, Waumbec Mills in New Hampshire, which he later called another mistake."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "cnbc",
+            "fool-2015"
+          ]
+        },
+        {
+          "paragraphs": [
+            "He closed Berkshire's textile operations in 1985. In a 2010 CNBC interview he estimated the decision cost about $200 billion compared with starting from an insurance company."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "cnbc",
+            "fool-2015"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "It took me 20 years to give up on the textile business.",
+        "speaker": "Warren Buffett",
+        "context": "CNBC interview, 2010",
+        "sourceId": "cnbc"
+      },
+      "breakdown": {
+        "situation": "A textile business in long-term decline.",
+        "decision": "Keep the mills running and even buy another one.",
+        "challenge": "The capital tied up in textiles earned little.",
+        "consequence": "He estimated the decision cost about $200 billion.",
+        "response": "He used Berkshire's remaining capital to buy insurance and other businesses.",
+        "sourceIds": [
+          "cnbc",
+          "fool-2015"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Years running the mills",
+          "value": "About 20",
+          "status": "verified",
+          "sourceIds": [
+            "cnbc",
+            "fool-2015"
+          ]
+        },
+        {
+          "label": "Textile operations closed",
+          "value": "1985",
+          "status": "verified",
+          "sourceIds": [
+            "cnbc",
+            "fool-2015"
+          ]
+        },
+        {
+          "label": "His estimated cost",
+          "value": "About $200 billion",
+          "status": "recollection",
+          "sourceIds": [
+            "cnbc",
+            "fool-2015"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cnbc",
+        "fool-2015"
+      ]
+    },
+    {
+      "slug": "the-turn",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1967–1985",
+      "headline": "Moving the money somewhere better",
+      "dek": "",
+      "years": "1967–1985",
+      "sections": [
+        {
+          "paragraphs": [
+            "While the mills struggled, Buffett used Berkshire as a holding company, putting its capital into insurance and other businesses.",
+            "Insurance became the largest part of Berkshire, led by companies such as GEICO."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "barchart",
+            "inc"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "barchart",
+        "inc"
+      ]
+    },
+    {
+      "slug": "the-lesson",
+      "number": "05",
+      "title": "THE COMEBACK",
+      "kind": "story",
+      "kicker": "1985 onward",
+      "headline": "A bad business turned into a vehicle",
+      "dek": "",
+      "years": "1985 onward",
+      "sections": [
+        {
+          "paragraphs": [
+            "Berkshire grew into one of the most valuable companies in the world, investing in banking, insurance, energy and consumer goods."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "barchart",
+            "fool-2024"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Buffett still describes the original purchase as a lesson: a low price does not make a business with no future a good buy."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "barchart",
+            "fool-2024"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "barchart",
+        "fool-2024"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Buffett came back",
+    "intro": "Buffett's recovery was not a single turnaround. He slowly moved capital out of a declining business and into better ones, then said publicly that he had been wrong.",
+    "steps": [
+      {
+        "title": "He took the rejection and went elsewhere",
+        "body": "After Harvard said no, he enrolled at Columbia.",
+        "sourceIds": [
+          "inc"
+        ]
+      },
+      {
+        "title": "He used the failing company as a shell",
+        "body": "Berkshire became a holding company for investments in insurance and other businesses.",
+        "sourceIds": [
+          "barchart"
+        ]
+      },
+      {
+        "title": "He built on insurance",
+        "body": "Insurance companies like GEICO became Berkshire's largest operations.",
+        "sourceIds": [
+          "inc"
+        ]
+      },
+      {
+        "title": "He finally closed what wasn't working",
+        "body": "After about 20 years he shut the textile operations in 1985.",
+        "sourceIds": [
+          "fool-2015",
+          "cnbc"
+        ]
+      },
+      {
+        "title": "He named the mistake in public",
+        "body": "He has called the purchase a mistake costing about $200 billion, and uses it to teach others.",
+        "sourceIds": [
+          "cnbc"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Cheap is not the same as good",
+      "body": "Berkshire's low price hid a business in decline.",
+      "practice": "Before buying anything cheap, write down why it will still exist in ten years."
+    },
+    {
+      "title": "Set a deadline for turnarounds",
+      "body": "Buffett spent two decades on the mills.",
+      "practice": "Decide in advance the date and numbers at which you will stop."
+    },
+    {
+      "title": "Move capital, not just effort",
+      "body": "Berkshire survived by redirecting money to better businesses.",
+      "practice": "Ask where your next dollar would earn most, not where it was spent last."
+    }
+  ],
+  "sources": [
+    {
+      "id": "inc",
+      "title": "Warren Buffett Didn't Get In to Harvard Business School. Here's What He Did Instead",
+      "publisher": "Inc.",
+      "year": "",
+      "type": "article",
+      "url": "https://www.inc.com/bill-murphy-jr/warren-buffett-made-a-bold-decision-payoff-was-enormous.html",
+      "author": "Bill Murphy Jr."
+    },
+    {
+      "id": "benzinga",
+      "title": "Warren Buffett Got Rejected By Harvard",
+      "publisher": "Benzinga",
+      "year": "",
+      "type": "article",
+      "url": "https://benzinga.com/z/45826841"
+    },
+    {
+      "id": "bi",
+      "title": "Warren Buffett: Getting Rejected By Harvard Was The Most Pivotal Moment Of My Life",
+      "publisher": "Business Insider India",
+      "year": "2014",
+      "type": "article",
+      "url": "https://www.businessinsider.in/warren-buffett-getting-rejected-by-harvard-was-the-most-pivotal-moment-of-my-life/articleshow/45484643.cms"
+    },
+    {
+      "id": "gobankingrates",
+      "title": "How Warren Buffett's $200 Billion Investing 'Mistake' Paid Off Big-Time",
+      "publisher": "GOBankingRates (via AOL)",
+      "year": "",
+      "type": "article",
+      "url": "https://www.aol.com/warren-buffett-200-billion-investing-120024438.html"
+    },
+    {
+      "id": "nasdaq",
+      "title": "Warren Buffett's Top 7 Money Mistakes",
+      "publisher": "Nasdaq",
+      "year": "",
+      "type": "article",
+      "url": "https://www.nasdaq.com/articles/warren-buffetts-top-7-money-mistakes-and-what-he-learned-them"
+    },
+    {
+      "id": "cnbc",
+      "title": "Warren Buffett's $200B Berkshire Blunder (transcript)",
+      "publisher": "CNBC",
+      "year": "2010",
+      "type": "interview",
+      "url": "https://www.cnbc.com/id/39724884"
+    },
+    {
+      "id": "fool-2015",
+      "title": "The biggest blunders of the world's richest investors",
+      "publisher": "The Motley Fool",
+      "year": "2015",
+      "type": "article",
+      "url": "https://www.fool.com/investing/general/2015/10/10/the-biggest-blunders-of-the-worlds-richest-investo.aspx"
+    },
+    {
+      "id": "fool-2024",
+      "title": "Warren Buffett's big mistake: Berkshire Hathaway",
+      "publisher": "The Motley Fool",
+      "year": "2024",
+      "type": "article",
+      "url": "https://www.fool.com/investing/2024/02/06/warren-buffett-big-mistake-berkshire-hathaway/"
+    },
+    {
+      "id": "barchart",
+      "title": "Warren Buffett says taking control of Berkshire Hathaway was a mistake",
+      "publisher": "Barchart",
+      "year": "",
+      "type": "article",
+      "url": "https://www.barchart.com/story/news/33087814/warren-buffett-says-taking-control-of-berkshire-hathaway-was-a-mistake-that-plagued-them-for-two-decades"
+    }
+  ],
+  "order": 9,
+  "wikipedia": "Warren Buffett"
+}

@@ -1,0 +1,661 @@
+{
+  "slug": "sara-blakely",
+  "name": "Sara Blakely",
+  "wallName": "BLAKELY",
+  "initials": "SB",
+  "role": "Founder of Spanx",
+  "companies": [
+    "Spanx"
+  ],
+  "industry": "Apparel",
+  "group": "B",
+  "status": "published",
+  "descriptor": "Fell short on the LSAT twice, sold fax machines for seven years, then wrote her own patent.",
+  "lifespan": "b. 1971",
+  "portrait": {
+    "alt": "Initials of Sara Blakely"
+  },
+  "failureTypes": [
+    "Rejection",
+    "Career detour",
+    "No industry experience",
+    "Manufacturer rejection"
+  ],
+  "lessonTags": [
+    "Bootstrapping",
+    "Selling in person",
+    "Doing it yourself",
+    "Reframing failure"
+  ],
+  "summary": "Sara Blakely's setbacks came before her company, not inside it. She fell short of her LSAT goal twice, spent seven years selling fax machines door to door, and was turned down by hosiery mills before one agreed to make her footless shapewear. She launched Spanx in 2000 with $5,000 and took no outside investment for 21 years.",
+  "researchNotes": [
+    "Spanx did not go through a company-threatening crisis that we could document. This case study is about rejection and detours before launch, and we say so rather than inventing a collapse.",
+    "Most details of the mill rejections and the Neiman Marcus meeting come from Blakely's own retellings and are labelled as recollection."
+  ],
+  "lastReviewed": "2026-11",
+  "related": [
+    "colonel-sanders",
+    "jack-ma"
+  ],
+  "journey": [
+    {
+      "label": "Florida State",
+      "years": "1989–1993",
+      "kind": "start",
+      "note": "Communication degree."
+    },
+    {
+      "label": "LSAT",
+      "years": "1990s",
+      "kind": "setback",
+      "note": "Falls short of her target score twice."
+    },
+    {
+      "label": "Fax sales",
+      "years": "~7 years",
+      "kind": "job",
+      "note": "Door to door for Danka."
+    },
+    {
+      "label": "Prototype",
+      "years": "1998–2000",
+      "kind": "venture",
+      "note": "$5,000, nights and weekends."
+    },
+    {
+      "label": "Spanx",
+      "years": "2000–",
+      "kind": "success",
+      "note": "Bootstrapped for 21 years."
+    }
+  ],
+  "timeline": [
+    {
+      "year": "1971",
+      "title": "Born in Clearwater, Florida",
+      "detail": "Her father, a trial attorney, asks his children each week what they have failed at.",
+      "kind": "context",
+      "status": "recollection",
+      "chapter": "the-beginning",
+      "sourceIds": [
+        "britannica",
+        "cnbc-2020"
+      ]
+    },
+    {
+      "year": "1990s",
+      "title": "Falls short on the LSAT twice",
+      "detail": "Gives up on following her father into law.",
+      "kind": "setback",
+      "status": "recollection",
+      "chapter": "the-detours",
+      "sourceIds": [
+        "dell-perspectives"
+      ]
+    },
+    {
+      "year": "1990s",
+      "title": "Seven years selling fax machines",
+      "detail": "Door-to-door sales for Danka, after a brief job at Walt Disney World.",
+      "kind": "context",
+      "status": "verified",
+      "chapter": "the-detours",
+      "sourceIds": [
+        "stanford-gsb",
+        "entrepreneur-blakely"
+      ]
+    },
+    {
+      "year": "1998",
+      "title": "Cuts the feet off her pantyhose",
+      "detail": "Looking for something to wear under white trousers.",
+      "kind": "decision",
+      "status": "recollection",
+      "chapter": "the-idea",
+      "sourceIds": [
+        "britannica",
+        "fortune-2025"
+      ]
+    },
+    {
+      "year": "1998–2000",
+      "title": "Writes her own patent",
+      "detail": "Invests $5,000 of savings; researches patents and fabrics at night.",
+      "kind": "decision",
+      "status": "verified",
+      "chapter": "the-idea",
+      "sourceIds": [
+        "britannica",
+        "fortune-2025"
+      ]
+    },
+    {
+      "year": "1999",
+      "title": "Hosiery mills say no",
+      "detail": "One mill owner later agrees after his daughters back the idea.",
+      "kind": "setback",
+      "status": "recollection",
+      "chapter": "the-rejections",
+      "sourceIds": [
+        "fortune-sydney",
+        "britannica"
+      ]
+    },
+    {
+      "year": "2000",
+      "title": "Neiman Marcus",
+      "detail": "Demonstrates the product in the restroom for the buyer; Spanx goes into Neiman Marcus stores.",
+      "kind": "milestone",
+      "status": "recollection",
+      "chapter": "the-turning-point",
+      "sourceIds": [
+        "cnbc-2020"
+      ]
+    },
+    {
+      "year": "2012",
+      "title": "Youngest self-made female billionaire",
+      "detail": "Named by Forbes at 41.",
+      "kind": "milestone",
+      "status": "verified",
+      "chapter": "the-breakthrough",
+      "sourceIds": [
+        "stanford-gsb",
+        "tampabay"
+      ]
+    },
+    {
+      "year": "2021",
+      "title": "Blackstone majority stake",
+      "detail": "Deal values Spanx at $1.2B; Blakely becomes executive chairwoman. Spanx's first outside investment.",
+      "kind": "milestone",
+      "status": "verified",
+      "chapter": "the-breakthrough",
+      "sourceIds": [
+        "blackstone",
+        "cnbc-2021"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "slug": "the-beginning",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1971–1993",
+      "headline": "A family that asked about failure at dinner",
+      "dek": "Blakely says her father wanted to hear what she had failed at each week, and was disappointed when there was nothing.",
+      "years": "1971–1993",
+      "sections": [
+        {
+          "paragraphs": [
+            "Sara Blakely was born in Clearwater, Florida, in 1971. She has said in many interviews that her father, a trial attorney, asked her and her brother at dinner what they had failed at that week. If they had nothing to report, he was disappointed.",
+            "She describes this as the reason she treated failure as a sign of effort rather than a judgement on her. She studied communication at Florida State University."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "cnbc-2020",
+            "britannica"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cnbc-2020",
+        "britannica"
+      ]
+    },
+    {
+      "slug": "the-detours",
+      "number": "02",
+      "title": "THE DETOURS",
+      "kind": "story",
+      "kicker": "1993–1998",
+      "headline": "Not a lawyer, so a fax machine saleswoman",
+      "dek": "Her plan was law school. She ended up spending seven years in door-to-door sales.",
+      "years": "1993–1998",
+      "sections": [
+        {
+          "paragraphs": [
+            "Blakely wanted to follow her father into law. By her own account she took the LSAT twice and did not reach the score she needed. She worked briefly at Walt Disney World and then spent seven years selling fax machines door to door for the office-supply company Danka. Stanford GSB notes she also tried stand-up comedy.",
+            "She has described being given a few Clearwater ZIP codes and a monthly sales target, and facing constant rejection on cold calls."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "stanford-gsb",
+            "tampabay",
+            "dell-perspectives"
+          ]
+        },
+        {
+          "heading": "Why it mattered later",
+          "paragraphs": [
+            "The sales job trained the skills she later needed most: getting a meeting, reading a buyer, and carrying on after hearing no. She had no fashion or retail experience. Sales was the experience she had."
+          ],
+          "status": "interpretation"
+        }
+      ],
+      "breakdown": {
+        "situation": "A planned career in law.",
+        "decision": "Take the LSAT; then take whatever sales job was available.",
+        "challenge": "Fell short of her target score twice; years of cold-call rejection.",
+        "consequence": "No law career; a long stretch in a job she did not plan.",
+        "response": "Built sales skills she later used to launch Spanx.",
+        "sourceIds": [
+          "dell-perspectives",
+          "stanford-gsb"
+        ]
+      },
+      "showJourney": true,
+      "sourceIds": [
+        "stanford-gsb",
+        "tampabay",
+        "dell-perspectives"
+      ],
+      "photo": {
+        "file": "Panasonic KX-F90.jpg",
+        "alt": "An early-1990s desktop fax machine",
+        "caption": "An early-1990s fax machine, the kind of office equipment Blakely sold door to door for seven years. Illustrative, not her own."
+      }
+    },
+    {
+      "slug": "the-idea",
+      "number": "03",
+      "title": "THE FIRST VENTURE",
+      "kind": "story",
+      "kicker": "1998–2000",
+      "headline": "A pair of scissors and $5,000",
+      "dek": "While still selling fax machines, Blakely built her product at night, without industry experience and without investors.",
+      "years": "1998–2000",
+      "sections": [
+        {
+          "paragraphs": [
+            "Blakely wanted something smooth to wear under white trousers, so she cut the feet off a pair of control-top pantyhose. Keeping her day job, she put $5,000 of savings into developing the idea and spent nights researching fabrics and patents.",
+            "She could not afford a patent attorney for the whole process, so she bought a book on patents and wrote much of her application herself. Fortune reports she registered the Spanx trademark online for $150."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "britannica",
+            "fortune-2025",
+            "fee"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Starting capital",
+          "value": "$5,000 savings",
+          "status": "verified",
+          "sourceIds": [
+            "britannica",
+            "stanford-gsb"
+          ]
+        },
+        {
+          "label": "Trademark cost",
+          "value": "$150",
+          "status": "reported",
+          "sourceIds": [
+            "fortune-2025"
+          ]
+        },
+        {
+          "label": "Outside investors at launch",
+          "value": "None",
+          "status": "verified",
+          "sourceIds": [
+            "stanford-gsb"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "britannica",
+        "fortune-2025",
+        "fee"
+      ]
+    },
+    {
+      "slug": "the-rejections",
+      "number": "04",
+      "title": "THE REJECTIONS",
+      "kind": "story",
+      "kicker": "1999–2000",
+      "headline": "Calling mills on her lunch break",
+      "dek": "Hosiery manufacturers turned her down before one owner changed his mind.",
+      "years": "1999–2000",
+      "sections": [
+        {
+          "paragraphs": [
+            "Blakely called and visited hosiery mills in North Carolina. Fortune describes a string of manufacturers rejecting her pitch. She has said that one mill owner called back after his daughters told him the idea was good, and agreed to produce it.",
+            "She has also described patent lawyers who were sceptical of the idea. These details come from her own retellings."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "fortune-sydney",
+            "britannica"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "An inventor with a prototype and no industry contacts.",
+        "decision": "Pitch manufacturers directly, in person.",
+        "challenge": "An industry that did not see the need, run mostly by men.",
+        "consequence": "Repeated rejection before one mill agreed.",
+        "response": "Kept pitching until the right person heard it.",
+        "sourceIds": [
+          "fortune-sydney"
+        ]
+      },
+      "sourceIds": [
+        "fortune-sydney",
+        "britannica"
+      ]
+    },
+    {
+      "slug": "the-turning-point",
+      "number": "05",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "2000",
+      "headline": "The bathroom pitch",
+      "dek": "When a Neiman Marcus meeting started going badly, Blakely asked the buyer to come to the restroom.",
+      "years": "2000",
+      "sections": [
+        {
+          "paragraphs": [
+            "Blakely flew to Dallas to pitch a Neiman Marcus buyer. In her account to CNBC, she could tell she was losing the room, so she asked the buyer to come to the restroom. There she showed her own white trousers with and without the product. The buyer agreed to stock it.",
+            "Spanx was in department stores within months. In 2001 Blakely signed with the home-shopping channel QVC."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "cnbc-2020",
+            "britannica"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Leave with a polite 'we'll think about it' or try something unusual?",
+        "options": [
+          {
+            "label": "Follow up by email",
+            "note": "Standard, and easy to ignore."
+          },
+          {
+            "label": "Demonstrate it on the spot",
+            "note": "Awkward, but impossible to miss.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Neiman Marcus agreed to stock Spanx.",
+        "status": "recollection",
+        "sourceIds": [
+          "cnbc-2020"
+        ]
+      },
+      "sourceIds": [
+        "cnbc-2020",
+        "britannica"
+      ],
+      "photo": {
+        "file": "Dallas Neiman Marcus 3.jpg",
+        "alt": "The Neiman Marcus flagship store in downtown Dallas",
+        "caption": "Neiman Marcus's flagship store in Dallas, photographed in 2009. Blakely flew to Dallas to pitch the company's buyer."
+      }
+    },
+    {
+      "slug": "the-breakthrough",
+      "number": "06",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "2000–2021",
+      "headline": "Twenty-one years without an outside investor",
+      "dek": "Blakely kept full ownership of Spanx until 2021.",
+      "years": "2000–2021",
+      "sections": [
+        {
+          "paragraphs": [
+            "Spanx grew without venture capital. In 2012 Forbes named Blakely, then 41, the world's youngest self-made female billionaire. In October 2021 Blackstone agreed to buy a majority stake at a $1.2 billion valuation. It was the company's first outside investment, and Blakely became executive chairwoman."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "stanford-gsb",
+            "blackstone",
+            "cnbc-2021"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Forbes billionaire list",
+          "value": "2012, age 41",
+          "status": "verified",
+          "sourceIds": [
+            "tampabay",
+            "stanford-gsb"
+          ]
+        },
+        {
+          "label": "Blackstone valuation",
+          "value": "$1.2B (2021)",
+          "status": "verified",
+          "sourceIds": [
+            "blackstone",
+            "cnbc-2021"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "honesty",
+          "title": "What this story is, and isn't",
+          "body": "Blakely's company did not collapse and recover. Her story is about the rejection and detours before launch. That is useful in its own right, and we don't add drama to it."
+        }
+      ],
+      "sourceIds": [
+        "stanford-gsb",
+        "blackstone",
+        "cnbc-2021"
+      ],
+      "photo": {
+        "file": "Spanx Store (16156619968).jpg",
+        "alt": "The front of a Spanx retail store",
+        "caption": "A Spanx store in January 2015."
+      }
+    },
+    {
+      "slug": "the-lessons",
+      "number": "07",
+      "title": "THE LESSONS",
+      "kind": "lessons",
+      "kicker": "What to take from it",
+      "headline": "What Blakely's path teaches",
+      "dek": "Practical moves from a founder with no industry background.",
+      "sourceIds": [],
+      "sections": []
+    },
+    {
+      "slug": "sources",
+      "number": "08",
+      "title": "SOURCES",
+      "kind": "sources",
+      "kicker": "Research",
+      "headline": "Sources & further reading",
+      "dek": "Where each claim comes from, and how confident we are in it.",
+      "sourceIds": [],
+      "sections": []
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Treat failure as a measure of effort",
+      "body": "Blakely credits her father's weekly question with making failure normal.",
+      "practice": "At the end of each week, write down one thing you tried that didn't work and what it taught you."
+    },
+    {
+      "title": "Your 'unrelated' job may be your edge",
+      "body": "Seven years of door-to-door sales gave her the skill she used most at launch.",
+      "practice": "List the skills your current job is building that a founder in your space needs."
+    },
+    {
+      "title": "Keep your job while you validate",
+      "body": "She built the prototype and patent while still employed.",
+      "practice": "Don't quit until you have something real, such as a prototype, a buyer or a commitment."
+    },
+    {
+      "title": "Show, don't describe",
+      "body": "The Neiman Marcus buyer understood the product when she saw the difference.",
+      "practice": "Design a 30-second demo that makes your value obvious without explanation."
+    },
+    {
+      "title": "Bootstrapping buys control",
+      "body": "With no investors, she owned all of Spanx until 2021.",
+      "practice": "Before raising money, ask whether you need it now, or whether customers could fund the next step."
+    }
+  ],
+  "sources": [
+    {
+      "id": "britannica",
+      "title": "Sara Blakely",
+      "publisher": "Encyclopaedia Britannica",
+      "type": "article",
+      "url": "https://www.britannica.com/money/Sara-Blakely",
+      "note": "Birth date, $5,000 investment, patent, product origin."
+    },
+    {
+      "id": "stanford-gsb",
+      "title": "Sara Blakely: Start Small, Think Big, Scale Fast",
+      "publisher": "Stanford Graduate School of Business",
+      "year": "2018",
+      "type": "interview",
+      "url": "https://www.gsb.stanford.edu/insights/sara-blakely-start-small-think-big-scale-fast",
+      "note": "Fax-sales years, stand-up comedy, no outside investment."
+    },
+    {
+      "id": "cnbc-2020",
+      "title": "Spanx CEO Sara Blakely on fear and success",
+      "publisher": "CNBC",
+      "year": "2020",
+      "type": "interview",
+      "url": "https://www.cnbc.com/2020/10/21/spanx-ceo-sara-blakely-on-fear-and-success.html",
+      "note": "Her account of the father's question and the Neiman Marcus pitch."
+    },
+    {
+      "id": "tampabay",
+      "title": "Forbes says Spanx's Sara Blakely of Clearwater is world's youngest self-made female billionaire",
+      "publisher": "Tampa Bay Times",
+      "year": "2012",
+      "type": "article",
+      "url": "https://www.tampabay.com/news/business/forbes-says-spanxs-sara-blakely-of-clearwater-is-worlds-youngest-self-made/1218862/",
+      "note": "Forbes recognition; her recollection of the fax-sales quota."
+    },
+    {
+      "id": "fortune-2025",
+      "title": "Sara Blakely says she launched Spanx with just $5,000 from selling fax machines",
+      "author": "Dave Smith",
+      "publisher": "Fortune",
+      "year": "2025",
+      "type": "article",
+      "url": "https://fortune.com/2025/09/20/sara-blakely-spanx-fax-machines-investors-career-advice/",
+      "note": "Self-funding, the patent, the $150 trademark."
+    },
+    {
+      "id": "fortune-sydney",
+      "title": "Spanx founder Sara Blakely's $1 billion idea started with just $5,000 in savings",
+      "author": "Sydney Lake",
+      "publisher": "Fortune",
+      "type": "article",
+      "url": "https://fortune.com/article/spanx-founder-sara-blakely-billion-dollar-idea-started-with-5000-in-savings/",
+      "note": "Manufacturer rejections."
+    },
+    {
+      "id": "dell-perspectives",
+      "title": "Spectacular Failure Series: How Sara Blakely used failure to fuel the success of Spanx",
+      "author": "Chris Nerney",
+      "publisher": "Dell Technologies Perspectives",
+      "type": "article",
+      "url": "https://www.dell.com/it-it/perspectives/spectacular-failure-series-how-sara-blakely-used-failure-to-fuel-the-success-of-spanx/",
+      "note": "LSAT attempts (her account)."
+    },
+    {
+      "id": "fee",
+      "title": "Spanx's Sara Blakely: Embracing Failure Is the Secret of Her Success",
+      "publisher": "Foundation for Economic Education",
+      "type": "article",
+      "url": "https://fee.org/articles/spanx-s-sara-blakely-embracing-failure-is-the-secret-of-her-success/",
+      "note": "Writing the patent from a book."
+    },
+    {
+      "id": "blackstone",
+      "title": "Blackstone Buys Majority Stake in SPANX, Inc.",
+      "publisher": "Blackstone",
+      "year": "2021",
+      "type": "press-release",
+      "url": "https://www.blackstone.com/press-releases/article/blackstone-buys-majority-stake-in-spanx-inc/",
+      "note": "$1.2B valuation; executive chairwoman role."
+    },
+    {
+      "id": "cnbc-2021",
+      "title": "Blackstone buys majority stake in shapewear maker Spanx, valuing it at $1.2 billion",
+      "publisher": "CNBC",
+      "year": "2021",
+      "type": "article",
+      "url": "https://www.cnbc.com/2021/10/20/blackstone-buys-majority-stake-in-shapewear-maker-spanx-valuing-it-at-1point2-billion.html",
+      "note": "Independent confirmation of the deal."
+    },
+    {
+      "id": "entrepreneur-blakely",
+      "title": "How Sara Blakely Built a Billion-Dollar Business From Scratch",
+      "publisher": "Entrepreneur / Fox Business",
+      "type": "article",
+      "url": "https://www.entrepreneur.com/article/238846",
+      "note": "Disney World job and seven years of fax sales."
+    }
+  ],
+  "order": 5,
+  "wikipedia": "Sara Blakely",
+  "comeback": {
+    "pronoun": "she",
+    "title": "How Blakely broke through",
+    "intro": "Blakely's setbacks came before her company existed. Her breakthrough came from doing the unglamorous parts herself and refusing to stop at the first no.",
+    "steps": [
+      {
+        "title": "She kept her job while she built",
+        "body": "She developed the product at night and on weekends while still selling fax machines, using $5,000 of her own savings.",
+        "sourceIds": [
+          "britannica",
+          "stanford-gsb"
+        ]
+      },
+      {
+        "title": "She did the expensive parts herself",
+        "body": "She researched fabrics and patents on her own and wrote much of her patent application from a book, instead of paying for help she could not afford.",
+        "sourceIds": [
+          "britannica",
+          "fee"
+        ]
+      },
+      {
+        "title": "She kept pitching until the right person heard it",
+        "body": "Hosiery mills turned her down. She kept calling until one mill owner, persuaded by his daughters, agreed to make it.",
+        "sourceIds": [
+          "fortune-sydney"
+        ]
+      },
+      {
+        "title": "She showed instead of explaining",
+        "body": "When a Neiman Marcus meeting was going badly, she demonstrated the product in person, in the restroom. The buyer agreed to stock it.",
+        "sourceIds": [
+          "cnbc-2020"
+        ]
+      },
+      {
+        "title": "She kept control",
+        "body": "She took no outside investment for 21 years. In 2021 Blackstone bought a majority stake at a $1.2 billion valuation.",
+        "sourceIds": [
+          "blackstone",
+          "cnbc-2021"
+        ]
+      }
+    ]
+  }
+}

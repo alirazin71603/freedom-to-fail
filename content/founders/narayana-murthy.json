@@ -1,0 +1,393 @@
+{
+  "slug": "narayana-murthy",
+  "name": "N. R. Narayana Murthy",
+  "wallName": "MURTHY",
+  "initials": "NM",
+  "role": "Co-founder of Infosys",
+  "companies": [
+    "Softronics",
+    "Infosys"
+  ],
+  "industry": "IT services",
+  "group": "C",
+  "status": "published",
+  "descriptor": "His first company, Softronics, failed. His wife lent him Rs 10,000 for the second one: Infosys.",
+  "lifespan": "b. 1946",
+  "portrait": {
+    "alt": "Initials of N. R. Narayana Murthy"
+  },
+  "failureTypes": [
+    "Failed first company",
+    "Slow first decade",
+    "Pressure to sell"
+  ],
+  "lessonTags": [
+    "Second attempts",
+    "Founding team commitment",
+    "Deferred gratification"
+  ],
+  "summary": "N. R. Narayana Murthy's first company, Softronics, failed after about a year and a half, and he went back to a job. In 1981 he and six colleagues founded Infosys with Rs 10,000 from his wife, Sudha Murty, who kept Rs 250 back because of the earlier failure. Nearly a decade later, with a $1 million offer on the table and some partners ready to sell, Murthy offered to buy out anyone who wanted to leave. None did.",
+  "researchNotes": [
+    "Sources give 1990 or 1991 for the $1 million offer."
+  ],
+  "related": [
+    "kiran-mazumdar-shaw",
+    "dhirubhai-ambani"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "softronics",
+      "number": "01",
+      "title": "THE FIRST FAILURE",
+      "kind": "story",
+      "kicker": "1970s",
+      "headline": "Softronics",
+      "dek": "",
+      "years": "1970s",
+      "sections": [
+        {
+          "paragraphs": [
+            "Murthy started his career as a research associate and later chief systems programmer at IIM Ahmedabad. He then started his own company, Softronics.",
+            "Softronics failed after about a year and a half, and he joined Patni Computer Systems in Pune."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "dna"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wikipedia",
+        "dna"
+      ]
+    },
+    {
+      "slug": "rs-10000",
+      "number": "02",
+      "title": "THE SECOND ATTEMPT",
+      "kind": "story",
+      "kicker": "1981",
+      "headline": "Rs 10,000 from Sudha Murty",
+      "dek": "",
+      "years": "1981",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1981 Murthy told his wife, Sudha Murty, that he wanted to start a software company. She argued that they both already had well-paying jobs.",
+            "She had Rs 10,250 in savings. She kept Rs 250 and gave him the rest, because his earlier venture had failed. Murthy and six colleagues founded Infosys with that Rs 10,000."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "bs-2024",
+            "wikipedia"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "I saved Rs 250 for myself and gave him the rest because he failed in his earlier venture Softronics, so I took a risk.",
+        "speaker": "Sudha Murty",
+        "context": "speaking in 2024",
+        "sourceId": "bs-2024"
+      },
+      "facts": [
+        {
+          "label": "Sudha's savings",
+          "value": "Rs 10,250",
+          "status": "recollection",
+          "sourceIds": [
+            "bs-2024",
+            "wikipedia"
+          ]
+        },
+        {
+          "label": "Given to Infosys",
+          "value": "Rs 10,000",
+          "status": "recollection",
+          "sourceIds": [
+            "bs-2024",
+            "wikipedia"
+          ]
+        },
+        {
+          "label": "Founders",
+          "value": "Seven",
+          "status": "verified",
+          "sourceIds": [
+            "bs-2024",
+            "wikipedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "bs-2024",
+        "wikipedia"
+      ]
+    },
+    {
+      "slug": "the-hard-years",
+      "number": "03",
+      "title": "THE GRIND",
+      "kind": "story",
+      "kicker": "1981–1990",
+      "headline": "A decade of slow going",
+      "dek": "",
+      "years": "1981–1990",
+      "sections": [
+        {
+          "paragraphs": [
+            "Infosys was venturing into uncharted territory. Sudha Murty agreed to take care of the family so that he could pursue it."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "bs-2015",
+            "dailymirror"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In 1987 Infosys opened its first overseas office, in Boston."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "bs-2015",
+            "dailymirror"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "bs-2015",
+        "dailymirror"
+      ]
+    },
+    {
+      "slug": "the-offer",
+      "number": "04",
+      "title": "THE CRISIS",
+      "kind": "story",
+      "kicker": "1990–1991",
+      "headline": "A $1 million offer",
+      "dek": "",
+      "years": "1990–1991",
+      "sections": [
+        {
+          "paragraphs": [
+            "Around 1990–91, some of the founding team began to wonder whether it was worth carrying on or better to sell. The partners received an offer of $1 million for the company.",
+            "Infosys almost wound up. Murthy did not want to sell."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "bs-2015",
+            "dailymirror",
+            "gifford"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "1990 or 1991?",
+          "body": "Sources give 1990 or 1991 for the $1 million offer."
+        }
+      ],
+      "breakdown": {
+        "situation": "A slow-growing company after nearly a decade.",
+        "decision": "Decide whether to accept a $1 million offer.",
+        "challenge": "Some founders wanted to sell.",
+        "consequence": "Infosys almost wound up.",
+        "response": "Murthy offered to buy out anyone who wanted to leave.",
+        "sourceIds": [
+          "bs-2015",
+          "dailymirror",
+          "gifford"
+        ]
+      },
+      "sourceIds": [
+        "bs-2015",
+        "dailymirror",
+        "gifford"
+      ]
+    },
+    {
+      "slug": "stayed",
+      "number": "05",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1991–",
+      "headline": "\"Anyone who wants out, I'll buy your shares\"",
+      "dek": "",
+      "years": "1991–",
+      "sections": [
+        {
+          "paragraphs": [
+            "Murthy asked his co-founders if they wanted out and offered to buy their shares. All of them stuck together."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "dailymirror",
+            "bs-2012",
+            "wikipedia"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Murthy led Infosys as CEO for 21 years, from 1981 to 2002, as it became one of India's largest technology companies."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "dailymirror",
+            "bs-2012",
+            "wikipedia"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Sell Infosys for $1 million, or buy out any partner who wanted to leave?",
+        "options": [
+          {
+            "label": "Sell",
+            "note": "A certain return after a hard decade."
+          },
+          {
+            "label": "Offer to buy out partners",
+            "note": "Take the risk on himself.",
+            "chosen": true
+          }
+        ],
+        "outcome": "All the founders stayed, and Murthy led Infosys as CEO until 2002.",
+        "status": "reported",
+        "sourceIds": [
+          "dailymirror",
+          "bs-2012",
+          "wikipedia"
+        ]
+      },
+      "sourceIds": [
+        "dailymirror",
+        "bs-2012",
+        "wikipedia"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Murthy came back",
+    "intro": "Murthy's first company failed, and his second nearly ended in a sale. His comeback rested on a supportive partner at home and a founding team that chose to stay.",
+    "steps": [
+      {
+        "title": "He went back to work after the failure",
+        "body": "After Softronics he joined Patni Computer Systems.",
+        "sourceIds": [
+          "wikipedia"
+        ]
+      },
+      {
+        "title": "He tried again with a team",
+        "body": "Infosys started with seven founders, not one.",
+        "sourceIds": [
+          "wikipedia"
+        ]
+      },
+      {
+        "title": "He had backing at home",
+        "body": "Sudha Murty funded the start and took on the family.",
+        "sourceIds": [
+          "bs-2024",
+          "bs-2015"
+        ]
+      },
+      {
+        "title": "He refused the easy exit",
+        "body": "He did not want to sell for $1 million.",
+        "sourceIds": [
+          "dailymirror"
+        ]
+      },
+      {
+        "title": "He offered to carry the risk himself",
+        "body": "He offered to buy out any partner who wanted to leave.",
+        "sourceIds": [
+          "dailymirror"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "A failed first company is tuition",
+      "body": "Softronics preceded Infosys.",
+      "practice": "Write three things your last attempt taught you."
+    },
+    {
+      "title": "Team commitment is tested in bad years",
+      "body": "Infosys survived because the founders stayed.",
+      "practice": "Talk with co-founders now about what you would do with a buy-out offer."
+    },
+    {
+      "title": "Offer the exit, then see who stays",
+      "body": "Murthy's buy-out offer clarified the team.",
+      "practice": "Give partners an honest chance to leave if they're unsure."
+    }
+  ],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "N. R. Narayana Murthy",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/N._R._Narayana_Murthy"
+    },
+    {
+      "id": "dna",
+      "title": "Meet man, who was once richer than Mukesh Ambani",
+      "publisher": "DNA India",
+      "year": "",
+      "type": "article",
+      "url": "https://www.dnaindia.com/business/report-meet-man-azim-premji-who-once-richer-than-mukesh-ambani-one-mistake-foundation-infosys-rs-665000-crore-company-3074376/amp"
+    },
+    {
+      "id": "bs-2024",
+      "title": "Took risk when I gave Narayana Rs 10,000 to start Infosys: Sudha Murty",
+      "publisher": "Business Standard (PTI)",
+      "year": "2024",
+      "type": "article",
+      "url": "https://www.business-standard.com/india-news/took-risk-when-i-gave-narayana-rs-10-000-to-start-infosys-sudha-murty-124031500782_1.html"
+    },
+    {
+      "id": "bs-2015",
+      "title": "Off the beaten track",
+      "publisher": "Business Standard",
+      "year": "2015",
+      "type": "article",
+      "url": "https://www.business-standard.com/article/companies/off-the-beaten-track-115021300074_1.html"
+    },
+    {
+      "id": "bs-2012",
+      "title": "N R Narayana Murthy: through the looking glass",
+      "publisher": "Business Standard",
+      "year": "2012",
+      "type": "article",
+      "url": "https://www.business-standard.com/article/specials/n-r-narayana-murthy-through-the-looking-glass-112092400075_1.html"
+    },
+    {
+      "id": "dailymirror",
+      "title": "Narayana Murthy: Indian IT genius kept his head in sky and feet firmly on ground",
+      "publisher": "Daily Mirror (Sri Lanka)",
+      "year": "",
+      "type": "article",
+      "url": "https://dailymirror.lk/features/Narayana-Murthy-Indian-IT-genius-kept-his-head-in-sky-and-feet-firmly-on-ground/185-178006"
+    },
+    {
+      "id": "gifford",
+      "title": "Sunak's father-in-law is the legendary Narayana Murthy, founder of Infosys",
+      "publisher": "Jonathan Gifford",
+      "year": "",
+      "type": "article",
+      "url": "https://jonathangifford.com/sunaks-father-in-law-is-the-legendary-narayana-murthy-founder-of-infosys/"
+    }
+  ],
+  "order": 27,
+  "wikipedia": "N. R. Narayana Murthy"
+}

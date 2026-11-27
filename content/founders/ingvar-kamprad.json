@@ -1,0 +1,452 @@
+{
+  "slug": "ingvar-kamprad",
+  "name": "Ingvar Kamprad",
+  "wallName": "KAMPRAD",
+  "initials": "IK",
+  "role": "Founder of IKEA",
+  "companies": [
+    "IKEA"
+  ],
+  "industry": "Retail",
+  "group": "C",
+  "status": "published",
+  "descriptor": "Sweden's furniture trade boycotted his suppliers and banned him from fairs. He went to Poland and designed his own.",
+  "lifespan": "1926–2018",
+  "portrait": {
+    "alt": "Initials of Ingvar Kamprad"
+  },
+  "failureTypes": [
+    "Industry boycott",
+    "Supplier loss",
+    "Banned from trade fairs"
+  ],
+  "lessonTags": [
+    "Designing around a blockade",
+    "New supply chains",
+    "Cost leadership"
+  ],
+  "summary": "Ingvar Kamprad registered IKEA at 17 and turned it into a low-price furniture mail-order business. In the 1950s Sweden's furniture retailers, angry at his prices, pressured suppliers to boycott him and banned IKEA from trade fairs. Kamprad responded by designing IKEA's own furniture, rewarding the few loyal suppliers, and sourcing from Poland, which cut costs further. Flat-pack furniture, introduced in the same decade, became the breakthrough.",
+  "researchNotes": [
+    "In 1994 newspapers revealed Kamprad's involvement with Swedish fascist and pro-Nazi movements in the 1940s and into the 1950s. He apologised to IKEA staff, calling it the greatest mistake of his life. We record this here rather than leave it out; this case study's business story focuses on the supplier boycott.",
+    "Sources give 1952 or 1956 for the first flat-pack furniture."
+  ],
+  "related": [
+    "sam-walton",
+    "james-dyson"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "ikea",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1943",
+      "headline": "A company registered at 17",
+      "dek": "",
+      "years": "1943",
+      "sections": [
+        {
+          "paragraphs": [
+            "Kamprad registered IKEA in 1943, at 17, using money his father gave him. The name came from his initials plus his family farm, Elmtaryd, and village, Agunnaryd.",
+            "The company first sold small goods such as pencils, watches, nylon stockings and picture frames before moving into furniture."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "gulf-news",
+            "daily-mail",
+            "culture-trip"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Registered",
+          "value": "1943",
+          "status": "verified",
+          "sourceIds": [
+            "gulf-news",
+            "daily-mail",
+            "culture-trip"
+          ]
+        },
+        {
+          "label": "His age",
+          "value": "17",
+          "status": "verified",
+          "sourceIds": [
+            "gulf-news",
+            "daily-mail",
+            "culture-trip"
+          ]
+        },
+        {
+          "label": "First products",
+          "value": "Pencils, watches, stockings, frames",
+          "status": "reported",
+          "sourceIds": [
+            "gulf-news",
+            "daily-mail",
+            "culture-trip"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "gulf-news",
+        "daily-mail",
+        "culture-trip"
+      ]
+    },
+    {
+      "slug": "boycott",
+      "number": "02",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "mid-1950s",
+      "headline": "Boycotted by the whole industry",
+      "dek": "",
+      "years": "mid-1950s",
+      "sections": [
+        {
+          "paragraphs": [
+            "IKEA's low prices angered competitors. The Swedish furniture retailers' association pressured suppliers to boycott IKEA, and IKEA and Kamprad personally were banned from trade fairs."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "britannica",
+            "business-of-home",
+            "ikea-museum"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Only a few suppliers dared to break the boycott, and their capacity was not enough, even as IKEA grew more popular."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "britannica",
+            "business-of-home",
+            "ikea-museum"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A low-price furniture seller growing fast.",
+        "decision": "Keep prices low despite competitors' anger.",
+        "challenge": "Retailers pressured suppliers to boycott IKEA, and it was banned from trade fairs.",
+        "consequence": "Too few suppliers were left to meet demand.",
+        "response": "IKEA designed its own furniture and found new suppliers.",
+        "sourceIds": [
+          "britannica",
+          "business-of-home",
+          "ikea-museum"
+        ]
+      },
+      "sourceIds": [
+        "britannica",
+        "business-of-home",
+        "ikea-museum"
+      ]
+    },
+    {
+      "slug": "own-designs",
+      "number": "03",
+      "title": "THE RESPONSE",
+      "kind": "story",
+      "kicker": "1950s",
+      "headline": "Designing its own furniture",
+      "dek": "",
+      "years": "1950s",
+      "sections": [
+        {
+          "paragraphs": [
+            "IKEA began designing its own merchandise. Kamprad had already set up a separate purchasing company, Ikano, to buy through."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "britannica",
+            "ikea-museum",
+            "yourstory"
+          ]
+        },
+        {
+          "paragraphs": [
+            "He rewarded the few loyal suppliers with faster payments and better terms."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "britannica",
+            "ikea-museum",
+            "yourstory"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "britannica",
+        "ikea-museum",
+        "yourstory"
+      ]
+    },
+    {
+      "slug": "flat-pack",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1956",
+      "headline": "\"Why not take off the legs?\"",
+      "dek": "",
+      "years": "1956",
+      "sections": [
+        {
+          "paragraphs": [
+            "When an employee removed the legs from a table so it would fit in a customer's car, Kamprad saw the value of flat packing."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "culture-trip",
+            "britannica-print"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In 1956 IKEA introduced flat-boxed furniture to be assembled at home. Britannica calls it the company's breakthrough."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "culture-trip",
+            "britannica-print"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "culture-trip",
+        "britannica-print"
+      ],
+      "photo": {
+        "file": "IKEA-Museum-August-2016.jpg",
+        "alt": "The IKEA Museum in Älmhult, Sweden",
+        "caption": "The IKEA Museum in Älmhult, Sweden, where the company's story is told (photographed 2016)."
+      }
+    },
+    {
+      "slug": "poland",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1960s",
+      "headline": "Welcome to Poland",
+      "dek": "",
+      "years": "1960s",
+      "sections": [
+        {
+          "paragraphs": [
+            "Kamprad wrote to Poland's minister and a few months later was told: welcome. IKEA sourced wood and manufacturing there."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "ikea-museum",
+            "wral",
+            "lovemoney"
+          ]
+        },
+        {
+          "paragraphs": [
+            "The boycott backfired: Polish production cut costs further, and Kamprad later called the boycott a blessing in disguise."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "ikea-museum",
+            "wral",
+            "lovemoney"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "honesty",
+          "title": "What we leave out, and what we don't",
+          "body": "Kamprad's 1940s involvement with Swedish pro-Nazi movements, revealed in 1994 and for which he apologised, is recorded in the research notes for this case study."
+        }
+      ],
+      "decision": {
+        "question": "Accept the boycott's limits, or look abroad for manufacturing?",
+        "options": [
+          {
+            "label": "Stay within Sweden",
+            "note": "Make do with the few suppliers left."
+          },
+          {
+            "label": "Go to Poland",
+            "note": "Write to the minister and start again there.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Polish production cut costs further; he later called the boycott a blessing in disguise.",
+        "status": "reported",
+        "sourceIds": [
+          "ikea-museum",
+          "wral",
+          "lovemoney"
+        ]
+      },
+      "sourceIds": [
+        "ikea-museum",
+        "wral",
+        "lovemoney"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Kamprad came back",
+    "intro": "Kamprad's competitors tried to cut off his supply. He survived by owning his designs and finding new manufacturers abroad, which made IKEA cheaper than before.",
+    "steps": [
+      {
+        "title": "He stopped relying on others' designs",
+        "body": "IKEA designed its own furniture.",
+        "sourceIds": [
+          "britannica"
+        ]
+      },
+      {
+        "title": "He looked after loyal suppliers",
+        "body": "The few who stayed got faster payments and better terms.",
+        "sourceIds": [
+          "yourstory"
+        ]
+      },
+      {
+        "title": "He changed the product to cut costs",
+        "body": "Flat-pack furniture saved space and money.",
+        "sourceIds": [
+          "britannica-print",
+          "culture-trip"
+        ]
+      },
+      {
+        "title": "He went abroad for capacity",
+        "body": "He wrote to Poland's minister and moved production there.",
+        "sourceIds": [
+          "ikea-museum"
+        ]
+      },
+      {
+        "title": "He turned the blockade into an edge",
+        "body": "Cheaper supply made IKEA's prices lower still.",
+        "sourceIds": [
+          "wral",
+          "lovemoney"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Own the design",
+      "body": "Designing its own furniture freed IKEA from suppliers.",
+      "practice": "List what you buy that you could design yourself."
+    },
+    {
+      "title": "Reward those who stay loyal",
+      "body": "IKEA's few loyal suppliers got better terms.",
+      "practice": "Identify partners who stood by you and improve their deal."
+    },
+    {
+      "title": "Look beyond your borders",
+      "body": "Poland broke the Swedish boycott.",
+      "practice": "Name one supplier in another country you could test."
+    }
+  ],
+  "sources": [
+    {
+      "id": "britannica",
+      "title": "Ingvar Kamprad",
+      "publisher": "Britannica Money",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.Britannica.com/money/Ingvar-Kamprad"
+    },
+    {
+      "id": "britannica-print",
+      "title": "Ingvar Kamprad (print)",
+      "publisher": "Britannica",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.britannica.com/print/article/914328"
+    },
+    {
+      "id": "gulf-news",
+      "title": "Ingvar Kamprad obituary",
+      "publisher": "Gulf News (via PressReader)",
+      "year": "2018",
+      "type": "article",
+      "url": "https://www.pressreader.com/uae/gulf-news/20180203/281547996335688"
+    },
+    {
+      "id": "daily-mail",
+      "title": "Flat-pack billionaire who never lived down his Nazi past",
+      "publisher": "Scottish Daily Mail (via PressReader)",
+      "year": "2018",
+      "type": "article",
+      "url": "https://www.pressreader.com/uk/scottish-daily-mail/20180129/281848644035664"
+    },
+    {
+      "id": "culture-trip",
+      "title": "Ingvar Kamprad, the intriguing man behind IKEA",
+      "publisher": "Culture Trip",
+      "year": "2018",
+      "type": "article",
+      "url": "https://theculturetrip.com/europe/sweden/articles/ingvar-komprad-intriguing-man-behind-iconic-brand-ikea"
+    },
+    {
+      "id": "business-of-home",
+      "title": "IKEA founder Ingvar Kamprad passes at age 91",
+      "publisher": "Business of Home",
+      "year": "2018",
+      "type": "article",
+      "url": "https://businessofhome.com/articles/ikea-founder-ingvar-kamprad-passes-at-age-91"
+    },
+    {
+      "id": "ikea-museum",
+      "title": "Cześć, Polsko!",
+      "publisher": "IKEA Museum",
+      "year": "",
+      "type": "company",
+      "url": "https://ikeamuseum.com/en/explore/the-story-of-ikea/czesc-polsko/"
+    },
+    {
+      "id": "yourstory",
+      "title": "The insane story behind IKEA",
+      "publisher": "YourStory",
+      "year": "2024",
+      "type": "article",
+      "url": "https://yourstory.com/2024/11/insane-story-ikea-matches-global-empire"
+    },
+    {
+      "id": "wral",
+      "title": "Ingvar Kamprad, founder of IKEA, dies at 91",
+      "publisher": "The New York Times (via WRAL)",
+      "year": "2018",
+      "type": "article",
+      "url": "https://www.wral.com/ingvar-kamprad-founder-of-ikea-and-creator-of-a-global-empire-dies-at-91/17296306/"
+    },
+    {
+      "id": "lovemoney",
+      "title": "Ingvar Kamprad: how IKEA's enigmatic founder became a billionaire",
+      "publisher": "lovemoney",
+      "year": "2018",
+      "type": "article",
+      "url": "https://www.lovemoney.com/galleries/amp/71390/ingvar-kamprad-ikea-founder-life-story-billionaire-fortune-furniture"
+    },
+    {
+      "id": "jta",
+      "title": "Founder of IKEA apologizes for involvement in pro-Nazi group",
+      "publisher": "JTA",
+      "year": "1994",
+      "type": "article",
+      "url": "https://www.jta.org/archive/founder-of-ikea-apologizes-for-involvement-in-pro-nazi-group"
+    }
+  ],
+  "order": 28,
+  "wikipedia": "Ingvar Kamprad"
+}

@@ -1,0 +1,503 @@
+{
+  "slug": "kiran-mazumdar-shaw",
+  "name": "Kiran Mazumdar-Shaw",
+  "wallName": "MAZUMDAR-SHAW",
+  "initials": "KM",
+  "role": "Founder of Biocon",
+  "companies": [
+    "Biocon"
+  ],
+  "industry": "Biotech",
+  "group": "C",
+  "status": "published",
+  "descriptor": "A trained master brewer India's breweries wouldn't hire. She started Biocon in a garage with Rs 10,000.",
+  "lifespan": "b. 1953",
+  "portrait": {
+    "alt": "Initials of Kiran Mazumdar-Shaw"
+  },
+  "failureTypes": [
+    "Rejected for being a woman",
+    "No bank finance",
+    "Unknown industry"
+  ],
+  "lessonTags": [
+    "Turning rejection into a start",
+    "Finding a partner who pays upfront",
+    "Reinvesting in R&D"
+  ],
+  "summary": "Kiran Mazumdar-Shaw failed to get into medical school, trained as a brewmaster in Australia, and topped her class. Back in India, she was told she could not be hired as a master brewer because it was a man's job. On the rebound she started Biocon in 1978, in a rented garage in Bangalore with Rs 10,000, while banks refused to lend to a woman in a field they didn't understand. Biocon became India's largest biopharmaceutical company.",
+  "researchNotes": [
+    "Mazumdar-Shaw describes herself as an 'accidental entrepreneur'; quotes are taken from her interviews."
+  ],
+  "related": [
+    "narayana-murthy",
+    "dhirubhai-ambani"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "brewer",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1974–1975",
+      "headline": "Top of a brewing class she was the only woman in",
+      "dek": "",
+      "years": "1974–1975",
+      "sections": [
+        {
+          "paragraphs": [
+            "Her father was head brewmaster at United Breweries. After failing the exam for medical school, she trained as a brewmaster in Australia.",
+            "In 1974 she was the only woman on the brewing course and finished top of her class, earning her master brewer degree in 1975."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "qz",
+            "wikipedia",
+            "ey"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Trained in",
+          "value": "Australia",
+          "status": "verified",
+          "sourceIds": [
+            "qz",
+            "wikipedia",
+            "ey"
+          ]
+        },
+        {
+          "label": "Class rank",
+          "value": "Top of her class",
+          "status": "verified",
+          "sourceIds": [
+            "qz",
+            "wikipedia",
+            "ey"
+          ]
+        },
+        {
+          "label": "Degree",
+          "value": "Master brewer, 1975",
+          "status": "verified",
+          "sourceIds": [
+            "qz",
+            "wikipedia",
+            "ey"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "qz",
+        "wikipedia",
+        "ey"
+      ]
+    },
+    {
+      "slug": "a-mans-job",
+      "number": "02",
+      "title": "THE REJECTION",
+      "kind": "story",
+      "kicker": "1975–1978",
+      "headline": "\"They just couldn't hire a woman\"",
+      "dek": "",
+      "years": "1975–1978",
+      "sections": [
+        {
+          "paragraphs": [
+            "When she looked for work as a master brewer in Bangalore or Delhi, she was told she could not be hired because it was a man's job."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "wikipedia",
+            "bi",
+            "zee"
+          ]
+        },
+        {
+          "paragraphs": [
+            "She accepted an offer from a firm in Scotland and planned to move there."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "wikipedia",
+            "bi",
+            "zee"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "The brewing industry is quite a male bastion. They just couldn't hire a woman.",
+        "speaker": "Kiran Mazumdar-Shaw",
+        "context": "interview with Twitter India, 2020",
+        "sourceId": "bi"
+      },
+      "sourceIds": [
+        "wikipedia",
+        "bi",
+        "zee"
+      ]
+    },
+    {
+      "slug": "garage",
+      "number": "03",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1978",
+      "headline": "A garage, a shed and Rs 10,000",
+      "dek": "",
+      "years": "1978",
+      "sections": [
+        {
+          "paragraphs": [
+            "An Irish entrepreneur with an enzyme company asked for her help to set up in India. Biocon India was incorporated in November 1978 as a joint venture with his firm, Biocon Biochemicals."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "franchise-india",
+            "bt-2023",
+            "medicine-maker",
+            "outlook-business"
+          ]
+        },
+        {
+          "paragraphs": [
+            "She was 25 and had Rs 10,000. He gave her a buy-back guarantee and an advance payment of £10,000 for the enzymes she would make. Her office was her rented garage; machinery went in a rented shed."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "franchise-india",
+            "bt-2023",
+            "medicine-maker",
+            "outlook-business"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "In her words",
+          "body": "Mazumdar-Shaw describes herself as an 'accidental entrepreneur'. The details of the start come from her own interviews."
+        }
+      ],
+      "decision": {
+        "question": "Take the job in Scotland, or start an enzyme company in India?",
+        "options": [
+          {
+            "label": "Move to Scotland",
+            "note": "A brewing job abroad."
+          },
+          {
+            "label": "Start Biocon in Bangalore",
+            "note": "A joint venture in an unknown industry.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Biocon India was incorporated in November 1978.",
+        "status": "verified",
+        "sourceIds": [
+          "franchise-india",
+          "bt-2023",
+          "medicine-maker",
+          "outlook-business"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Founded",
+          "value": "November 1978",
+          "status": "verified",
+          "sourceIds": [
+            "franchise-india",
+            "bt-2023",
+            "medicine-maker",
+            "outlook-business"
+          ]
+        },
+        {
+          "label": "Her capital",
+          "value": "Rs 10,000",
+          "status": "reported",
+          "sourceIds": [
+            "franchise-india",
+            "bt-2023",
+            "medicine-maker",
+            "outlook-business"
+          ]
+        },
+        {
+          "label": "Advance from partner",
+          "value": "£10,000",
+          "status": "reported",
+          "sourceIds": [
+            "franchise-india",
+            "bt-2023",
+            "medicine-maker",
+            "outlook-business"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "franchise-india",
+        "bt-2023",
+        "medicine-maker",
+        "outlook-business"
+      ]
+    },
+    {
+      "slug": "no-loans",
+      "number": "04",
+      "title": "THE GRIND",
+      "kind": "story",
+      "kicker": "1978–1980s",
+      "headline": "Banks, staff and suppliers who didn't trust her",
+      "dek": "",
+      "years": "1978–1980s",
+      "sections": [
+        {
+          "paragraphs": [
+            "Banks hesitated to lend because biotechnology barely existed in India and because she was a woman. Some candidates didn't want to work for a woman; her first two employees were retired mechanics."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "businessworld",
+            "zee",
+            "outlook-business-2"
+          ]
+        },
+        {
+          "paragraphs": [
+            "When a state finance corporation offered to process her loan in a special category for women, she refused and insisted on the general category."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "businessworld",
+            "zee",
+            "outlook-business-2"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A 25-year-old woman starting a biotech company in 1978.",
+        "decision": "Seek bank loans and staff like any other business.",
+        "challenge": "Banks hesitated, and some candidates refused to work for her.",
+        "consequence": "She started with retired mechanics as staff.",
+        "response": "She refused a special 'women' loan category and insisted on the general one.",
+        "sourceIds": [
+          "businessworld",
+          "zee",
+          "outlook-business-2"
+        ]
+      },
+      "sourceIds": [
+        "businessworld",
+        "zee",
+        "outlook-business-2"
+      ]
+    },
+    {
+      "slug": "biocon",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1980s–",
+      "headline": "From enzymes to medicines",
+      "dek": "",
+      "years": "1980s–",
+      "sections": [
+        {
+          "paragraphs": [
+            "She used early enzyme profits to fund research and gradually moved Biocon into making medicines, building on its fermentation technology to develop insulins and other drugs."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "qz",
+            "outlook-india"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Biocon became India's largest biotechnology company."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "qz",
+            "outlook-india"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "Entrepreneurship is about being able to face failure, manage failure, and succeed after failing.",
+        "speaker": "Kiran Mazumdar-Shaw",
+        "context": "as quoted by Quartz",
+        "sourceId": "qz"
+      },
+      "sourceIds": [
+        "qz",
+        "outlook-india"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "she",
+    "title": "How Mazumdar-Shaw came back",
+    "intro": "Shut out of the career she trained for, she turned her brewing knowledge, fermentation, into a new industry, and found money where banks wouldn't provide it.",
+    "steps": [
+      {
+        "title": "She used the skill, not the job title",
+        "body": "Brewing taught fermentation, the basis of enzyme production.",
+        "sourceIds": [
+          "outlook-india"
+        ]
+      },
+      {
+        "title": "She said yes to an unexpected partner",
+        "body": "An Irish enzyme firm offered a joint venture in 1978.",
+        "sourceIds": [
+          "franchise-india"
+        ]
+      },
+      {
+        "title": "She got a customer to fund the start",
+        "body": "A buy-back guarantee and an advance replaced a bank loan.",
+        "sourceIds": [
+          "bt-2023"
+        ]
+      },
+      {
+        "title": "She started as cheaply as possible",
+        "body": "A rented garage and shed, with Rs 10,000.",
+        "sourceIds": [
+          "medicine-maker"
+        ]
+      },
+      {
+        "title": "She reinvested profits into research",
+        "body": "Enzyme profits funded the move into medicines.",
+        "sourceIds": [
+          "qz"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Rejection can redirect",
+      "body": "Being refused as a brewer led to Biocon.",
+      "practice": "When a door closes, list where your training could be used instead."
+    },
+    {
+      "title": "Customers can be your first investors",
+      "body": "An advance against future orders funded Biocon.",
+      "practice": "Ask your first customer to pay part of an order upfront."
+    },
+    {
+      "title": "Use early profits to climb",
+      "body": "Enzymes paid for drug research.",
+      "practice": "Decide what your current profits should fund next."
+    }
+  ],
+  "sources": [
+    {
+      "id": "qz",
+      "title": "The pioneer of India's biotech industry was denied her first job for being a woman",
+      "publisher": "Quartz",
+      "year": "",
+      "type": "article",
+      "url": "https://qz.com/work/1177710/biocon-chairperson-kiran-mazumdar-shaw-was-denied-her-first-job-for-being-a-woman"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Kiran Mazumdar-Shaw",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Kiran_Mazumdar-Shaw"
+    },
+    {
+      "id": "ey",
+      "title": "Dr. Kiran Mazumdar-Shaw, EY Entrepreneur of the Year 2019",
+      "publisher": "EY",
+      "year": "2019",
+      "type": "article",
+      "url": "https://ey.com/en_in/entrepreneur-of-the-year/winners-2019/kiran-mazumdar-shaw"
+    },
+    {
+      "id": "bi",
+      "title": "Kiran Mazumdar Shaw wanted to be a brewmaster before building the largest biotech company in India",
+      "publisher": "Business Insider India",
+      "year": "2020",
+      "type": "article",
+      "url": "https://www.businessinsider.in/thelife/personalities/news/kiran-mazumdar-shaw-wanted-to-be-a-brewmaster-before-founding-the-largest-biotech-company-in-india/articleshow/74508921.cms"
+    },
+    {
+      "id": "zee",
+      "title": "Having only Rs 10,000 in bank account: Kiran Mazumdar's tale of creating Biocon",
+      "publisher": "Zee News",
+      "year": "",
+      "type": "article",
+      "url": "https://zeenews.india.com/companies/having-only-rs-10000-in-bank-account-facing-male-domination-kiran-majumdars-inspiring-tale-of-creating-biocon-led-her-to-become-indias-first-self-made-woman-billionaire-2645605.html"
+    },
+    {
+      "id": "franchise-india",
+      "title": "Dream reality: India's biotech queen",
+      "publisher": "The Franchise India",
+      "year": "2008",
+      "type": "interview",
+      "url": "https://www.franchiseindia.com/magazine/2008/January/dream-reality-biotechnology-indias-biotech-queen.321"
+    },
+    {
+      "id": "bt-2023",
+      "title": "'No biz experience, Rs 10,000 in bank': How Kiran Mazumdar-Shaw struggled to start Biocon",
+      "publisher": "Business Today",
+      "year": "2023",
+      "type": "article",
+      "url": "https://www.businesstoday.in/amp/latest/trends/story/no-biz-experience-rs-10000-in-bank-how-kiran-mazumdar-shaw-struggled-to-start-biocon-392400-2023-08-02"
+    },
+    {
+      "id": "medicine-maker",
+      "title": "Pacesetting leadership",
+      "publisher": "The Medicine Maker",
+      "year": "2020",
+      "type": "interview",
+      "url": "https://themedicinemaker.com/issues/2020/articles/sep/pacesetting-leadership/"
+    },
+    {
+      "id": "outlook-business",
+      "title": "The Trailblazer",
+      "publisher": "Outlook Business",
+      "year": "",
+      "type": "interview",
+      "url": "https://www.outlookbusiness.com/magazine/story/the-trailblazer-3075"
+    },
+    {
+      "id": "outlook-business-2",
+      "title": "The Trailblazer (loan category)",
+      "publisher": "Outlook Business",
+      "year": "",
+      "type": "interview",
+      "url": "https://www.outlookbusiness.com/outstanding-women/the-trailblazer-3075"
+    },
+    {
+      "id": "businessworld",
+      "title": "Kiran Mazumdar-Shaw: destiny has its own plans",
+      "publisher": "BusinessWorld",
+      "year": "",
+      "type": "article",
+      "url": "https://businessworld.in/article/kiran-mazumdar-shaw-destiny-has-its-own-plans-142749"
+    },
+    {
+      "id": "outlook-india",
+      "title": "Kiran Mazumdar Shaw, Biocon",
+      "publisher": "Outlook India",
+      "year": "",
+      "type": "article",
+      "url": "https://www.outlookindia.com/business/kiran-mazumdar-shaw-biocon-news-298668"
+    }
+  ],
+  "order": 26,
+  "wikipedia": "Kiran Mazumdar-Shaw"
+}

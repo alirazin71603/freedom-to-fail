@@ -1,0 +1,442 @@
+{
+  "slug": "elon-musk",
+  "name": "Elon Musk",
+  "wallName": "MUSK",
+  "initials": "EM",
+  "role": "Co-founder of Zip2 and X.com (later PayPal); founder of SpaceX; early investor, then CEO, of Tesla",
+  "companies": [
+    "Zip2",
+    "X.com / PayPal",
+    "SpaceX",
+    "Tesla"
+  ],
+  "industry": "Technology & aerospace",
+  "group": "A",
+  "status": "published",
+  "descriptor": "Ousted as CEO of X.com in 2000. Eight years later, three rockets had failed and his companies were nearly out of money.",
+  "lifespan": "b. 1971",
+  "portrait": {
+    "alt": "Initials of Elon Musk"
+  },
+  "failureTypes": [
+    "Ousted as CEO",
+    "Repeated launch failures",
+    "Near bankruptcy"
+  ],
+  "lessonTags": [
+    "Iterating on failure",
+    "Concentrated risk",
+    "Persistence under pressure"
+  ],
+  "summary": "Elon Musk was removed as CEO of X.com, the company that became PayPal, in 2000 while travelling. He put his proceeds into SpaceX and Tesla. By 2008 SpaceX's Falcon 1 had failed three times and Tesla was struggling to fund its first car. The fourth launch reached orbit in September 2008, and a NASA contract followed that December.",
+  "researchNotes": [
+    "This case study covers Musk's business history from 1999 to 2012 only. It does not assess his later public activity."
+  ],
+  "related": [
+    "steve-jobs",
+    "reid-hoffman"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "zip2",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1995–1999",
+      "headline": "A first exit, and $12 million into the next idea",
+      "dek": "",
+      "years": "1995–1999",
+      "sections": [
+        {
+          "paragraphs": [
+            "Musk's first company, Zip2, was sold to Compaq in 1999 for more than $307 million. His share came to about $22 million.",
+            "He put $12 million of it into X.com, an online financial services and payments company."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "pressreader",
+            "wikiwand"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Zip2 sale",
+          "value": "Over $307 million, to Compaq",
+          "status": "verified",
+          "sourceIds": [
+            "pressreader",
+            "wikiwand"
+          ]
+        },
+        {
+          "label": "Musk's share",
+          "value": "About $22 million",
+          "status": "reported",
+          "sourceIds": [
+            "pressreader",
+            "wikiwand"
+          ]
+        },
+        {
+          "label": "Put into X.com",
+          "value": "$12 million",
+          "status": "reported",
+          "sourceIds": [
+            "pressreader",
+            "wikiwand"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "pressreader",
+        "wikiwand"
+      ]
+    },
+    {
+      "slug": "ousted",
+      "number": "02",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "2000",
+      "headline": "Removed as CEO while on his way to Australia",
+      "dek": "",
+      "years": "2000",
+      "sections": [
+        {
+          "paragraphs": [
+            "In March 2000 X.com merged with Confinity, Peter Thiel and Max Levchin's company, whose PayPal service was more popular. The two teams clashed; Musk kept championing X.com while most others favoured PayPal."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "snopes",
+            "fortune-x"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In September 2000, as Musk left for a delayed honeymoon, the board removed him as CEO and replaced him with Thiel, citing the lack of a cohesive business model and technical problems."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "snopes",
+            "fortune-x"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "A precise detail",
+          "body": "The company was still called X.com when Musk was removed. It was renamed PayPal in 2001."
+        }
+      ],
+      "breakdown": {
+        "situation": "Two merged teams arguing over which product to back.",
+        "decision": "Musk kept championing X.com over PayPal.",
+        "challenge": "Most of the company disagreed with him.",
+        "consequence": "The board replaced him as CEO with Peter Thiel in September 2000.",
+        "response": "He stayed on as the largest shareholder.",
+        "sourceIds": [
+          "snopes",
+          "fortune-x"
+        ]
+      },
+      "sourceIds": [
+        "snopes",
+        "fortune-x"
+      ]
+    },
+    {
+      "slug": "the-payout",
+      "number": "03",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "2002",
+      "headline": "Still the largest shareholder",
+      "dek": "",
+      "years": "2002",
+      "sections": [
+        {
+          "paragraphs": [
+            "Losing the job did not mean losing the stake. Musk remained PayPal's largest shareholder.",
+            "When eBay bought PayPal for $1.5 billion in October 2002, Musk received about $176 million, money he used for his next ventures."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "builtin",
+            "wikiwand"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "eBay paid",
+          "value": "$1.5 billion",
+          "status": "verified",
+          "sourceIds": [
+            "builtin",
+            "wikiwand"
+          ]
+        },
+        {
+          "label": "Musk received",
+          "value": "About $176 million",
+          "status": "reported",
+          "sourceIds": [
+            "builtin",
+            "wikiwand"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "builtin",
+        "wikiwand"
+      ]
+    },
+    {
+      "slug": "three-failures",
+      "number": "04",
+      "title": "THE CRISIS",
+      "kind": "story",
+      "kicker": "2006–2008",
+      "headline": "Three rockets, three failures",
+      "dek": "",
+      "years": "2006–2008",
+      "sections": [
+        {
+          "paragraphs": [
+            "SpaceX's Falcon 1 failed on each of its first three launches between 2006 and 2008. By 2008 Musk had put about $100 million into the company."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "entrepreneur",
+            "pressreader",
+            "yourstory"
+          ]
+        },
+        {
+          "paragraphs": [
+            "At the same time, delays in producing Tesla's Roadster left Tesla short of money. Both companies were close to bankruptcy."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "entrepreneur",
+            "pressreader",
+            "yourstory"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "",
+        "decision": "",
+        "challenge": "Every failed launch drained cash and confidence.",
+        "consequence": "Both of his companies approached bankruptcy in 2008.",
+        "response": "He funded one more launch and kept Tesla going.",
+        "sourceIds": [
+          "entrepreneur",
+          "pressreader",
+          "yourstory"
+        ]
+      },
+      "decision": {
+        "question": "Stop after three failed launches, or try a fourth with what was left?",
+        "options": [
+          {
+            "label": "Stop",
+            "note": "Keep what money remained."
+          },
+          {
+            "label": "Try a fourth launch",
+            "note": "Bet the company on one more attempt.",
+            "chosen": true
+          }
+        ],
+        "outcome": "The fourth launch reached orbit in September 2008, and NASA's $1.6 billion contract followed.",
+        "status": "verified",
+        "sourceIds": [
+          "entrepreneur",
+          "pressreader",
+          "yourstory"
+        ]
+      },
+      "sourceIds": [
+        "entrepreneur",
+        "pressreader",
+        "yourstory"
+      ]
+    },
+    {
+      "slug": "the-fourth-launch",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "2008",
+      "headline": "The fourth launch reaches orbit",
+      "dek": "",
+      "years": "2008",
+      "sections": [
+        {
+          "paragraphs": [
+            "On 28 September 2008, Falcon 1's fourth launch reached orbit, the first for a privately developed liquid-fuelled rocket.",
+            "On 23 December 2008, NASA awarded SpaceX $1.6 billion for 12 cargo flights to the International Space Station. Musk had also become Tesla's CEO that year, and the Model S followed in 2012."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "pressreader",
+            "wikiwand"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "First orbit",
+          "value": "28 Sep 2008",
+          "status": "reported",
+          "sourceIds": [
+            "pressreader",
+            "wikiwand"
+          ]
+        },
+        {
+          "label": "NASA contract",
+          "value": "$1.6B, 12 flights",
+          "status": "reported",
+          "sourceIds": [
+            "pressreader",
+            "wikiwand"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "pressreader",
+        "wikiwand"
+      ],
+      "photo": {
+        "file": "Falcon 1 Flight 4 launch.jpg",
+        "alt": "A Falcon 1 rocket lifting off from a small island",
+        "caption": "Falcon 1's fourth launch lifts off from Omelek Island, 28 September 2008. It was the first to reach orbit."
+      }
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Musk came back",
+    "intro": "After being pushed out of X.com, Musk kept his stake, then put the proceeds into two companies that nearly failed together in 2008.",
+    "steps": [
+      {
+        "title": "He kept his stake after losing the job",
+        "body": "Removed as CEO in 2000, he stayed the largest shareholder.",
+        "sourceIds": [
+          "builtin"
+        ]
+      },
+      {
+        "title": "He reinvested the payout",
+        "body": "The roughly $176 million from eBay's purchase of PayPal funded his next companies.",
+        "sourceIds": [
+          "wikiwand"
+        ]
+      },
+      {
+        "title": "He treated each failed launch as data",
+        "body": "Falcon 1 failed three times before it worked.",
+        "sourceIds": [
+          "yourstory"
+        ]
+      },
+      {
+        "title": "He went for one more attempt",
+        "body": "The fourth Falcon 1 launch reached orbit in September 2008.",
+        "sourceIds": [
+          "pressreader"
+        ]
+      },
+      {
+        "title": "He turned the success into a contract",
+        "body": "Three months later NASA awarded SpaceX $1.6 billion for 12 flights.",
+        "sourceIds": [
+          "pressreader"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Losing control is not losing everything",
+      "body": "Musk's shareholding outlasted his job.",
+      "practice": "Know what you keep (equity, rights, relationships) if you are removed."
+    },
+    {
+      "title": "Budget for failed attempts",
+      "body": "SpaceX needed four launches to reach orbit.",
+      "practice": "Plan how many attempts your money allows before you start."
+    },
+    {
+      "title": "Concentrated bets carry concentrated risk",
+      "body": "Two struggling companies at once nearly sank both.",
+      "practice": "Ask what happens to everything else if your biggest bet fails this year."
+    }
+  ],
+  "sources": [
+    {
+      "id": "pressreader",
+      "title": "A timeline of achievements",
+      "publisher": "Sentinel & Enterprise (via PressReader)",
+      "year": "2023",
+      "type": "article",
+      "url": "https://www.pressreader.com/usa/sentinel-enterprise/20230604/281582360019995"
+    },
+    {
+      "id": "wikiwand",
+      "title": "Business career of Elon Musk",
+      "publisher": "Wikipedia (via Wikiwand)",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.wikiwand.com/en/articles/Business_career_of_Elon_Musk"
+    },
+    {
+      "id": "snopes",
+      "title": "Was Elon Musk Fired From PayPal?",
+      "publisher": "Snopes",
+      "year": "",
+      "type": "article",
+      "url": "https://www.snopes.com/fact-check/was-elon-musk-fired-from-paypal/"
+    },
+    {
+      "id": "fortune-x",
+      "title": "The last time Elon Musk tried to make his 'X' company happen it failed",
+      "publisher": "Fortune",
+      "year": "2023",
+      "type": "article",
+      "url": "https://fortune.com/2023/07/26/elon-musk-second-try-twitter-x-dot-com-paypal/"
+    },
+    {
+      "id": "builtin",
+      "title": "Who Is Elon Musk?",
+      "publisher": "Built In",
+      "year": "",
+      "type": "article",
+      "url": "https://builtin.com/articles/elon-musk"
+    },
+    {
+      "id": "entrepreneur",
+      "title": "He's Human, After All: 5 Times Elon Musk Completely Failed",
+      "publisher": "Entrepreneur",
+      "year": "",
+      "type": "article",
+      "url": "https://entrepreneur.com/living/hes-human-after-all-5-times-elon-musk-completely-failed/291069"
+    },
+    {
+      "id": "yourstory",
+      "title": "Elon Musk's biggest career failures and founder lessons",
+      "publisher": "YourStory",
+      "year": "2026",
+      "type": "article",
+      "url": "https://yourstory.com/2026/02/elon-musk-biggest-failures-founder-lessons"
+    }
+  ],
+  "order": 8,
+  "wikipedia": "Elon Musk"
+}

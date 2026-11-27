@@ -1,0 +1,751 @@
+{
+  "slug": "colonel-sanders",
+  "name": "Colonel Harland Sanders",
+  "wallName": "SANDERS",
+  "initials": "HS",
+  "role": "Founder of Kentucky Fried Chicken (KFC)",
+  "companies": [
+    "Sanders Court & Café",
+    "Kentucky Fried Chicken"
+  ],
+  "industry": "Restaurants & franchising",
+  "group": "B",
+  "status": "published",
+  "descriptor": "Lost his restaurant to a highway at 66, then built a franchise from the road.",
+  "lifespan": "1890–1980",
+  "portrait": {
+    "alt": "Initials of Colonel Harland Sanders"
+  },
+  "failureTypes": [
+    "External shock",
+    "Running out of money",
+    "Late start",
+    "Many failed careers"
+  ],
+  "lessonTags": [
+    "Starting again late",
+    "Building a backup before a crisis",
+    "Franchising",
+    "Losing control after selling"
+  ],
+  "summary": "Harland Sanders worked a long string of jobs before running a successful roadside café in Corbin, Kentucky. In the mid-1950s new road routes pulled traffic away and he sold the business at a loss. At 66 he turned a small side deal, franchising his recipe, into his main business.",
+  "researchNotes": [
+    "The claim that Sanders was rejected 1,009 times before his first yes is widely repeated, but we found no primary source for it. It is labelled disputed.",
+    "Details of his early jobs come mainly from his own autobiography and are labelled as recollection."
+  ],
+  "lastReviewed": "2026-11",
+  "related": [
+    "walt-disney",
+    "sara-blakely"
+  ],
+  "journey": [
+    {
+      "label": "Odd jobs",
+      "years": "1900s–1920s",
+      "kind": "job",
+      "note": "Farmhand, soldier, railroad fireman, lawyer, salesman."
+    },
+    {
+      "label": "Lamp venture",
+      "years": "1920s",
+      "kind": "setback",
+      "note": "A lamp-making business fails (his account)."
+    },
+    {
+      "label": "Sanders Café",
+      "years": "1930–1956",
+      "kind": "venture",
+      "note": "Roadside service station and restaurant."
+    },
+    {
+      "label": "First franchise",
+      "years": "1952",
+      "kind": "pivot",
+      "note": "Pete Harman, Salt Lake City."
+    },
+    {
+      "label": "Business bypassed",
+      "years": "1955–56",
+      "kind": "setback",
+      "note": "Traffic rerouted; café sold at auction."
+    },
+    {
+      "label": "KFC sold",
+      "years": "1964",
+      "kind": "success",
+      "note": "$2M to Brown and Massey."
+    }
+  ],
+  "timeline": [
+    {
+      "year": "1890",
+      "title": "Born near Henryville, Indiana",
+      "detail": "His father died when Harland was a young child; he cooked for his siblings while his mother worked.",
+      "kind": "context",
+      "status": "recollection",
+      "chapter": "the-beginning",
+      "sourceIds": [
+        "autobiography",
+        "ozersky"
+      ]
+    },
+    {
+      "year": "1906",
+      "title": "Enlists in the U.S. Army",
+      "detail": "Serves in Cuba. The start of two decades of short-lived jobs.",
+      "kind": "context",
+      "status": "reported",
+      "chapter": "the-restless-years",
+      "sourceIds": [
+        "ozersky",
+        "restaurant-history"
+      ]
+    },
+    {
+      "year": "1920s",
+      "title": "Law career ends",
+      "detail": "Practises in justice-of-the-peace courts in Little Rock until, by his own account, a courtroom fight with his own client ends it.",
+      "kind": "setback",
+      "status": "recollection",
+      "chapter": "the-restless-years",
+      "sourceIds": [
+        "autobiography",
+        "ozersky"
+      ]
+    },
+    {
+      "year": "1930",
+      "title": "Service station in Corbin",
+      "detail": "Starts serving meals to travellers at a service station in North Corbin, Kentucky.",
+      "kind": "milestone",
+      "status": "reported",
+      "chapter": "sanders-cafe",
+      "sourceIds": [
+        "restaurant-history",
+        "ky-tourism"
+      ]
+    },
+    {
+      "year": "1935",
+      "title": "Made a Kentucky Colonel",
+      "detail": "Honorary title from Governor Ruby Laffoon. Not a military rank.",
+      "kind": "context",
+      "status": "verified",
+      "chapter": "sanders-cafe",
+      "sourceIds": [
+        "history-8facts"
+      ]
+    },
+    {
+      "year": "1940",
+      "title": "Café grows; recipe settled",
+      "detail": "Sanders operates the Sanders Café from 1940 to 1956; by the early 1940s it appears in Duncan Hines's dining guide.",
+      "kind": "milestone",
+      "status": "reported",
+      "chapter": "sanders-cafe",
+      "sourceIds": [
+        "ky-tourism",
+        "restaurant-history"
+      ]
+    },
+    {
+      "year": "1952",
+      "title": "First franchise",
+      "detail": "Pete Harman of Salt Lake City starts selling 'Kentucky Fried Chicken', paying Sanders a few cents per chicken.",
+      "kind": "decision",
+      "status": "verified",
+      "chapter": "the-franchise-idea",
+      "sourceIds": [
+        "history-8facts",
+        "smithsonian"
+      ]
+    },
+    {
+      "year": "1955",
+      "title": "Traffic rerouted",
+      "detail": "Road changes around Corbin, and plans for Interstate 75, pull travellers away from the café.",
+      "kind": "setback",
+      "status": "reported",
+      "chapter": "the-bypass",
+      "sourceIds": [
+        "ky-tourism",
+        "everand-brand"
+      ]
+    },
+    {
+      "year": "1956",
+      "title": "Café sold at auction",
+      "detail": "At 66 he sells the business at a loss and turns to franchising full time.",
+      "kind": "setback",
+      "status": "reported",
+      "chapter": "the-bypass",
+      "sourceIds": [
+        "restaurant-history",
+        "hmdb",
+        "everand-brand"
+      ]
+    },
+    {
+      "year": "1960",
+      "title": "Franchise network grows",
+      "detail": "Nation's Restaurant News reports about 190 franchisees and 400 units across the U.S. and Canada.",
+      "kind": "milestone",
+      "status": "reported",
+      "chapter": "the-road",
+      "sourceIds": [
+        "nrn"
+      ]
+    },
+    {
+      "year": "1964",
+      "title": "Sells KFC for $2 million",
+      "detail": "Buyers: John Y. Brown Jr. and Jack Massey. Sanders stays on as the paid public face.",
+      "kind": "decision",
+      "status": "verified",
+      "chapter": "the-sale",
+      "sourceIds": [
+        "nrn",
+        "history-8facts"
+      ]
+    },
+    {
+      "year": "1971",
+      "title": "Heublein buys KFC",
+      "detail": "Brown and Massey sell to Heublein; Sanders becomes a vocal critic of the food quality.",
+      "kind": "context",
+      "status": "reported",
+      "chapter": "the-sale",
+      "sourceIds": [
+        "history-8facts"
+      ]
+    },
+    {
+      "year": "1980",
+      "title": "Dies at 90",
+      "detail": "Sanders dies on 16 December 1980.",
+      "kind": "context",
+      "status": "verified",
+      "chapter": "the-sale",
+      "sourceIds": [
+        "smithsonian"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "slug": "the-beginning",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1890–1906",
+      "headline": "Cooking for his siblings at an early age",
+      "dek": "Sanders's later skill in the kitchen started early and out of necessity.",
+      "years": "1890–1906",
+      "sections": [
+        {
+          "paragraphs": [
+            "Harland Sanders was born in 1890 near Henryville, Indiana. His father died when he was a small child. In his own telling, his mother went out to work and he took over much of the family cooking.",
+            "He left school young and went to work as a farmhand. These details come mostly from his autobiography and later biographies built on it."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "autobiography",
+            "ozersky"
+          ]
+        }
+      ],
+      "showJourney": true,
+      "sourceIds": [
+        "autobiography",
+        "ozersky"
+      ],
+      "photo": {
+        "file": "Young Harland Sanders with family.png",
+        "alt": "A boy standing beside his mother and two younger siblings",
+        "caption": "Harland Sanders, about seven, with his mother and younger siblings, around 1897."
+      }
+    },
+    {
+      "slug": "the-restless-years",
+      "number": "02",
+      "title": "THE RESTLESS YEARS",
+      "kind": "story",
+      "kicker": "1906–1930",
+      "headline": "Two decades of jobs that didn't last",
+      "dek": "A soldier, a railroad fireman, a lawyer, a salesman. Sanders kept starting over long before KFC.",
+      "years": "1906–1930",
+      "sections": [
+        {
+          "paragraphs": [
+            "A 1960 trade profile listed his earlier work: farmhand, house painter, soldier in Cuba, blacksmith's helper, locomotive fireman and more. He studied law by correspondence and practised in justice-of-the-peace courts in Little Rock. By his own account, that ended after a courtroom fight with his own client.",
+            "He sold insurance, ran a ferry operation and tried to manufacture lamps. He says the lamp business failed when electric alternatives arrived."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "restaurant-history",
+            "autobiography",
+            "ozersky"
+          ]
+        },
+        {
+          "heading": "Reading this honestly",
+          "paragraphs": [
+            "Some of this list reads like a man who couldn't hold a job, and some of it does reflect his temper. It also built the skills he later sold: talking to strangers, closing a deal, and getting through rejection."
+          ],
+          "status": "interpretation"
+        }
+      ],
+      "showJourney": true,
+      "sourceIds": [
+        "restaurant-history",
+        "autobiography",
+        "ozersky"
+      ]
+    },
+    {
+      "slug": "sanders-cafe",
+      "number": "03",
+      "title": "THE FIRST VENTURE",
+      "kind": "story",
+      "kicker": "1930–1955",
+      "headline": "A roadside café that actually worked",
+      "dek": "At a service station in Corbin, Kentucky, Sanders found the first real success of his career.",
+      "years": "1930–1955",
+      "sections": [
+        {
+          "paragraphs": [
+            "Around 1930 Sanders began serving meals to travellers at a service station in North Corbin, on U.S. Route 25, a main route to Florida. The business grew into a café and motor court. He ran the Sanders Café from 1940 to 1956, and by the early 1940s it was listed in Duncan Hines's popular dining guide.",
+            "In 1935 Governor Ruby Laffoon made him a Kentucky Colonel. It was an honorary title, not a military rank. He adapted pressure cookers to fry chicken faster than a skillet could."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "ky-tourism",
+            "restaurant-history",
+            "history-8facts",
+            "smithsonian"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Location",
+          "value": "North Corbin, KY",
+          "status": "verified",
+          "sourceIds": [
+            "ky-tourism"
+          ]
+        },
+        {
+          "label": "Café run",
+          "value": "1940–1956",
+          "status": "verified",
+          "sourceIds": [
+            "ky-tourism"
+          ]
+        },
+        {
+          "label": "Kentucky Colonel",
+          "value": "1935 (honorary)",
+          "status": "verified",
+          "sourceIds": [
+            "history-8facts"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "ky-tourism",
+        "restaurant-history",
+        "history-8facts",
+        "smithsonian"
+      ],
+      "photo": {
+        "file": "SandersCafeKFC.jpg",
+        "alt": "The Sanders Café building in Corbin, Kentucky",
+        "caption": "The Harland Sanders Café in Corbin, Kentucky, now restored as a museum."
+      }
+    },
+    {
+      "slug": "the-franchise-idea",
+      "number": "04",
+      "title": "THE SIDE DEAL",
+      "kind": "story",
+      "kicker": "1952",
+      "headline": "The backup plan came before the crisis",
+      "dek": "Four years before he lost the café, Sanders had already licensed his chicken to a friend in Utah.",
+      "years": "1951–1952",
+      "sections": [
+        {
+          "paragraphs": [
+            "Sanders met Pete Harman, a Salt Lake City restaurant operator, at a restaurant convention. In 1952 Harman began selling Sanders's chicken, cooked with Sanders's method and pressure cookers. Sanders earned a few cents on every chicken sold.",
+            "A sign painter Harman hired came up with the name 'Kentucky Fried Chicken'. Harman also popularised the bucket. In practice the early franchisees shaped the brand as much as Sanders did."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "history-8facts",
+            "smithsonian",
+            "nrn"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "Why this chapter matters most",
+          "body": "When the café collapsed, Sanders had a working model to fall back on: one profitable franchisee. The comeback rested on an experiment he had already run, not on starting from nothing."
+        }
+      ],
+      "sourceIds": [
+        "history-8facts",
+        "smithsonian",
+        "nrn"
+      ],
+      "photo": {
+        "file": "Harman Cafe (World's First KFC).jpg",
+        "alt": "The World's First KFC restaurant in South Salt Lake, Utah",
+        "caption": "Today's restaurant and museum on the site of Pete Harman's café in South Salt Lake, Utah, the first Kentucky Fried Chicken franchise (1952)."
+      }
+    },
+    {
+      "slug": "the-bypass",
+      "number": "05",
+      "title": "THE LOWEST POINT",
+      "kind": "story",
+      "kicker": "1955–1956",
+      "headline": "A highway route wiped out his business",
+      "dek": "After 25 years of building, the traffic his café depended on was routed somewhere else.",
+      "years": "1955–1956",
+      "sections": [
+        {
+          "paragraphs": [
+            "In the mid-1950s Route 25 was rerouted around his property, and plans for Interstate 75 confirmed that through traffic would bypass his location. A roadside business without a road is in serious trouble.",
+            "In 1956, aged 66, he sold the café and motor court at auction. Contemporary and later accounts agree he sold at a loss. A profile of the period reports his income fell to a Social Security cheque of about $105 a month plus small royalties from his franchise."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "ky-tourism",
+            "restaurant-history",
+            "everand-brand",
+            "hmdb"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A profitable roadside business that depended entirely on passing traffic.",
+        "decision": "Concentrate everything on one location and one road.",
+        "challenge": "Road rerouting and the planned interstate, which he could not control.",
+        "consequence": "Café sold at auction at a loss in 1956; income collapses.",
+        "response": "Turns franchising from a side deal into his whole business.",
+        "sourceIds": [
+          "ky-tourism",
+          "everand-brand"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Age at sale",
+          "value": "66",
+          "status": "verified",
+          "sourceIds": [
+            "hmdb",
+            "everand-brand"
+          ]
+        },
+        {
+          "label": "Monthly income after",
+          "value": "~$105 Social Security",
+          "status": "reported",
+          "sourceIds": [
+            "everand-brand"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "ky-tourism",
+        "restaurant-history",
+        "everand-brand",
+        "hmdb"
+      ],
+      "photo": {
+        "file": "KY 18 I75 FHWA 1967 664.jpg",
+        "alt": "Interstate 75 crossing the Kentucky countryside",
+        "caption": "Interstate 75 in Kentucky, photographed by the Federal Highway Administration in 1967. New routes like this pulled traffic off the old highways."
+      }
+    },
+    {
+      "slug": "the-road",
+      "number": "06",
+      "title": "THE COMEBACK",
+      "kind": "story",
+      "kicker": "1956–1963",
+      "headline": "Selling a recipe one restaurant at a time",
+      "dek": "In his late sixties Sanders drove from town to town, cooking for owners and asking them to license his method.",
+      "years": "1956–1963",
+      "sections": [
+        {
+          "paragraphs": [
+            "With his wife Claudia, Sanders travelled to independent restaurants, cooked his chicken for owners and staff, and offered a licence in return for a small payment per chicken. He kept the model light: no company-owned stores, and almost no money required up front.",
+            "It worked. Nation's Restaurant News reports that by 1960 there were about 190 franchisees and 400 units in the U.S. and Canada, and by 1963 there were more than 600 outlets."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "nrn",
+            "everand-brand",
+            "ozersky"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "The '1,009 rejections' story",
+          "body": "Motivational posts often say Sanders was turned down 1,009 times before his first yes. We could not find a primary source for that number, and his first franchisee signed in 1952, before his door-to-door years. Treat it as legend."
+        }
+      ],
+      "breakdown": {
+        "situation": "Sixty-six, with little income and no business.",
+        "decision": "Sell a licence for a method, not open restaurants.",
+        "challenge": "Each deal needed an in-person demo, so growth was slow and tiring.",
+        "consequence": "Hundreds of franchised outlets within seven years.",
+        "response": "Kept the model asset-light, which let it scale with almost no capital.",
+        "sourceIds": [
+          "nrn",
+          "everand-brand"
+        ]
+      },
+      "sourceIds": [
+        "nrn",
+        "everand-brand",
+        "ozersky"
+      ]
+    },
+    {
+      "slug": "the-sale",
+      "number": "07",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1964–1980",
+      "headline": "Rich, famous, and no longer in control",
+      "dek": "Selling KFC made him a national icon. It also meant watching others run a business that carried his face.",
+      "years": "1964–1980",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1964, in his early seventies, Sanders sold Kentucky Fried Chicken to John Y. Brown Jr. and Jack Massey for $2 million plus a salary to remain its public face. In 1971 they sold the company to Heublein.",
+            "Sanders became one of the most recognisable faces in America. He also became a public critic of the food, and History.com reports that he sued the company. The comeback was real, but it did not end with him in charge."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "nrn",
+            "history-8facts"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Sale price",
+          "value": "$2 million (1964)",
+          "status": "verified",
+          "sourceIds": [
+            "nrn",
+            "history-8facts"
+          ]
+        },
+        {
+          "label": "Buyers",
+          "value": "John Y. Brown Jr. & Jack Massey",
+          "status": "verified",
+          "sourceIds": [
+            "nrn"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "honesty",
+          "title": "Not a perfect ending",
+          "body": "Sanders got financial security and fame. He lost control over quality, the thing he cared about most. Both are part of the story."
+        }
+      ],
+      "sourceIds": [
+        "nrn",
+        "history-8facts"
+      ],
+      "photo": {
+        "file": "Colonel Harland Sanders in character.jpg",
+        "alt": "Colonel Sanders in a white suit signing an autograph",
+        "caption": "Sanders signing an autograph around 1974, a decade after he sold the company."
+      }
+    },
+    {
+      "slug": "the-lessons",
+      "number": "08",
+      "title": "THE LESSONS",
+      "kind": "lessons",
+      "kicker": "What to take from it",
+      "headline": "What a 66-year-old's restart teaches",
+      "dek": "Specific choices that made the second act possible.",
+      "sourceIds": [],
+      "sections": []
+    },
+    {
+      "slug": "sources",
+      "number": "09",
+      "title": "SOURCES",
+      "kind": "sources",
+      "kicker": "Research",
+      "headline": "Sources & further reading",
+      "dek": "Where each claim comes from, and how confident we are in it.",
+      "sourceIds": [],
+      "sections": []
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Run small experiments before you need them",
+      "body": "The Harman franchise in 1952 gave Sanders a proven model before the 1956 collapse.",
+      "practice": "Keep one low-cost side experiment going that could become the main business if the core fails."
+    },
+    {
+      "title": "Know what your business depends on that you don't control",
+      "body": "A café built on passing traffic was exposed to a decision about a road.",
+      "practice": "List your single points of failure, such as one channel, one client or one platform, and reduce the biggest one."
+    },
+    {
+      "title": "Sell what scales, not what you do best by hand",
+      "body": "He licensed a method instead of opening more restaurants himself.",
+      "practice": "Ask: can someone else deliver this without me in the room?"
+    },
+    {
+      "title": "Selling the company is a decision about control",
+      "body": "The 1964 sale paid well. It also left him watching others change the product.",
+      "practice": "Before selling, write down what you will no longer be able to influence, and whether you can live with that."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ozersky",
+      "title": "Colonel Sanders and the American Dream",
+      "author": "Josh Ozersky",
+      "publisher": "University of Texas Press",
+      "year": "2012",
+      "type": "book",
+      "note": "Main biography; used for the early years and the franchising period."
+    },
+    {
+      "id": "autobiography",
+      "title": "Life As I Have Known It Has Been Finger Lickin' Good",
+      "author": "Harland Sanders",
+      "publisher": "Creation House",
+      "year": "1974",
+      "type": "autobiography",
+      "note": "His own account; used for recollections only."
+    },
+    {
+      "id": "history-8facts",
+      "title": "8 Facts About the Real Colonel Sanders",
+      "author": "Christopher Klein",
+      "publisher": "History.com",
+      "type": "article",
+      "url": "https://www.history.com/articles/8-facts-real-colonel-sanders-kfc",
+      "note": "First franchise, honorary title, later lawsuit."
+    },
+    {
+      "id": "smithsonian",
+      "title": "How Colonel Sanders Made Kentucky Fried Chicken an American Success Story",
+      "publisher": "Smithsonian Magazine",
+      "type": "article",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/how-colonel-sanders-made-kentucky-fried-chicken-american-success-story-180955806/",
+      "note": "Harman meeting and pressure cookers."
+    },
+    {
+      "id": "nrn",
+      "title": "Poultry perseverance (NRN 50)",
+      "publisher": "Nation's Restaurant News",
+      "type": "article",
+      "url": "https://www.nrn.com/archive/nrn-50-poultry-perseverance",
+      "note": "Franchise counts in 1960 and the 1964 sale."
+    },
+    {
+      "id": "ky-tourism",
+      "title": "Harland Sanders Café and Museum",
+      "publisher": "Kentucky Department of Tourism",
+      "type": "archive",
+      "url": "https://kentuckytourism.com/explore/harland-sanders-cafe-and-museum-1499",
+      "note": "Location, years of operation, and the interstate bypass."
+    },
+    {
+      "id": "restaurant-history",
+      "title": "Portrait of a restaurateur: Harland Sanders",
+      "publisher": "Restaurant-ing Through History",
+      "year": "2026",
+      "type": "article",
+      "url": "https://restaurant-ingthroughhistory.com/2026/08/02/portrait-of-a-restaurateur-harland-sanders/",
+      "note": "Cites the 1960 American Restaurant profile and the March 1956 auction."
+    },
+    {
+      "id": "hmdb",
+      "title": "Historical marker, North Corbin, Kentucky",
+      "publisher": "Historical Marker Database",
+      "type": "archive",
+      "url": "https://www.hmdb.org/m.asp?m=312057",
+      "note": "Marker text: sold the restaurant at 66."
+    },
+    {
+      "id": "everand-brand",
+      "title": "One-Man Brand",
+      "publisher": "Magazine feature via Everand",
+      "type": "article",
+      "url": "https://everand.com/article/534394394/One-Man-Brand",
+      "note": "Rerouting in 1955, sale at a loss, $105 Social Security cheque. Single source; labelled reported."
+    }
+  ],
+  "order": 2,
+  "wikipedia": "Colonel Sanders",
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Sanders came back",
+    "intro": "Sanders's comeback at 66 rested on something he had already tested. When the café failed, he turned a small side deal into his whole business.",
+    "steps": [
+      {
+        "title": "He had a backup running before the crisis",
+        "body": "In 1952, four years before he lost the café, he licensed his chicken to Pete Harman in Salt Lake City for a few cents per chicken. It worked.",
+        "sourceIds": [
+          "history-8facts",
+          "smithsonian"
+        ]
+      },
+      {
+        "title": "He accepted the loss and moved",
+        "body": "When rerouted traffic killed the café, he sold it at auction in 1956, at a loss, and went into franchising full time instead of trying to save the old business.",
+        "sourceIds": [
+          "ky-tourism",
+          "everand-brand"
+        ]
+      },
+      {
+        "title": "He sold a method, not restaurants",
+        "body": "He kept the model light: no company-owned stores and almost no money up front, just a licence and a small payment per chicken. That let it grow with almost no capital.",
+        "sourceIds": [
+          "nrn",
+          "everand-brand"
+        ]
+      },
+      {
+        "title": "He sold it in person, town by town",
+        "body": "With his wife Claudia he drove to independent restaurants and cooked for owners and staff. Each demo was a sale he could not have made by letter.",
+        "sourceIds": [
+          "nrn",
+          "ozersky"
+        ]
+      },
+      {
+        "title": "He let it grow, then sold",
+        "body": "By 1960 there were about 400 franchised units and by 1963 more than 600. In 1964 he sold the company for $2 million and stayed on as its public face.",
+        "sourceIds": [
+          "nrn",
+          "history-8facts"
+        ]
+      }
+    ]
+  }
+}

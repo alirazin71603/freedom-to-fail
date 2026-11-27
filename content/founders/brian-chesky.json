@@ -1,0 +1,436 @@
+{
+  "slug": "brian-chesky",
+  "name": "Brian Chesky",
+  "wallName": "CHESKY",
+  "initials": "BC",
+  "role": "Co-founder of Airbnb",
+  "companies": [
+    "Airbnb"
+  ],
+  "industry": "Travel & marketplaces",
+  "group": "B",
+  "status": "published",
+  "descriptor": "Investors couldn't see why anyone would sleep in a stranger's home. He paid the bills selling $40 boxes of cereal.",
+  "lifespan": "b. 1981",
+  "portrait": {
+    "alt": "Initials of Brian Chesky"
+  },
+  "failureTypes": [
+    "Investor rejection",
+    "No traction",
+    "Credit-card debt"
+  ],
+  "lessonTags": [
+    "Scrappy fundraising",
+    "Meeting your users",
+    "Persistence"
+  ],
+  "summary": "Brian Chesky and Joe Gebbia started renting air mattresses in their San Francisco apartment to cover rent, then built a site for it with Nathan Blecharczyk. Investors turned them down, bookings stalled and the founders ran up credit-card debt. In 2008 they designed and sold election-themed cereal boxes, raising about $30,000. That stunt helped get them into Y Combinator in 2009, where they finally found traction.",
+  "related": [
+    "drew-houston",
+    "reid-hoffman"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "air-mattresses",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "2007–2008",
+      "headline": "Air mattresses to pay the rent",
+      "dek": "",
+      "years": "2007–2008",
+      "sections": [
+        {
+          "paragraphs": [
+            "Chesky and his roommate Joe Gebbia were unemployed aspiring entrepreneurs struggling with San Francisco rents. Gebbia suggested renting out air mattresses with breakfast to visitors as a way to make a few dollars."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "polsky",
+            "bi-25b",
+            "fortune"
+          ]
+        },
+        {
+          "paragraphs": [
+            "With Nathan Blecharczyk they launched the company in 2008, and saw bursts of demand around the Democratic and Republican national conventions."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "polsky",
+            "bi-25b",
+            "fortune"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "polsky",
+        "bi-25b",
+        "fortune"
+      ]
+    },
+    {
+      "slug": "rejections",
+      "number": "02",
+      "title": "THE REJECTIONS",
+      "kind": "story",
+      "kicker": "2008",
+      "headline": "Nobody would invest",
+      "dek": "",
+      "years": "2008",
+      "sections": [
+        {
+          "paragraphs": [
+            "Investors were sceptical that people would let strangers stay in their homes. Chesky has said they were rejected many times."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "cnbc",
+            "fortune",
+            "polsky",
+            "bi-cockroach"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Between the bursts of bookings the service could not gain traction, and the founders kept the company going on credit cards."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "cnbc",
+            "fortune",
+            "polsky",
+            "bi-cockroach"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A home-sharing site investors didn't trust.",
+        "decision": "Keep the company alive on credit cards.",
+        "challenge": "Bookings came in short bursts and then stopped.",
+        "consequence": "Debt piled up with no investment.",
+        "response": "They raised money with the cereal boxes and got into Y Combinator.",
+        "sourceIds": [
+          "cnbc",
+          "fortune",
+          "polsky",
+          "bi-cockroach"
+        ]
+      },
+      "sourceIds": [
+        "cnbc",
+        "fortune",
+        "polsky",
+        "bi-cockroach"
+      ]
+    },
+    {
+      "slug": "cereal",
+      "number": "03",
+      "title": "THE SCRAMBLE",
+      "kind": "story",
+      "kicker": "2008",
+      "headline": "Obama O's and Cap'n McCain's",
+      "dek": "",
+      "years": "2008",
+      "sections": [
+        {
+          "paragraphs": [
+            "During the 2008 election the founders designed cereal boxes for the two candidates, 'Obama O's' and 'Cap'n McCain's', assembled them with a hot glue gun, and sent them to political reporters."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "polsky",
+            "cnbc",
+            "bi-cockroach"
+          ]
+        },
+        {
+          "paragraphs": [
+            "They sold the boxes for $40 each, more than 1,000 of them, raising about $30,000 that helped pay down their credit-card debt."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "polsky",
+            "cnbc",
+            "bi-cockroach"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "It was like origami.",
+        "speaker": "Brian Chesky",
+        "context": "on assembling the boxes",
+        "sourceId": "bi-cockroach"
+      },
+      "decision": {
+        "question": "Shut down, or find an unusual way to pay down the debt?",
+        "options": [
+          {
+            "label": "Shut down",
+            "note": "Stop the debt growing."
+          },
+          {
+            "label": "Sell election cereal boxes",
+            "note": "A stunt to raise cash.",
+            "chosen": true
+          }
+        ],
+        "outcome": "The boxes raised about $30,000 and the story helped convince Paul Graham.",
+        "status": "reported",
+        "sourceIds": [
+          "polsky",
+          "cnbc",
+          "bi-cockroach"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Price per box",
+          "value": "$40",
+          "status": "reported",
+          "sourceIds": [
+            "polsky",
+            "cnbc",
+            "bi-cockroach"
+          ]
+        },
+        {
+          "label": "Boxes sold",
+          "value": "More than 1,000",
+          "status": "reported",
+          "sourceIds": [
+            "polsky",
+            "cnbc",
+            "bi-cockroach"
+          ]
+        },
+        {
+          "label": "Raised",
+          "value": "About $30,000",
+          "status": "reported",
+          "sourceIds": [
+            "polsky",
+            "cnbc",
+            "bi-cockroach"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "polsky",
+        "cnbc",
+        "bi-cockroach"
+      ]
+    },
+    {
+      "slug": "y-combinator",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "2009",
+      "headline": "Into Y Combinator",
+      "dek": "",
+      "years": "2009",
+      "sections": [
+        {
+          "paragraphs": [
+            "When they pitched Y Combinator, Paul Graham asked why anyone would stay with strangers. The cereal story helped change his mind, and in January 2009 the founders joined the accelerator.",
+            "Even then, other investors passed. Fred Wilson of Union Square Ventures later admitted he had failed to look past the 'Air Bed and Breakfast' name."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "fortune",
+            "cnbc",
+            "bi-25b"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "An investor's admission",
+          "body": "Fred Wilson of Union Square Ventures later said he failed to look past the 'Air Bed and Breakfast' name."
+        }
+      ],
+      "sourceIds": [
+        "fortune",
+        "cnbc",
+        "bi-25b"
+      ]
+    },
+    {
+      "slug": "traction",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "2009",
+      "headline": "Going to meet the hosts",
+      "dek": "",
+      "years": "2009",
+      "sections": [
+        {
+          "paragraphs": [
+            "With little revenue, the founders used Y Combinator's money to fly to New York, their biggest market, to meet their users in person.",
+            "The visits changed the product, and by March 2009 Airbnb had about 2,500 listings."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "medium-ribbers",
+            "medium-marketfit"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Biggest market",
+          "value": "New York",
+          "status": "reported",
+          "sourceIds": [
+            "medium-ribbers",
+            "medium-marketfit"
+          ]
+        },
+        {
+          "label": "Listings by March 2009",
+          "value": "About 2,500",
+          "status": "reported",
+          "sourceIds": [
+            "medium-ribbers",
+            "medium-marketfit"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "medium-ribbers",
+        "medium-marketfit"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Chesky came back",
+    "intro": "Airbnb nearly ran out of money before it found traction. Chesky kept it alive with an unusual fundraising stunt, then found the fix by talking to customers face to face.",
+    "steps": [
+      {
+        "title": "He funded the company himself",
+        "body": "When investors said no, the founders kept going on credit cards.",
+        "sourceIds": [
+          "bi-cockroach",
+          "polsky"
+        ]
+      },
+      {
+        "title": "He raised money from customers instead",
+        "body": "Selling cereal boxes raised about $30,000.",
+        "sourceIds": [
+          "cnbc",
+          "polsky"
+        ]
+      },
+      {
+        "title": "He turned the stunt into credibility",
+        "body": "The cereal story helped persuade Paul Graham to admit them to Y Combinator.",
+        "sourceIds": [
+          "fortune",
+          "cnbc"
+        ]
+      },
+      {
+        "title": "He went to meet his users",
+        "body": "The founders flew to New York to see their hosts in person.",
+        "sourceIds": [
+          "medium-ribbers"
+        ]
+      },
+      {
+        "title": "He changed the product based on what he saw",
+        "body": "By March 2009 Airbnb had about 2,500 listings.",
+        "sourceIds": [
+          "medium-marketfit"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Unusual money still counts",
+      "body": "Cereal boxes paid Airbnb's debts.",
+      "practice": "List three things you could sell or make this month to fund your next step."
+    },
+    {
+      "title": "Persistence is a signal to investors",
+      "body": "Graham was impressed by founders who would not quit.",
+      "practice": "Show investors evidence that you kept going without them."
+    },
+    {
+      "title": "Visit your customers",
+      "body": "Meeting hosts in New York fixed the product.",
+      "practice": "Spend a day with five customers in person before your next product decision."
+    }
+  ],
+  "sources": [
+    {
+      "id": "fortune",
+      "title": "Airbnb's CEO says a $40 cereal box changed the course of the company",
+      "publisher": "Fortune",
+      "year": "2023",
+      "type": "article",
+      "url": "https://fortune.com/2023/04/19/airbnb-ceo-cereal-box-investors-changed-everything-billion-dollar-company/",
+      "author": "Prarthana Prakash"
+    },
+    {
+      "id": "cnbc",
+      "title": "Airbnb CEO says his company was rejected by investors until a $40 box of cereal turned things around",
+      "publisher": "CNBC",
+      "year": "2023",
+      "type": "article",
+      "url": "https://www.cnbc.com/2023/04/18/airbnb-ceo-says-he-wooed-first-investors-with-boxes-of-cereal.html"
+    },
+    {
+      "id": "polsky",
+      "title": "Fireside chat with Airbnb co-founder Nathan Blecharczyk",
+      "publisher": "Polsky Center, University of Chicago",
+      "year": "2021",
+      "type": "interview",
+      "url": "https://polsky.uchicago.edu/2021/05/24/fireside-chat-polsky-airbnb-cofounder-nathan-blecharczyk/"
+    },
+    {
+      "id": "bi-25b",
+      "title": "How 3 guys turned renting an air mattress into a $25 billion company",
+      "publisher": "Business Insider India",
+      "year": "",
+      "type": "article",
+      "url": "https://www.businessinsider.in/tech/how-3-guys-turned-renting-an-air-mattress-in-their-apartment-into-a-25-billion-company/slidelist/51114239.cms"
+    },
+    {
+      "id": "bi-cockroach",
+      "title": "How A Box Of Cereal And Acting Like A Cockroach Helped Airbnb",
+      "publisher": "Business Insider India",
+      "year": "",
+      "type": "article",
+      "url": "https://businessinsider.in/tech/How-A-Box-Of-Cereal-And-Acting-Like-A-Cockroach-Helped-Airbnb-Become-A-Billion-Dollar-Business/articleshow/21270791.cms",
+      "author": "Alyson Shontell"
+    },
+    {
+      "id": "medium-ribbers",
+      "title": "The Airbnb Founder Story: From Selling Cereal to a $30B Company",
+      "publisher": "Hostfully (Medium)",
+      "year": "",
+      "type": "article",
+      "url": "https://medium.com/@jasper_ribbers/the-airbnb-founder-story-from-selling-cereal-to-a-25b-company-244aeec18bc8",
+      "author": "Jasper Ribbers"
+    },
+    {
+      "id": "medium-marketfit",
+      "title": "The Airbnb Founder Story: From Selling Cereals To A $25B Company",
+      "publisher": "Medium",
+      "year": "",
+      "type": "article",
+      "url": "https://medium.com/@MarketFitus/the-airbnb-founder-story-from-selling-cereals-to-a-25b-company-e4a96cdc0231"
+    }
+  ],
+  "order": 19,
+  "wikipedia": "Brian Chesky"
+}

@@ -1,0 +1,290 @@
+{
+  "situations": [
+    {
+      "slug": "startup-failing",
+      "label": "My startup is failing.",
+      "intro": "These founders watched a company fail and still had something to build on afterwards.",
+      "picks": [
+        {
+          "founder": "walt-disney",
+          "chapter": "laugh-o-gram",
+          "why": "His first studio went bankrupt. He kept one pilot film and one key colleague."
+        },
+        {
+          "founder": "jack-ma",
+          "chapter": "losing-china-pages",
+          "why": "He lost his first internet company and started again with the team that stayed."
+        },
+        {
+          "founder": "steve-jobs",
+          "chapter": "the-wilderness",
+          "why": "NeXT's hardware failed; the software survived."
+        },
+        {
+          "founder": "evan-williams",
+          "chapter": "itunes",
+          "why": "Apple made his podcasting start-up irrelevant. He bought it back and kept the side project, Twitter."
+        },
+        {
+          "founder": "yvon-chouinard",
+          "chapter": "lawsuits",
+          "why": "His first company went bankrupt over lawsuits; Patagonia carried on."
+        },
+        {
+          "founder": "tobias-lutke",
+          "chapter": "few-sales",
+          "why": "His snowboard shop barely sold. The software behind it became Shopify."
+        }
+      ]
+    },
+    {
+      "slug": "investors-rejecting",
+      "label": "Investors keep rejecting me.",
+      "intro": "Rejection by the people who hold the money or the means of production.",
+      "picks": [
+        {
+          "founder": "sara-blakely",
+          "chapter": "the-rejections",
+          "why": "Manufacturers said no until one owner's daughters said yes."
+        },
+        {
+          "founder": "sara-blakely",
+          "chapter": "the-breakthrough",
+          "why": "She never raised outside money and kept control for 21 years."
+        },
+        {
+          "founder": "walt-disney",
+          "chapter": "disneys-folly",
+          "why": "He won a bank loan by showing an unfinished cut, not a pitch."
+        },
+        {
+          "founder": "brian-chesky",
+          "chapter": "rejections",
+          "why": "Investors passed on Airbnb."
+        },
+        {
+          "founder": "john-paul-dejoria",
+          "chapter": "pulled-out",
+          "why": "A $500,000 investor pulled out at the last minute; they started with $700."
+        },
+        {
+          "founder": "kiran-mazumdar-shaw",
+          "chapter": "no-loans",
+          "why": "Banks wouldn't lend, so a customer's advance funded the start."
+        }
+      ]
+    },
+    {
+      "slug": "running-out-of-money",
+      "label": "I'm running out of money.",
+      "intro": "Cash crises, and the specific moves that bought time.",
+      "picks": [
+        {
+          "founder": "jack-ma",
+          "chapter": "surviving-the-crash",
+          "why": "Alibaba cut costs and retreated to survive the dot-com crash."
+        },
+        {
+          "founder": "colonel-sanders",
+          "chapter": "the-bypass",
+          "why": "Living on Social Security at 66, with a franchise model already tested."
+        },
+        {
+          "founder": "walt-disney",
+          "chapter": "disneys-folly",
+          "why": "Snow White ran far over budget and needed more borrowing."
+        },
+        {
+          "founder": "frederick-smith",
+          "chapter": "vegas",
+          "why": "With $5,000 left he bought a week of time, then raised more money."
+        },
+        {
+          "founder": "phil-knight",
+          "chapter": "cash",
+          "why": "Sales kept doubling while the bank cut him off."
+        },
+        {
+          "founder": "tony-hsieh",
+          "chapter": "brink",
+          "why": "He sold almost all his property to keep Zappos open."
+        }
+      ]
+    },
+    {
+      "slug": "cofounder-left",
+      "label": "My co-founder left / I lost control.",
+      "intro": "Power struggles, poached teams and partners who took over.",
+      "picks": [
+        {
+          "founder": "steve-jobs",
+          "chapter": "the-fall",
+          "why": "The board backed the CEO he had hired."
+        },
+        {
+          "founder": "walt-disney",
+          "chapter": "losing-oswald",
+          "why": "Most of his animators left with the distributor."
+        },
+        {
+          "founder": "jack-ma",
+          "chapter": "losing-china-pages",
+          "why": "A joint venture partner took control."
+        },
+        {
+          "founder": "lee-iacocca",
+          "chapter": "fired",
+          "why": "Fired by Henry Ford II in a year Ford made $2 billion."
+        },
+        {
+          "founder": "narayana-murthy",
+          "chapter": "the-offer",
+          "why": "Some partners wanted to sell; he offered to buy them out. They stayed."
+        },
+        {
+          "founder": "elon-musk",
+          "chapter": "ousted",
+          "why": "Removed as CEO as he left for a delayed honeymoon."
+        }
+      ]
+    },
+    {
+      "slug": "product-not-working",
+      "label": "My product isn't working.",
+      "intro": "Products that missed, and how the founders adjusted.",
+      "picks": [
+        {
+          "founder": "steve-jobs",
+          "chapter": "the-misfires",
+          "why": "The Lisa was admired and too expensive to sell."
+        },
+        {
+          "founder": "steve-jobs",
+          "chapter": "the-comeback",
+          "why": "Fixing Apple meant cutting most of its products."
+        },
+        {
+          "founder": "james-dyson",
+          "chapter": "5127",
+          "why": "5,127 prototypes before the vacuum worked."
+        },
+        {
+          "founder": "jan-koum",
+          "chapter": "crashing",
+          "why": "WhatsApp's first version kept crashing and few people used it."
+        },
+        {
+          "founder": "soichiro-honda",
+          "chapter": "piston-rings",
+          "why": "Only three of 50 piston rings passed Toyota's inspection."
+        }
+      ]
+    },
+    {
+      "slug": "terrible-decision",
+      "label": "I made a terrible business decision.",
+      "intro": "Decisions that backfired, explained without hindsight bias.",
+      "picks": [
+        {
+          "founder": "walt-disney",
+          "chapter": "losing-oswald",
+          "why": "He made a hit under a contract that gave someone else the rights."
+        },
+        {
+          "founder": "colonel-sanders",
+          "chapter": "the-sale",
+          "why": "Selling for security cost him control over quality."
+        },
+        {
+          "founder": "jack-ma",
+          "chapter": "the-reckoning",
+          "why": "A public speech in the most sensitive week."
+        },
+        {
+          "founder": "richard-branson",
+          "chapter": "arrest",
+          "why": "A tax shortcut at 20 put him in jail for a night."
+        },
+        {
+          "founder": "ralph-lauren",
+          "chapter": "1972",
+          "why": "Growth outran management and Polo nearly collapsed."
+        }
+      ]
+    },
+    {
+      "slug": "afraid-to-start-again",
+      "label": "I'm afraid to start again.",
+      "intro": "Restarts at every age.",
+      "picks": [
+        {
+          "founder": "colonel-sanders",
+          "chapter": "the-road",
+          "why": "Driving town to town in his late sixties."
+        },
+        {
+          "founder": "walt-disney",
+          "chapter": "fresh-start",
+          "why": "Bankrupt in Kansas City, restarting in Hollywood months later."
+        },
+        {
+          "founder": "steve-jobs",
+          "chapter": "the-fall",
+          "why": "He founded NeXT within weeks of resigning."
+        },
+        {
+          "founder": "narayana-murthy",
+          "chapter": "rs-10000",
+          "why": "His first company failed; his wife funded the second."
+        },
+        {
+          "founder": "vera-wang",
+          "chapter": "her-wedding",
+          "why": "After two missed dreams, she started her own company at 40."
+        },
+        {
+          "founder": "mary-kay-ash",
+          "chapter": "opening",
+          "why": "She opened a month after her husband died."
+        }
+      ]
+    },
+    {
+      "slug": "feel-like-giving-up",
+      "label": "I feel like giving up.",
+      "intro": "These stories don't promise that persistence wins. They show how people kept going while changing direction.",
+      "picks": [
+        {
+          "founder": "sara-blakely",
+          "chapter": "the-detours",
+          "why": "Seven years in a job she didn't plan, which turned out to be training."
+        },
+        {
+          "founder": "jack-ma",
+          "chapter": "the-rejections",
+          "why": "Three attempts at the entrance exam."
+        },
+        {
+          "founder": "colonel-sanders",
+          "chapter": "the-restless-years",
+          "why": "Twenty years of jobs that didn't work out."
+        },
+        {
+          "founder": "arianna-huffington",
+          "chapter": "rejections",
+          "why": "Her second book was turned down by dozens of publishers."
+        },
+        {
+          "founder": "john-mackey",
+          "chapter": "cleanup",
+          "why": "A flood wiped out the only store; customers came to clean up."
+        },
+        {
+          "founder": "oprah-winfrey",
+          "chapter": "removed",
+          "why": "Taken off the evening news; the station found her something else to do."
+        }
+      ]
+    }
+  ]
+}

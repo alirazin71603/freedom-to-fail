@@ -1,0 +1,485 @@
+{
+  "slug": "phil-knight",
+  "name": "Phil Knight",
+  "wallName": "KNIGHT",
+  "initials": "PK",
+  "role": "Co-founder of Blue Ribbon Sports / Nike (with Bill Bowerman)",
+  "companies": [
+    "Blue Ribbon Sports",
+    "Nike"
+  ],
+  "industry": "Apparel",
+  "group": "C",
+  "status": "published",
+  "descriptor": "His bank cut him off and his only supplier planned to drop him. He had weeks to invent his own brand: Nike.",
+  "lifespan": "b. 1938",
+  "portrait": {
+    "alt": "Initials of Phil Knight"
+  },
+  "failureTypes": [
+    "Cash crisis",
+    "Dropped by bank",
+    "Losing his only supplier"
+  ],
+  "lessonTags": [
+    "Owning your brand",
+    "Financing growth",
+    "Backup plans"
+  ],
+  "summary": "Phil Knight spent years importing Onitsuka running shoes from Japan through his company, Blue Ribbon Sports. Sales kept doubling, but cash never caught up, and in 1971 his bank stopped lending. At the same time Onitsuka was preparing to drop him. Knight created his own brand, Nike, found a Japanese trading company to finance him, and survived the split in 1972.",
+  "researchNotes": [
+    "Much of the detail comes from Knight's memoir, Shoe Dog (2016), and is labelled as his account."
+  ],
+  "related": [
+    "kevin-plank",
+    "yvon-chouinard"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "blue-ribbon",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1962–1964",
+      "headline": "A company named on the spot",
+      "dek": "",
+      "years": "1962–1964",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1962 Knight visited Onitsuka in Kobe, Japan, and pitched selling its shoes in the United States. Asked what company he represented, he made one up: Blue Ribbon Sports, after the track ribbons on his childhood wall."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "proquest",
+            "shortform-bowerman",
+            "sneakerfreaker"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In 1964 he and his former running coach Bill Bowerman each put in half of about $1,000 for 300 pairs, splitting the company 51–49."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "proquest",
+            "shortform-bowerman",
+            "sneakerfreaker"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "First order",
+          "value": "300 pairs",
+          "status": "reported",
+          "sourceIds": [
+            "proquest",
+            "shortform-bowerman",
+            "sneakerfreaker"
+          ]
+        },
+        {
+          "label": "Split with Bowerman",
+          "value": "51–49",
+          "status": "verified",
+          "sourceIds": [
+            "proquest",
+            "shortform-bowerman",
+            "sneakerfreaker"
+          ]
+        },
+        {
+          "label": "Starting money",
+          "value": "About $1,000",
+          "status": "reported",
+          "sourceIds": [
+            "proquest",
+            "shortform-bowerman",
+            "sneakerfreaker"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "proquest",
+        "shortform-bowerman",
+        "sneakerfreaker"
+      ]
+    },
+    {
+      "slug": "cash",
+      "number": "02",
+      "title": "THE CRISIS",
+      "kind": "story",
+      "kicker": "1964–1971",
+      "headline": "Growing faster than the cash",
+      "dek": "",
+      "years": "1964–1971",
+      "sections": [
+        {
+          "paragraphs": [
+            "Blue Ribbon's sales kept doubling, but every dollar went into inventory. Onitsuka's shipments often arrived late, making each loan harder to repay."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "shortform-onitsuka",
+            "litcharts-1971",
+            "supersummary"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In 1971, despite $1.3 million in sales, the bank would no longer lend. First National later ended the relationship altogether."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "shortform-onitsuka",
+            "litcharts-1971",
+            "supersummary"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "Whose account this is",
+          "body": "Much of the detail comes from Knight's memoir, Shoe Dog (2016), and is labelled as his account."
+        }
+      ],
+      "breakdown": {
+        "situation": "A shoe importer whose sales doubled every year.",
+        "decision": "Pour every dollar into more inventory.",
+        "challenge": "Late shipments and thin cash made each loan harder to repay.",
+        "consequence": "In 1971 the bank stopped lending.",
+        "response": "Knight raised money elsewhere and found a trading company to finance him.",
+        "sourceIds": [
+          "shortform-onitsuka",
+          "litcharts-1971",
+          "supersummary"
+        ]
+      },
+      "sourceIds": [
+        "shortform-onitsuka",
+        "litcharts-1971",
+        "supersummary"
+      ]
+    },
+    {
+      "slug": "the-break",
+      "number": "03",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "1971–1972",
+      "headline": "His only supplier was planning to leave",
+      "dek": "",
+      "years": "1971–1972",
+      "sections": [
+        {
+          "paragraphs": [
+            "Knight learned that Onitsuka was considering a break with Blue Ribbon. Onitsuka proposed buying 51% of the company instead.",
+            "Knight refused and decided Blue Ribbon had to make shoes under its own brand. On 1 May 1972 Onitsuka told him it was ending his licence; Knight treats that date as Nike's real start."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "sneakerfreaker",
+            "shortform-onitsuka",
+            "proquest"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Sell 51% to Onitsuka, or build his own brand?",
+        "options": [
+          {
+            "label": "Sell control to Onitsuka",
+            "note": "Keep supply, lose the company."
+          },
+          {
+            "label": "Make shoes under his own brand",
+            "note": "Risk losing his only supplier.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Onitsuka ended his licence on 1 May 1972; Nike was already under way.",
+        "status": "verified",
+        "sourceIds": [
+          "sneakerfreaker",
+          "shortform-onitsuka",
+          "proquest"
+        ]
+      },
+      "sourceIds": [
+        "sneakerfreaker",
+        "shortform-onitsuka",
+        "proquest"
+      ]
+    },
+    {
+      "slug": "nike",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1971–1972",
+      "headline": "A name, a logo and a lender",
+      "dek": "",
+      "years": "1971–1972",
+      "sections": [
+        {
+          "paragraphs": [
+            "An early employee, Jeff Johnson, suggested the name Nike, after the Greek goddess of victory. Carolyn Davidson, a design student at Portland State, created the logo. The first Nike shoes, made in Mexico, fell apart in the cold.",
+            "The Japanese trading company Nissho Iwai stepped in. After reviewing the books, its representative went with Knight to the Bank of California and said Nissho would pay off Blue Ribbon's debt."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "bullock",
+            "proquest",
+            "nicekicks",
+            "shortform-nissho"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Name suggested by",
+          "value": "Jeff Johnson",
+          "status": "verified",
+          "sourceIds": [
+            "bullock",
+            "proquest",
+            "nicekicks",
+            "shortform-nissho"
+          ]
+        },
+        {
+          "label": "Logo by",
+          "value": "Carolyn Davidson",
+          "status": "verified",
+          "sourceIds": [
+            "bullock",
+            "proquest",
+            "nicekicks",
+            "shortform-nissho"
+          ]
+        },
+        {
+          "label": "Lender",
+          "value": "Nissho Iwai",
+          "status": "verified",
+          "sourceIds": [
+            "bullock",
+            "proquest",
+            "nicekicks",
+            "shortform-nissho"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "bullock",
+        "proquest",
+        "nicekicks",
+        "shortform-nissho"
+      ]
+    },
+    {
+      "slug": "survival",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1972–1973",
+      "headline": "Orders that fixed the cash",
+      "dek": "",
+      "years": "1972–1973",
+      "sections": [
+        {
+          "paragraphs": [
+            "Knight needed Nike to be recognised quickly. He got athletes at the 1972 Olympic trials to wear Nike gear."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "litcharts-1972",
+            "litcharts-1973",
+            "complex"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Orders came in, easing the cash problem and giving Knight room with Nissho and his bank. A legal battle with Onitsuka followed, and Blue Ribbon later renamed itself Nike."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "litcharts-1972",
+            "litcharts-1973",
+            "complex"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "litcharts-1972",
+        "litcharts-1973",
+        "complex"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Knight came back",
+    "intro": "Knight's company nearly died because it depended on one supplier and one bank. His comeback was replacing both, while turning a distributor into a brand.",
+    "steps": [
+      {
+        "title": "He started a backup before the break",
+        "body": "He worked on Nike while still selling Onitsuka shoes.",
+        "sourceIds": [
+          "shortform-onitsuka",
+          "sneakerfreaker"
+        ]
+      },
+      {
+        "title": "He refused to sell control",
+        "body": "He turned down Onitsuka's proposal to buy 51%.",
+        "sourceIds": [
+          "sneakerfreaker"
+        ]
+      },
+      {
+        "title": "He raised money from his own network",
+        "body": "In 1971 Blue Ribbon sold debentures at $1 each.",
+        "sourceIds": [
+          "supersummary"
+        ]
+      },
+      {
+        "title": "He found a financier who understood trade",
+        "body": "Nissho Iwai paid off his bank debt and financed his growth.",
+        "sourceIds": [
+          "shortform-nissho"
+        ]
+      },
+      {
+        "title": "He made the brand visible fast",
+        "body": "Athletes wore Nike at the 1972 Olympic trials, and orders followed.",
+        "sourceIds": [
+          "litcharts-1972",
+          "litcharts-1973"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Selling someone else's brand is fragile",
+      "body": "Onitsuka could end Knight's business with one letter.",
+      "practice": "If you resell, start building something you own now."
+    },
+    {
+      "title": "Fast growth needs financing",
+      "body": "Blue Ribbon's sales outran its cash.",
+      "practice": "Model how much cash each extra dollar of sales ties up."
+    },
+    {
+      "title": "Find financiers who understand your business",
+      "body": "A trading company saw value a bank did not.",
+      "practice": "Look for funders who already work in your industry."
+    }
+  ],
+  "sources": [
+    {
+      "id": "proquest",
+      "title": "Nike timeline: from Blue Ribbon Sports to the world's largest sports brand",
+      "publisher": "ProQuest",
+      "year": "",
+      "type": "article",
+      "url": "https://www.proquest.com/docview/2713600490"
+    },
+    {
+      "id": "shortform-bowerman",
+      "title": "Bill Bowerman: Nike's Mad Scientist & Knight's Partner",
+      "publisher": "Shortform (summary of Shoe Dog)",
+      "year": "",
+      "type": "article",
+      "url": "https://www.shortform.com/blog/?p=1433"
+    },
+    {
+      "id": "shortform-onitsuka",
+      "title": "Nike and Onitsuka's Painful Relationship",
+      "publisher": "Shortform (summary of Shoe Dog)",
+      "year": "",
+      "type": "article",
+      "url": "https://www.shortform.com/blog/nike-and-onitsuka/"
+    },
+    {
+      "id": "shortform-nissho",
+      "title": "Nissho Iwai: Nike's Financial Savior",
+      "publisher": "Shortform (summary of Shoe Dog)",
+      "year": "",
+      "type": "article",
+      "url": "https://www.shortform.com/blog/nissho-iwai-nike-history/"
+    },
+    {
+      "id": "sneakerfreaker",
+      "title": "How Blue Ribbon Sports Turned into Nike",
+      "publisher": "Sneaker Freaker",
+      "year": "",
+      "type": "article",
+      "url": "https://sneakerfreaker.com/features/how-blue-ribbon-sports-turned-into-nike"
+    },
+    {
+      "id": "litcharts-1971",
+      "title": "Shoe Dog: 11. 1971",
+      "publisher": "LitCharts",
+      "year": "",
+      "type": "article",
+      "url": "https://litcharts.com/lit/shoe-dog/11-1971"
+    },
+    {
+      "id": "litcharts-1972",
+      "title": "Shoe Dog: 12. 1972",
+      "publisher": "LitCharts",
+      "year": "",
+      "type": "article",
+      "url": "https://litcharts.com/lit/shoe-dog/12-1972"
+    },
+    {
+      "id": "litcharts-1973",
+      "title": "Shoe Dog: 13. 1973",
+      "publisher": "LitCharts",
+      "year": "",
+      "type": "article",
+      "url": "https://litcharts.com/lit/shoe-dog/13-1973"
+    },
+    {
+      "id": "supersummary",
+      "title": "Shoe Dog, chapters 10–12",
+      "publisher": "SuperSummary",
+      "year": "",
+      "type": "article",
+      "url": "https://www.supersummary.com/shoe-dog/chapters-10-12"
+    },
+    {
+      "id": "bullock",
+      "title": "Phil Knight and Blue Ribbon Sports",
+      "publisher": "Lilach Bullock",
+      "year": "",
+      "type": "article",
+      "url": "https://www.lilachbullock.com/?p=91131"
+    },
+    {
+      "id": "nicekicks",
+      "title": "How Blue Ribbon Sports Became Nike",
+      "publisher": "Nice Kicks",
+      "year": "",
+      "type": "article",
+      "url": "https://www.nicekicks.com/how-blue-ribbon-sports-became-nike/"
+    },
+    {
+      "id": "complex",
+      "title": "The Nike Cortez lawsuit with Onitsuka Tiger",
+      "publisher": "Complex",
+      "year": "",
+      "type": "article",
+      "url": "https://www.complex.com/sneakers/a/brendan-dunne/nike-cortez-lawsuit-onitsuka-tiger-asics"
+    }
+  ],
+  "order": 23,
+  "wikipedia": "Phil Knight"
+}

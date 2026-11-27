@@ -1,0 +1,420 @@
+{
+  "slug": "tobias-lutke",
+  "name": "Tobias Lütke",
+  "wallName": "LÜTKE",
+  "initials": "TL",
+  "role": "Co-founder of Shopify",
+  "companies": [
+    "Snowdevil",
+    "Shopify"
+  ],
+  "industry": "E-commerce software",
+  "group": "D",
+  "status": "published",
+  "descriptor": "His online snowboard shop made only a few sales. The software he built to run it became Shopify.",
+  "lifespan": "b. 1981",
+  "portrait": {
+    "alt": "Initials of Tobias Lütke"
+  },
+  "failureTypes": [
+    "Business that didn't take off",
+    "No outside funding"
+  ],
+  "lessonTags": [
+    "Pivoting to the real product",
+    "Building your own tools",
+    "Listening to demand"
+  ],
+  "summary": "Tobias Lütke left school in Germany with poor grades but a gift for programming, and moved to Ottawa in 2002. In 2004 he and his partners started Snowdevil, an online snowboard shop, and because existing e-commerce software was clunky and expensive, he spent two months writing his own. The shop made a few sales, but other merchants wanted the software. The team set the snowboards aside and launched Shopify in 2006.",
+  "related": [
+    "melanie-perkins",
+    "drew-houston"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "ottawa",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "2002",
+      "headline": "Bad grades, good code",
+      "dek": "",
+      "years": "2002",
+      "sections": [
+        {
+          "paragraphs": [
+            "Lütke had a record of bad grades at school but had learned to program as a boy. He met his future wife, a Canadian, on a winter holiday in Canada."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "goethe",
+            "stacksync"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In 2002, at 22, he moved from Koblenz to Ottawa."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "goethe",
+            "stacksync"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "goethe",
+        "stacksync"
+      ]
+    },
+    {
+      "slug": "snowdevil",
+      "number": "02",
+      "title": "THE IDEA",
+      "kind": "story",
+      "kicker": "2004",
+      "headline": "An online snowboard shop",
+      "dek": "",
+      "years": "2004",
+      "sections": [
+        {
+          "paragraphs": [
+            "An avid snowboarder, Lütke wanted to sell snowboards online with partners Scott Lake and Daniel Weinand, starting from his garage."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "npr",
+            "goethe",
+            "svn",
+            "wikipedia"
+          ]
+        },
+        {
+          "paragraphs": [
+            "The e-commerce software available was clunky, expensive and aimed at big business, so he spent two months building his own, using Ruby on Rails."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "npr",
+            "goethe",
+            "svn",
+            "wikipedia"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Shop",
+          "value": "Snowdevil, 2004",
+          "status": "verified",
+          "sourceIds": [
+            "npr",
+            "goethe",
+            "svn",
+            "wikipedia"
+          ]
+        },
+        {
+          "label": "Time to build the store",
+          "value": "About two months",
+          "status": "recollection",
+          "sourceIds": [
+            "npr",
+            "goethe",
+            "svn",
+            "wikipedia"
+          ]
+        },
+        {
+          "label": "Built with",
+          "value": "Ruby on Rails",
+          "status": "verified",
+          "sourceIds": [
+            "npr",
+            "goethe",
+            "svn",
+            "wikipedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "npr",
+        "goethe",
+        "svn",
+        "wikipedia"
+      ]
+    },
+    {
+      "slug": "few-sales",
+      "number": "03",
+      "title": "THE STALL",
+      "kind": "story",
+      "kicker": "2004–2005",
+      "headline": "A few sales",
+      "dek": "",
+      "years": "2004–2005",
+      "sections": [
+        {
+          "paragraphs": [
+            "Snowdevil launched in 2004 and made a few sales. The store was modest.",
+            "Meanwhile, other online merchants were impressed by its software and asked to license it for their own stores."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "fortune",
+            "npr",
+            "taskade"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A modest online snowboard shop.",
+        "decision": "Build their own store software.",
+        "challenge": "The shop made only a few sales.",
+        "consequence": "Snowdevil was never going to be a big business.",
+        "response": "They noticed merchants wanted the software.",
+        "sourceIds": [
+          "fortune",
+          "npr",
+          "taskade"
+        ]
+      },
+      "sourceIds": [
+        "fortune",
+        "npr",
+        "taskade"
+      ]
+    },
+    {
+      "slug": "the-pivot",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "2005–2006",
+      "headline": "The software was the business",
+      "dek": "",
+      "years": "2005–2006",
+      "sections": [
+        {
+          "paragraphs": [
+            "It became obvious the software was more valuable than the snowboards. The founders came to believe the better opportunity was in selling the platform."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "tim",
+            "fortune",
+            "svn"
+          ]
+        },
+        {
+          "paragraphs": [
+            "They funded the shift with the small profit from snowboard sales and launched Shopify in 2006."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "tim",
+            "fortune",
+            "svn"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "The shop wasn't a disaster",
+          "body": "Snowdevil made sales and a small profit that funded Shopify. Its failure was that it could never be more than a modest business."
+        }
+      ],
+      "decision": {
+        "question": "Keep selling snowboards, or sell the software?",
+        "options": [
+          {
+            "label": "Keep the shop",
+            "note": "The original plan."
+          },
+          {
+            "label": "Sell the platform",
+            "note": "What other merchants were asking for.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Shopify launched in 2006, funded with snowboard profits.",
+        "status": "reported",
+        "sourceIds": [
+          "tim",
+          "fortune",
+          "svn"
+        ]
+      },
+      "sourceIds": [
+        "tim",
+        "fortune",
+        "svn"
+      ]
+    },
+    {
+      "slug": "shopify",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "2006–",
+      "headline": "The software he wished he'd found",
+      "dek": "",
+      "years": "2006–",
+      "sections": [
+        {
+          "paragraphs": [
+            "Lütke described Shopify as the software he had hoped to find in 2004 for Snowdevil."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "svn",
+            "taskade"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Shopify went public in 2015 and became one of the world's largest commerce platforms."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "svn",
+            "taskade"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "svn",
+        "taskade"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Lütke came back",
+    "intro": "Snowdevil never became a big shop. Lütke's comeback was noticing that the tool he'd built for himself was what people actually wanted.",
+    "steps": [
+      {
+        "title": "He built the tool he needed",
+        "body": "He wrote Snowdevil's store software himself.",
+        "sourceIds": [
+          "svn"
+        ]
+      },
+      {
+        "title": "He listened to unexpected demand",
+        "body": "Other merchants asked to license it.",
+        "sourceIds": [
+          "npr"
+        ]
+      },
+      {
+        "title": "He admitted the shop was the side show",
+        "body": "The team saw the software was worth more.",
+        "sourceIds": [
+          "tim"
+        ]
+      },
+      {
+        "title": "He bootstrapped the change",
+        "body": "Snowboard profits funded the shift.",
+        "sourceIds": [
+          "svn"
+        ]
+      },
+      {
+        "title": "He kept building for small merchants",
+        "body": "Shopify was the software he'd wanted in 2004.",
+        "sourceIds": [
+          "svn"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Watch what people ask to buy",
+      "body": "Merchants wanted the software, not the boards.",
+      "practice": "List anything customers have asked to buy that you don't sell."
+    },
+    {
+      "title": "Your internal tools may be the product",
+      "body": "Snowdevil's software became Shopify.",
+      "practice": "Ask whether any tool you built for yourself could help others."
+    },
+    {
+      "title": "A modest business can fund a better one",
+      "body": "Snowboard profits funded Shopify.",
+      "practice": "Decide how your current income could fund your next experiment."
+    }
+  ],
+  "sources": [
+    {
+      "id": "npr",
+      "title": "Shopify: Tobias Lütke (How I Built This)",
+      "publisher": "NPR",
+      "year": "2019",
+      "type": "interview",
+      "url": "https://www.npr.org/2019/08/02/747660923/shopify-tobias-l-tke"
+    },
+    {
+      "id": "fortune",
+      "title": "Shopify's e-commerce revolution",
+      "publisher": "Fortune",
+      "year": "2017",
+      "type": "article",
+      "url": "https://fortune.com/2017/03/15/shopify-ecommerce-revolution/"
+    },
+    {
+      "id": "goethe",
+      "title": "German Traces in Ottawa: Shopify",
+      "publisher": "Goethe-Institut",
+      "year": "",
+      "type": "article",
+      "url": "https://www.goethe.de/ins/ca/en/m/kul/ges/dsk/dso/21806467.html"
+    },
+    {
+      "id": "stacksync",
+      "title": "The Snowboard Shop That Became a $200B Company",
+      "publisher": "Stacksync",
+      "year": "2026",
+      "type": "article",
+      "url": "https://www.stacksync.com/blog/the-snowboard-shop-that-became-a-200b-company-the-origin-story-of-shopify"
+    },
+    {
+      "id": "svn",
+      "title": "Q&A with Tobias Lütke of Shopify",
+      "publisher": "Signal v. Noise (37signals)",
+      "year": "",
+      "type": "interview",
+      "url": "https://signalvnoise.com/posts/2378-qa-with-tobias-ltke-of-shopify"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Tobias Lütke",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Tobias_L%C3%BCtke"
+    },
+    {
+      "id": "taskade",
+      "title": "History of Shopify",
+      "publisher": "Taskade",
+      "year": "2026",
+      "type": "article",
+      "url": "https://www.taskade.com/blog/history-of-shopify"
+    },
+    {
+      "id": "tim",
+      "title": "Tobi Lütke on The Tim Ferriss Show",
+      "publisher": "Tim Ferriss",
+      "year": "",
+      "type": "interview",
+      "url": "https://tim.blog/?p=42830"
+    }
+  ],
+  "order": 38,
+  "wikipedia": "Tobias Lütke"
+}

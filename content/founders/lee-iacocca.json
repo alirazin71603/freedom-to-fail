@@ -1,0 +1,466 @@
+{
+  "slug": "lee-iacocca",
+  "name": "Lee Iacocca",
+  "wallName": "IACOCCA",
+  "initials": "LI",
+  "role": "Executive — president of Ford, later chairman and CEO of Chrysler (not a founder)",
+  "companies": [
+    "Ford",
+    "Chrysler"
+  ],
+  "industry": "Automotive",
+  "group": "E",
+  "status": "published",
+  "descriptor": "Fired by Henry Ford II in a year Ford made $2 billion. He took over Chrysler as it neared bankruptcy.",
+  "lifespan": "1924–2019",
+  "portrait": {
+    "alt": "Initials of Lee Iacocca"
+  },
+  "failureTypes": [
+    "Fired",
+    "Company near bankruptcy",
+    "Public bailout"
+  ],
+  "lessonTags": [
+    "Turnarounds",
+    "Persuading government",
+    "Right product for the moment"
+  ],
+  "summary": "Lee Iacocca spent 32 years at Ford, championed the Mustang, and became company president. In July 1978 Henry Ford II fired him, despite a $2 billion profit that year. Within months Iacocca took over Chrysler, the weakest of Detroit's Big Three and close to bankruptcy. When banks turned him down, he and the autoworkers' union persuaded Congress to guarantee $1.5 billion in loans. Chrysler launched fuel-efficient K-cars and later the minivan, and repaid the loans seven years early.",
+  "researchNotes": [
+    "Iacocca was a turnaround executive, not the founder of Chrysler. He is included because his firing and Chrysler's rescue are a well-documented comeback.",
+    "Sources give $1.5 billion as the guarantee authorised and about $1.2 billion as the amount Chrysler actually borrowed.",
+    "Iacocca's record at Ford also included the Ford Pinto, whose fuel-tank safety problems became a major scandal; it is outside this case study's scope."
+  ],
+  "related": [
+    "henry-ford",
+    "howard-schultz"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "ford",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1946–1970",
+      "headline": "From trainee to Ford president",
+      "dek": "",
+      "years": "1946–1970",
+      "sections": [
+        {
+          "paragraphs": [
+            "Iacocca joined Ford in 1946 as an engineering trainee, switched to sales and marketing, and rose fast. His team launched the Mustang in 1964, which set a first-year sales record.",
+            "In 1970 he became president of Ford Motor Company."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "detroit",
+            "wharton",
+            "pbs"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Joined Ford",
+          "value": "1946",
+          "status": "verified",
+          "sourceIds": [
+            "detroit",
+            "wharton",
+            "pbs"
+          ]
+        },
+        {
+          "label": "Mustang launched",
+          "value": "1964",
+          "status": "verified",
+          "sourceIds": [
+            "detroit",
+            "wharton",
+            "pbs"
+          ]
+        },
+        {
+          "label": "Became president",
+          "value": "1970",
+          "status": "verified",
+          "sourceIds": [
+            "detroit",
+            "wharton",
+            "pbs"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "detroit",
+        "wharton",
+        "pbs"
+      ]
+    },
+    {
+      "slug": "fired",
+      "number": "02",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "1978",
+      "headline": "Fired in a $2 billion year",
+      "dek": "",
+      "years": "1978",
+      "sections": [
+        {
+          "paragraphs": [
+            "Iacocca clashed with Henry Ford II over future car designs and personality. Ford had rejected ideas he championed, including the cars that became the K-car and the minivan."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "wharton-article",
+            "wikipedia",
+            "autoblog"
+          ]
+        },
+        {
+          "paragraphs": [
+            "On 13 July 1978 he was fired, even though the company posted a $2 billion profit that year, ending 32 years at Ford."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wharton-article",
+            "wikipedia",
+            "autoblog"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "Ford's president, clashing with Henry Ford II.",
+        "decision": "Keep pushing designs Ford rejected.",
+        "challenge": "He was fired in July 1978.",
+        "consequence": "32 years at Ford ended, despite a $2 billion profit that year.",
+        "response": "He took over Chrysler within months.",
+        "sourceIds": [
+          "wharton-article",
+          "wikipedia",
+          "autoblog"
+        ]
+      },
+      "sourceIds": [
+        "wharton-article",
+        "wikipedia",
+        "autoblog"
+      ]
+    },
+    {
+      "slug": "chrysler",
+      "number": "03",
+      "title": "THE NEXT FIGHT",
+      "kind": "story",
+      "kicker": "1978–1979",
+      "headline": "Taking over the weakest of the Big Three",
+      "dek": "",
+      "years": "1978–1979",
+      "sections": [
+        {
+          "paragraphs": [
+            "Months later, Iacocca took over Chrysler. Hurt by the 1973 oil crisis, it was the weakest of the Big Three and near bankruptcy.",
+            "Banks turned him down."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wharton",
+            "autoblog",
+            "pbs"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "honesty",
+          "title": "Not a founder",
+          "body": "Iacocca was a turnaround executive. He is included because his firing and Chrysler's rescue are a well-documented comeback. The Ford Pinto's safety scandal is outside this case study."
+        }
+      ],
+      "decision": {
+        "question": "Retire after being fired, or take on Chrysler?",
+        "options": [
+          {
+            "label": "Step away",
+            "note": "Leave with his reputation."
+          },
+          {
+            "label": "Take over Chrysler",
+            "note": "Rescue the weakest of the Big Three.",
+            "chosen": true
+          }
+        ],
+        "outcome": "He secured federal loan guarantees and launched the K-car.",
+        "status": "verified",
+        "sourceIds": [
+          "wharton",
+          "autoblog",
+          "pbs"
+        ]
+      },
+      "sourceIds": [
+        "wharton",
+        "autoblog",
+        "pbs"
+      ]
+    },
+    {
+      "slug": "congress",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1979–1980",
+      "headline": "Persuading Congress",
+      "dek": "",
+      "years": "1979–1980",
+      "sections": [
+        {
+          "paragraphs": [
+            "Iacocca and the United Auto Workers persuaded the government that Chrysler was too important to the economy to fail. President Carter signed the Chrysler Corporation Loan Guarantee Act in 1979, guaranteeing $1.5 billion in loans.",
+            "UAW president Douglas Fraser later joined Chrysler's board as part of the revival plan."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wharton-podcast",
+            "pbs",
+            "bi",
+            "wharton-article"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Loan guarantees",
+          "value": "$1.5 billion",
+          "status": "verified",
+          "sourceIds": [
+            "wharton-podcast",
+            "pbs",
+            "bi",
+            "wharton-article"
+          ]
+        },
+        {
+          "label": "Signed by",
+          "value": "President Carter, 1979",
+          "status": "verified",
+          "sourceIds": [
+            "wharton-podcast",
+            "pbs",
+            "bi",
+            "wharton-article"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wharton-podcast",
+        "pbs",
+        "bi",
+        "wharton-article"
+      ]
+    },
+    {
+      "slug": "k-car",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1981–1984",
+      "headline": "Repaid seven years early",
+      "dek": "",
+      "years": "1981–1984",
+      "sections": [
+        {
+          "paragraphs": [
+            "The basic Dodge Aries and Plymouth Reliant K-cars were affordable, fuel-efficient and seated six; in 1981 they took 20% of the compact car market. Chrysler then launched the minivan.",
+            "In 1983 Chrysler repaid its government-backed loans, with interest, seven years early. By 1984 it made more than $2.4 billion in profit."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "pbs",
+            "bi",
+            "autoblog"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "If you can find a better car, buy it!",
+        "speaker": "Lee Iacocca",
+        "context": "Chrysler TV advertising slogan",
+        "sourceId": "pbs"
+      },
+      "facts": [
+        {
+          "label": "K-car share of compact market, 1981",
+          "value": "20%",
+          "status": "reported",
+          "sourceIds": [
+            "pbs",
+            "bi",
+            "autoblog"
+          ]
+        },
+        {
+          "label": "Loans repaid",
+          "value": "1983, seven years early",
+          "status": "verified",
+          "sourceIds": [
+            "pbs",
+            "bi",
+            "autoblog"
+          ]
+        },
+        {
+          "label": "1984 profit",
+          "value": "Over $2.4 billion",
+          "status": "verified",
+          "sourceIds": [
+            "pbs",
+            "bi",
+            "autoblog"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "pbs",
+        "bi",
+        "autoblog"
+      ],
+      "photo": {
+        "file": "1981 Plymouth Reliant (31402050000).jpg",
+        "alt": "A 1981 Plymouth Reliant K-car at the Walter P. Chrysler Museum",
+        "caption": "A 1981 Plymouth Reliant, one of the K-cars that helped save Chrysler (photographed 2016)."
+      }
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Iacocca came back",
+    "intro": "Fired from the company he'd given 32 years, Iacocca took on a bigger challenge, and rescued it with a public argument and the right cars for an oil-shocked market.",
+    "steps": [
+      {
+        "title": "He took the harder job quickly",
+        "body": "He joined Chrysler months after his firing.",
+        "sourceIds": [
+          "autoblog"
+        ]
+      },
+      {
+        "title": "He built an unlikely alliance",
+        "body": "He worked with the UAW to make the case to Washington.",
+        "sourceIds": [
+          "pbs",
+          "wharton-article"
+        ]
+      },
+      {
+        "title": "He argued Chrysler mattered to everyone",
+        "body": "He framed it as too important to fail.",
+        "sourceIds": [
+          "wharton-podcast"
+        ]
+      },
+      {
+        "title": "He built cars for the moment",
+        "body": "Fuel-efficient K-cars fit post-oil-crisis buyers.",
+        "sourceIds": [
+          "pbs"
+        ]
+      },
+      {
+        "title": "He used ideas Ford had rejected",
+        "body": "The minivan he'd pushed at Ford became a hit at Chrysler.",
+        "sourceIds": [
+          "wikipedia"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Rejected ideas can live elsewhere",
+      "body": "Ford's rejected minivan became Chrysler's success.",
+      "practice": "Keep a file of good ideas your current employer turned down."
+    },
+    {
+      "title": "Stakeholders can become allies",
+      "body": "The union helped secure the loan guarantees.",
+      "practice": "List groups who'd lose if you failed, and ask them for help."
+    },
+    {
+      "title": "Match the product to the moment",
+      "body": "K-cars met demand for fuel efficiency.",
+      "practice": "Ask what your customers need most right now, not five years ago."
+    }
+  ],
+  "sources": [
+    {
+      "id": "detroit",
+      "title": "Iacocca, Lee",
+      "publisher": "Detroit Historical Society, Encyclopedia of Detroit",
+      "year": "",
+      "type": "archive",
+      "url": "https://detroithistorical.org/node/416"
+    },
+    {
+      "id": "wharton",
+      "title": "Lee Iacocca's legacy",
+      "publisher": "Knowledge at Wharton",
+      "year": "2019",
+      "type": "article",
+      "url": "https://knowledge.wharton.upenn.edu/?p=18515"
+    },
+    {
+      "id": "wharton-article",
+      "title": "Lee Iacocca's legacy (article)",
+      "publisher": "Knowledge at Wharton",
+      "year": "2019",
+      "type": "article",
+      "url": "https://knowledge.wharton.upenn.edu/article/lee-iacoccas-legacy/"
+    },
+    {
+      "id": "wharton-podcast",
+      "title": "Lee Iacocca's legacy (podcast)",
+      "publisher": "Knowledge at Wharton",
+      "year": "2019",
+      "type": "interview",
+      "url": "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/lee-iacoccas-legacy/"
+    },
+    {
+      "id": "pbs",
+      "title": "Lee Iacocca, blunt-talking engineer of Chrysler's turnaround, dies at 94",
+      "publisher": "PBS NewsHour (AP)",
+      "year": "2019",
+      "type": "article",
+      "url": "https://www.pbs.org/newshour/nation/lee-iacocca-blunt-talking-engineer-of-chryslers-turnaround-dies-at-94"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Lee Iacocca",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Lee_Iacocca"
+    },
+    {
+      "id": "autoblog",
+      "title": "Lee Iacocca facts",
+      "publisher": "Autoblog (AP)",
+      "year": "2019",
+      "type": "article",
+      "url": "https://www.autoblog.com/2019/07/03/lee-iacocca-facts/"
+    },
+    {
+      "id": "bi",
+      "title": "Lee Iacocca, the auto industry titan who saved Chrysler from bankruptcy, has died",
+      "publisher": "Business Insider India",
+      "year": "2019",
+      "type": "article",
+      "url": "https://www.businessinsider.in/miscellaneous/lee-iacocca-the-auto-industry-titan-who-saved-chrysler-from-bankruptcy-and-launched-the-ford-mustang-has-died-heres-a-look-at-his-incredible-life-and-career/slidelist/70099293.cms"
+    }
+  ],
+  "order": 41,
+  "wikipedia": "Lee Iacocca"
+}

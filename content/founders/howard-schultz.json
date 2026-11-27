@@ -1,0 +1,424 @@
+{
+  "slug": "howard-schultz",
+  "name": "Howard Schultz",
+  "wallName": "SCHULTZ",
+  "initials": "HS",
+  "role": "Founder of Il Giornale; bought Starbucks in 1987 and led it as CEO (not Starbucks' original founder)",
+  "companies": [
+    "Il Giornale",
+    "Starbucks"
+  ],
+  "industry": "Food & beverage",
+  "group": "A",
+  "status": "published",
+  "descriptor": "Starbucks' owners said no to his espresso-bar idea. He left, pitched 242 people, and bought the company two years later.",
+  "lifespan": "b. 1953",
+  "portrait": {
+    "alt": "Initials of Howard Schultz"
+  },
+  "failureTypes": [
+    "Idea rejected by employer",
+    "Investor rejection",
+    "Deal nearly lost"
+  ],
+  "lessonTags": [
+    "Proving the concept small",
+    "Persistence in fundraising",
+    "Buying your former employer"
+  ],
+  "summary": "Howard Schultz joined Starbucks in 1982, when it sold coffee beans, and wanted to turn it into Italian-style espresso bars. The founders turned him down, so he left and started Il Giornale. By his own count, 217 of the 242 people he asked for money said no. In 1987 Il Giornale bought Starbucks for $3.8 million, and Schultz grew it to about 2,800 locations by 2000.",
+  "researchNotes": [
+    "The '242 people, 217 said no' figure comes from Schultz's own book, Pour Your Heart Into It, and is labelled as recollection.",
+    "Schultz did not found Starbucks; he bought it in 1987."
+  ],
+  "related": [
+    "ray-kroc",
+    "colonel-sanders"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "the-idea",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1982–1985",
+      "headline": "An espresso-bar idea his bosses rejected",
+      "dek": "",
+      "years": "1982–1985",
+      "sections": [
+        {
+          "paragraphs": [
+            "Schultz began working at Starbucks in 1982, when the company was mainly a coffee roaster and bean seller.",
+            "He wanted to recreate the Italian espresso-bar experience. In 1985, after the founders rejected the idea, he left to start his own coffee company."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "bi"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Stay at Starbucks, or leave to build the espresso bars himself?",
+        "options": [
+          {
+            "label": "Stay",
+            "note": "A secure job at a company he loved."
+          },
+          {
+            "label": "Leave and start Il Giornale",
+            "note": "Raise money for an idea his bosses rejected.",
+            "chosen": true
+          }
+        ],
+        "outcome": "He left in 1985 and opened Il Giornale in 1986.",
+        "status": "verified",
+        "sourceIds": [
+          "wikipedia",
+          "bi"
+        ]
+      },
+      "sourceIds": [
+        "wikipedia",
+        "bi"
+      ],
+      "photo": {
+        "file": "Original Starbucks.jpg",
+        "alt": "The storefront of the original Starbucks at Pike Place Market",
+        "caption": "The Pike Place Market Starbucks in Seattle, the company's second location from 1976, photographed in 2005."
+      }
+    },
+    {
+      "slug": "il-giornale",
+      "number": "02",
+      "title": "THE REJECTIONS",
+      "kind": "story",
+      "kicker": "1985–1986",
+      "headline": "242 pitches, 217 no's",
+      "dek": "",
+      "years": "1985–1986",
+      "sections": [
+        {
+          "paragraphs": [
+            "Schultz needed more than $1.6 million to launch Il Giornale. Starbucks itself invested $150,000, and a local doctor put in $100,000."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "bi",
+            "wikipedia",
+            "stmu"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In his own words, he spoke to 242 people over a year and 217 of them said no. The first Il Giornale opened in April 1986 in a downtown Seattle office tower."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "bi",
+            "wikipedia",
+            "stmu"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "I spoke to 242 people, and 217 of them said no.",
+        "speaker": "Howard Schultz",
+        "context": "Pour Your Heart Into It",
+        "sourceId": "bi"
+      },
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "Whose numbers these are",
+          "body": "The '242 people, 217 said no' figure comes from Schultz's own book, Pour Your Heart Into It, and is shown as his account."
+        }
+      ],
+      "facts": [
+        {
+          "label": "Needed",
+          "value": "More than $1.6 million",
+          "status": "reported",
+          "sourceIds": [
+            "bi",
+            "wikipedia",
+            "stmu"
+          ]
+        },
+        {
+          "label": "People pitched",
+          "value": "242",
+          "status": "recollection",
+          "sourceIds": [
+            "bi",
+            "wikipedia",
+            "stmu"
+          ]
+        },
+        {
+          "label": "Said no",
+          "value": "217",
+          "status": "recollection",
+          "sourceIds": [
+            "bi",
+            "wikipedia",
+            "stmu"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "bi",
+        "wikipedia",
+        "stmu"
+      ]
+    },
+    {
+      "slug": "the-deal",
+      "number": "03",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1987",
+      "headline": "Buying the company that turned him down",
+      "dek": "",
+      "years": "1987",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1987 Starbucks' owners decided to sell their retail business. Schultz was given 60 days to raise the money. About 30 days in, one of his own Il Giornale investors made a rival all-cash offer."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "yahoo",
+            "bi",
+            "wikipedia"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Schultz kept the deal. In August 1987 Il Giornale bought Starbucks for $3.8 million and he became its CEO, rebranding his stores under the Starbucks name."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "yahoo",
+            "bi",
+            "wikipedia"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "Starbucks' owners selling their retail business.",
+        "decision": "Raise the money in 60 days.",
+        "challenge": "One of his own investors made a rival all-cash offer.",
+        "consequence": "The deal nearly slipped away.",
+        "response": "Schultz held on, and Il Giornale bought Starbucks for $3.8 million.",
+        "sourceIds": [
+          "yahoo",
+          "bi",
+          "wikipedia"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Time to raise the money",
+          "value": "60 days",
+          "status": "reported",
+          "sourceIds": [
+            "yahoo",
+            "bi",
+            "wikipedia"
+          ]
+        },
+        {
+          "label": "Price",
+          "value": "$3.8 million",
+          "status": "verified",
+          "sourceIds": [
+            "yahoo",
+            "bi",
+            "wikipedia"
+          ]
+        },
+        {
+          "label": "Closed",
+          "value": "August 1987",
+          "status": "verified",
+          "sourceIds": [
+            "yahoo",
+            "bi",
+            "wikipedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "yahoo",
+        "bi",
+        "wikipedia"
+      ]
+    },
+    {
+      "slug": "the-growth",
+      "number": "04",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1987–2000",
+      "headline": "From a handful of stores to 2,800",
+      "dek": "",
+      "years": "1987–2000",
+      "sections": [
+        {
+          "paragraphs": [
+            "Under Schultz, Starbucks expanded across the United States. By 2000 it had grown to about 2,800 locations.",
+            "That year he handed the CEO role to his chief financial officer and became chief global strategist to lead international expansion."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "entrepreneur"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "entrepreneur"
+      ]
+    },
+    {
+      "slug": "the-return",
+      "number": "05",
+      "title": "THE COMEBACK",
+      "kind": "story",
+      "kicker": "2008–2016",
+      "headline": "Coming back to fix it",
+      "dek": "",
+      "years": "2008–2016",
+      "sections": [
+        {
+          "paragraphs": [
+            "Schultz later returned as CEO when the company struggled, and stepped down again in 2016.",
+            "On leaving, he said the differences between then and now could not be greater."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "entrepreneur"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "entrepreneur"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Schultz came back",
+    "intro": "Schultz's breakthrough came from proving his idea on a small scale, then buying the company that had rejected it.",
+    "steps": [
+      {
+        "title": "He left instead of waiting",
+        "body": "When Starbucks' founders rejected his espresso-bar idea in 1985, he left to start his own company.",
+        "sourceIds": [
+          "bi"
+        ]
+      },
+      {
+        "title": "He took money from the people who said no",
+        "body": "Starbucks itself invested $150,000 in Il Giornale.",
+        "sourceIds": [
+          "wikipedia"
+        ]
+      },
+      {
+        "title": "He kept pitching",
+        "body": "He raised the rest from the 25 of 242 people who said yes.",
+        "sourceIds": [
+          "bi"
+        ]
+      },
+      {
+        "title": "He proved the concept first",
+        "body": "Il Giornale's coffee bars showed the model worked before he bid for Starbucks.",
+        "sourceIds": [
+          "stmu",
+          "fortune"
+        ]
+      },
+      {
+        "title": "He held the deal together",
+        "body": "When an investor tried to take the deal, he still closed the $3.8 million purchase in 1987.",
+        "sourceIds": [
+          "yahoo",
+          "bi"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "A no from your employer is information",
+      "body": "Starbucks' founders didn't want espresso bars. The market did.",
+      "practice": "If your company rejects an idea you believe in, test it cheaply outside."
+    },
+    {
+      "title": "Fundraising is a numbers game",
+      "body": "Schultz needed 242 conversations to find 25 investors.",
+      "practice": "Track every pitch and what you change after each 'no'."
+    },
+    {
+      "title": "Small proof beats big promises",
+      "body": "Il Giornale showed the model working.",
+      "practice": "Build the smallest version that proves your idea before asking for the big money."
+    }
+  ],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Howard Schultz",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://www.wikipedia.org/wiki/Howard_Schultz"
+    },
+    {
+      "id": "bi",
+      "title": "The incredible rags-to-riches story of Starbucks billionaire Howard Schultz",
+      "publisher": "Business Insider India",
+      "year": "",
+      "type": "article",
+      "url": "https://www.businessinsider.in/retail/the-incredible-rags-to-riches-story-of-starbucks-billionaire-howard-schultz/slidelist/49487901.cms"
+    },
+    {
+      "id": "stmu",
+      "title": "Howard Schultz: Brewing a Multibillion-Dollar Empire",
+      "publisher": "StMU Research Scholars",
+      "year": "",
+      "type": "article",
+      "url": "https://stmuscholars.org/howard-schultz-brewing-a-multibillion-dollar-empire/comment-page-2"
+    },
+    {
+      "id": "yahoo",
+      "title": "The story of how Bill Gates's dad saved Starbucks",
+      "publisher": "Yahoo Finance",
+      "year": "2018",
+      "type": "article",
+      "url": "https://au.finance.yahoo.com/news/story-bill-gates-dad-saved-starbucks-165517341.html",
+      "author": "Julia La Roche"
+    },
+    {
+      "id": "entrepreneur",
+      "title": "How Howard Schultz Turned an Entry-Level Sales Job Into a Coffee Empire",
+      "publisher": "Entrepreneur",
+      "year": "",
+      "type": "article",
+      "url": "https://entrepreneur.com/leadership/how-howard-schultz-turned-an-entry-level-sales-job-into-a/378555"
+    },
+    {
+      "id": "fortune",
+      "title": "Howard Schultz's advice for young people",
+      "publisher": "Fortune",
+      "year": "2024",
+      "type": "article",
+      "url": "https://fortune.com/2024/11/10/howard-schultz-chairman-starbucks-advice/"
+    }
+  ],
+  "order": 10,
+  "wikipedia": "Howard Schultz"
+}

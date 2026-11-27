@@ -1,0 +1,424 @@
+{
+  "slug": "drew-houston",
+  "name": "Drew Houston",
+  "wallName": "HOUSTON",
+  "initials": "DH",
+  "role": "Co-founder of Dropbox (with Arash Ferdowsi)",
+  "companies": [
+    "Accolade Online",
+    "Dropbox"
+  ],
+  "industry": "Software",
+  "group": "D",
+  "status": "published",
+  "descriptor": "Y Combinator rejected his first startup. Two years later he forgot his USB drive on a bus and started Dropbox.",
+  "lifespan": "b. 1983",
+  "portrait": {
+    "alt": "Initials of Drew Houston"
+  },
+  "failureTypes": [
+    "Accelerator rejection",
+    "Burnout",
+    "Stalled first company"
+  ],
+  "lessonTags": [
+    "Solving your own frustration",
+    "Demo before product",
+    "Second applications"
+  ],
+  "summary": "Drew Houston started an online SAT-prep company, Accolade, while at MIT, and applied with it to Y Combinator's first batch in 2005. He was rejected, and later burned out on the company. In 2007, riding a bus from Boston to New York, he realised he had forgotten his thumb drive again. He started building Dropbox, made a short demo video to apply to Y Combinator, and got in. Dropbox later became Y Combinator's first company to go public.",
+  "related": [
+    "jan-koum",
+    "stewart-butterfield"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "accolade",
+      "number": "01",
+      "title": "THE FIRST COMPANY",
+      "kind": "story",
+      "kicker": "2004–2006",
+      "headline": "Online SAT prep",
+      "dek": "",
+      "years": "2004–2006",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 2004 Houston launched Accolade, an online SAT-prep company, noticing that the SAT was changing and nobody had built a good online course."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "yc-app",
+            "yc-interview",
+            "launchrock",
+            "sequoia"
+          ]
+        },
+        {
+          "paragraphs": [
+            "His YC application later described it as profitable, but he had to work on it across different computers, and eventually burned out on it."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "yc-app",
+            "yc-interview",
+            "launchrock",
+            "sequoia"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "Profitable, and still burned out",
+          "body": "Houston's YC application described Accolade as profitable. He still burned out on it, which is part of why he moved on."
+        }
+      ],
+      "sourceIds": [
+        "yc-app",
+        "yc-interview",
+        "launchrock",
+        "sequoia"
+      ]
+    },
+    {
+      "slug": "rejected",
+      "number": "02",
+      "title": "THE REJECTION",
+      "kind": "story",
+      "kicker": "2005",
+      "headline": "Turned down by Y Combinator",
+      "dek": "",
+      "years": "2005",
+      "sections": [
+        {
+          "paragraphs": [
+            "Houston applied with the SAT-prep company to Y Combinator's very first batch in 2005. It was rejected.",
+            "He went to work as a software engineer at Bit9."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "bi-interview",
+            "bi-nl",
+            "buildd"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "bi-interview",
+        "bi-nl",
+        "buildd"
+      ]
+    },
+    {
+      "slug": "the-bus",
+      "number": "03",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "2006–2007",
+      "headline": "The forgotten thumb drive",
+      "dek": "",
+      "years": "2006–2007",
+      "sections": [
+        {
+          "paragraphs": [
+            "Riding the Chinatown bus from Boston to New York, he found he had forgotten his thumb drive and couldn't work. He was frustrated with himself because it kept happening.",
+            "He had started prototyping a syncing tool around November 2006. On the bus, he began writing the code that became Dropbox."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "bi-bus",
+            "launchrock",
+            "yc-interview"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "My God, I never want to have this problem again.",
+        "speaker": "Drew Houston",
+        "context": "recalling the bus ride",
+        "sourceId": "bi-bus"
+      },
+      "breakdown": {
+        "situation": "An engineer working across several computers.",
+        "decision": "Carry files on a thumb drive.",
+        "challenge": "He kept forgetting it.",
+        "consequence": "He lost a whole bus journey's work time.",
+        "response": "He started writing code to sync files automatically.",
+        "sourceIds": [
+          "bi-bus",
+          "launchrock",
+          "yc-interview"
+        ]
+      },
+      "sourceIds": [
+        "bi-bus",
+        "launchrock",
+        "yc-interview"
+      ]
+    },
+    {
+      "slug": "demo-video",
+      "number": "04",
+      "title": "THE SECOND TRY",
+      "kind": "story",
+      "kicker": "2007",
+      "headline": "A demo video instead of a product",
+      "dek": "",
+      "years": "2007",
+      "sections": [
+        {
+          "paragraphs": [
+            "Houston made a demo video, initially just to get into Y Combinator, and posted it on Hacker News titled 'My YC app: Dropbox – Throw away your USB drive'.",
+            "He found a co-founder, Arash Ferdowsi, and the two flew out to the interview in Mountain View. They got in."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "yc-interview",
+            "jarvis",
+            "sequoia"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Describe Dropbox in the application, or show it?",
+        "options": [
+          {
+            "label": "Write a description",
+            "note": "The usual approach."
+          },
+          {
+            "label": "Make a short demo video",
+            "note": "Let people see it work.",
+            "chosen": true
+          }
+        ],
+        "outcome": "The video spread on Hacker News and Dropbox got into Y Combinator.",
+        "status": "verified",
+        "sourceIds": [
+          "yc-interview",
+          "jarvis",
+          "sequoia"
+        ]
+      },
+      "sourceIds": [
+        "yc-interview",
+        "jarvis",
+        "sequoia"
+      ]
+    },
+    {
+      "slug": "ipo",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "2007–2018",
+      "headline": "Y Combinator's first IPO",
+      "dek": "",
+      "years": "2007–2018",
+      "sections": [
+        {
+          "paragraphs": [
+            "Dropbox grew by spreading from user to user. Steve Jobs told Houston Dropbox was a feature, not a product."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "sequoia",
+            "yukai",
+            "bi-nl"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In 2018 Dropbox went public, the first Y Combinator company to do so."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "sequoia",
+            "yukai",
+            "bi-nl"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sequoia",
+        "yukai",
+        "bi-nl"
+      ],
+      "facts": [
+        {
+          "label": "Y Combinator rejected Accolade",
+          "value": "2005",
+          "status": "verified",
+          "sourceIds": [
+            "bi-interview",
+            "bi-nl"
+          ]
+        },
+        {
+          "label": "Dropbox accepted into YC",
+          "value": "2007",
+          "status": "verified",
+          "sourceIds": [
+            "yc-interview",
+            "sequoia"
+          ]
+        },
+        {
+          "label": "Went public",
+          "value": "2018, YC's first IPO",
+          "status": "verified",
+          "sourceIds": [
+            "bi-nl"
+          ]
+        }
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Houston came back",
+    "intro": "Houston's first company stalled and his first accelerator application failed. He came back by solving his own daily frustration and showing it, rather than describing it.",
+    "steps": [
+      {
+        "title": "He took a job and kept building on the side",
+        "body": "He worked at Bit9 while prototyping.",
+        "sourceIds": [
+          "buildd",
+          "launchrock"
+        ]
+      },
+      {
+        "title": "He solved a problem he had every week",
+        "body": "Forgetting his thumb drive became the product.",
+        "sourceIds": [
+          "bi-bus"
+        ]
+      },
+      {
+        "title": "He showed instead of explaining",
+        "body": "A short demo video sold the idea.",
+        "sourceIds": [
+          "yc-interview",
+          "jarvis"
+        ]
+      },
+      {
+        "title": "He aimed the demo at the right audience",
+        "body": "He posted it on Hacker News, where YC's founders read.",
+        "sourceIds": [
+          "jarvis"
+        ]
+      },
+      {
+        "title": "He found a co-founder before reapplying",
+        "body": "He and Arash Ferdowsi applied together and got in.",
+        "sourceIds": [
+          "sequoia"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Your own repeated frustration is a signal",
+      "body": "Houston kept forgetting his drive.",
+      "practice": "Note a problem you've hit three times this month."
+    },
+    {
+      "title": "A demo can beat a pitch deck",
+      "body": "A few minutes of video got Dropbox noticed.",
+      "practice": "Record a two-minute screen demo of your idea before building it fully."
+    },
+    {
+      "title": "Rejection with one idea isn't rejection of you",
+      "body": "YC turned down Accolade, then accepted Dropbox.",
+      "practice": "If rejected, ask whether the idea or the person was the problem."
+    }
+  ],
+  "sources": [
+    {
+      "id": "yc-app",
+      "title": "Dropbox's original YC application",
+      "publisher": "Y Combinator",
+      "year": "2007",
+      "type": "archive",
+      "url": "https://www.ycombinator.com/apply/dropbox"
+    },
+    {
+      "id": "yc-interview",
+      "title": "Drew Houston interview (Y Combinator)",
+      "publisher": "Y Combinator (transcript)",
+      "year": "",
+      "type": "interview",
+      "url": "https://transcript.lol/read/youtube/%40ycombinator/64c68fa29944650af74e42c4?view=qanda"
+    },
+    {
+      "id": "launchrock",
+      "title": "Drew Houston: Staying Cool",
+      "publisher": "Launchrock",
+      "year": "",
+      "type": "interview",
+      "url": "https://www.launchrock.com/library/founder-stories/drew-houston"
+    },
+    {
+      "id": "sequoia",
+      "title": "Crucible Moments: Dropbox ft. Drew Houston",
+      "publisher": "Sequoia Capital",
+      "year": "",
+      "type": "interview",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-dropbox"
+    },
+    {
+      "id": "bi-interview",
+      "title": "Dropbox founder reveals how he built a $10 billion company in his 20s",
+      "publisher": "Business Insider India",
+      "year": "2017",
+      "type": "interview",
+      "url": "https://www.businessinsider.in/Dropbox-founder-reveals-how-he-built-a-10-billion-company-in-his-20s-even-though-Steve-Jobs-told-him-Apple-would-destroy-it/articleshow/59114782.cms"
+    },
+    {
+      "id": "bi-bus",
+      "title": "'I had no idea what it would become': Drew Houston remembers laying the groundwork for Dropbox on a bus",
+      "publisher": "Business Insider India",
+      "year": "2017",
+      "type": "article",
+      "url": "https://businessinsider.in/i-had-no-idea-what-it-would-become-drew-houston-remembers-laying-the-groundwork-for-dropbox-on-a-bus/articleshow/59131757.cms"
+    },
+    {
+      "id": "bi-nl",
+      "title": "How Drew Houston created Dropbox",
+      "publisher": "Business Insider",
+      "year": "2018",
+      "type": "article",
+      "url": "https://www.businessinsider.nl/how-drew-houston-created-dropbox-2018-1/"
+    },
+    {
+      "id": "buildd",
+      "title": "Drew Houston founder story",
+      "publisher": "Buildd",
+      "year": "",
+      "type": "article",
+      "url": "https://buildd.co/startup/founder-stories/drew-houston"
+    },
+    {
+      "id": "jarvis",
+      "title": "Dropbox doing things that don't scale",
+      "publisher": "Alexander Jarvis",
+      "year": "",
+      "type": "article",
+      "url": "https://www.alexanderjarvis.com/dropbox-doing-things-that-dont-scale/"
+    },
+    {
+      "id": "yukai",
+      "title": "Drew Houston: OP Hero",
+      "publisher": "Yu-kai Chou",
+      "year": "",
+      "type": "article",
+      "url": "https://yukaichou.com/10000-hours-of-play/drew-houston-op-hero-10k-hp/"
+    }
+  ],
+  "order": 32,
+  "wikipedia": "Drew Houston"
+}

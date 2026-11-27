@@ -1,0 +1,407 @@
+{
+  "slug": "reid-hoffman",
+  "name": "Reid Hoffman",
+  "wallName": "HOFFMAN",
+  "initials": "RH",
+  "role": "Co-founder of SocialNet and LinkedIn",
+  "companies": [
+    "SocialNet",
+    "PayPal (executive)",
+    "LinkedIn"
+  ],
+  "industry": "Software",
+  "group": "D",
+  "status": "published",
+  "descriptor": "His first social network, SocialNet, failed. The lessons got him onto PayPal's board and, later, into LinkedIn.",
+  "lifespan": "b. 1967",
+  "portrait": {
+    "alt": "Initials of Reid Hoffman"
+  },
+  "failureTypes": [
+    "Failed first startup",
+    "Too early to market"
+  ],
+  "lessonTags": [
+    "Learning from failure",
+    "Network effects",
+    "Launching early"
+  ],
+  "summary": "Reid Hoffman founded SocialNet in 1997, one of the earliest attempts at an online social network. It returned its investors' capital but never became a lasting company. Retelling its lessons to his friend Peter Thiel led to a seat on PayPal's board and then a full-time role through PayPal's near-death experiences. After eBay bought PayPal, Hoffman took three weeks off and started LinkedIn, applying what SocialNet had taught him.",
+  "related": [
+    "evan-williams",
+    "elon-musk"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "socialnet",
+      "number": "01",
+      "title": "THE FIRST ATTEMPT",
+      "kind": "story",
+      "kicker": "1997",
+      "headline": "SocialNet",
+      "dek": "",
+      "years": "1997",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1997 Hoffman founded SocialNet, an online network that included features like finding golf partners and roommates. It raised money from good venture capitalists."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "cnn",
+            "polsky",
+            "investorplace"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Social networking barely existed as a category. The product, user behaviour and business model were all unproven."
+          ],
+          "status": "interpretation",
+          "sourceIds": [
+            "cnn",
+            "polsky",
+            "investorplace"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cnn",
+        "polsky",
+        "investorplace"
+      ]
+    },
+    {
+      "slug": "failure",
+      "number": "02",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "late 1990s",
+      "headline": "\"In Silicon Valley parlance, a failure\"",
+      "dek": "",
+      "years": "late 1990s",
+      "sections": [
+        {
+          "paragraphs": [
+            "SocialNet returned its capital to investors but didn't become an ongoing company.",
+            "Hoffman later said he could talk for hours about the things he learned to do differently, including hiring for flexibility."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "achievement",
+            "stanford",
+            "bi"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "SocialNet was, in Silicon Valley parlance, a failure.",
+        "speaker": "Reid Hoffman",
+        "context": "Academy of Achievement interview",
+        "sourceId": "achievement"
+      },
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "A failure that returned the money",
+          "body": "SocialNet returned its capital to investors. Hoffman still calls it a failure because it never became an ongoing company."
+        }
+      ],
+      "sourceIds": [
+        "achievement",
+        "stanford",
+        "bi"
+      ]
+    },
+    {
+      "slug": "paypal",
+      "number": "03",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1999–2002",
+      "headline": "From lessons to PayPal",
+      "dek": "",
+      "years": "1999–2002",
+      "sections": [
+        {
+          "paragraphs": [
+            "Hoffman kept recounting SocialNet's lessons to his friend Peter Thiel. Thiel invited him to join PayPal's board, and about a year later asked him to help grow it full-time.",
+            "PayPal had many near-death experiences. Hoffman called it the inflection point of his career."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "achievement",
+            "foundr",
+            "cnbc"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Start another company right away, or join a friend's?",
+        "options": [
+          {
+            "label": "Start again alone",
+            "note": "Try his own idea again."
+          },
+          {
+            "label": "Join PayPal",
+            "note": "Learn inside a fast-growing company.",
+            "chosen": true
+          }
+        ],
+        "outcome": "He joined PayPal's board, then worked there full time until eBay bought it.",
+        "status": "recollection",
+        "sourceIds": [
+          "achievement",
+          "foundr",
+          "cnbc"
+        ]
+      },
+      "sourceIds": [
+        "achievement",
+        "foundr",
+        "cnbc"
+      ]
+    },
+    {
+      "slug": "linkedin",
+      "number": "04",
+      "title": "THE SECOND ATTEMPT",
+      "kind": "story",
+      "kicker": "2002–2003",
+      "headline": "Three weeks off, then LinkedIn",
+      "dek": "",
+      "years": "2002–2003",
+      "sections": [
+        {
+          "paragraphs": [
+            "After eBay bought PayPal, Hoffman was burned out. He planned a year off but took three weeks, then used some of his PayPal earnings to start LinkedIn."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "foundr",
+            "cnn"
+          ]
+        },
+        {
+          "paragraphs": [
+            "LinkedIn's first challenge was getting enough members for search and sharing to be useful; 2003 was spent tuning the product and its viral growth."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "foundr",
+            "cnn"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A burned-out executive after PayPal's sale.",
+        "decision": "Take three weeks off instead of a year.",
+        "challenge": "A professional network is useless until enough people join.",
+        "consequence": "2003 was spent tuning the product and its growth.",
+        "response": "LinkedIn grew into the largest professional network.",
+        "sourceIds": [
+          "foundr",
+          "cnn"
+        ]
+      },
+      "sourceIds": [
+        "foundr",
+        "cnn"
+      ]
+    },
+    {
+      "slug": "microsoft",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "2003–2016",
+      "headline": "A $26.2 billion network",
+      "dek": "",
+      "years": "2003–2016",
+      "sections": [
+        {
+          "paragraphs": [
+            "LinkedIn grew into the largest professional network and was bought by Microsoft for $26.2 billion."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "longbridge",
+            "polsky"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Hoffman's summary of the lesson: be contrarian, be right, and be a little early."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "longbridge",
+            "polsky"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Sold to",
+          "value": "Microsoft",
+          "status": "verified",
+          "sourceIds": [
+            "longbridge",
+            "polsky"
+          ]
+        },
+        {
+          "label": "Price",
+          "value": "$26.2 billion",
+          "status": "verified",
+          "sourceIds": [
+            "longbridge",
+            "polsky"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "longbridge",
+        "polsky"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Hoffman came back",
+    "intro": "Hoffman's first company was simply too early. He came back by studying the failure in detail and turning its lessons into his next roles.",
+    "steps": [
+      {
+        "title": "He studied what went wrong",
+        "body": "He could list SocialNet's lessons for hours.",
+        "sourceIds": [
+          "achievement"
+        ]
+      },
+      {
+        "title": "He shared those lessons",
+        "body": "Telling Thiel about them led to PayPal's board.",
+        "sourceIds": [
+          "achievement"
+        ]
+      },
+      {
+        "title": "He learned through someone else's company",
+        "body": "PayPal's crises taught him consumer internet.",
+        "sourceIds": [
+          "cnbc",
+          "foundr"
+        ]
+      },
+      {
+        "title": "He moved fast when the window opened",
+        "body": "He took three weeks off, not a year.",
+        "sourceIds": [
+          "foundr"
+        ]
+      },
+      {
+        "title": "He designed for network growth from the start",
+        "body": "LinkedIn's first year focused on viral growth.",
+        "sourceIds": [
+          "cnn"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Write down your failure's lessons",
+      "body": "Hoffman's lessons became his credential.",
+      "practice": "Write a one-page post-mortem of your last failed project."
+    },
+    {
+      "title": "Timing matters as much as the idea",
+      "body": "SocialNet was early; LinkedIn was on time.",
+      "practice": "Ask what has changed that makes your idea possible now."
+    },
+    {
+      "title": "Work on someone else's rocket",
+      "body": "PayPal gave Hoffman experience before LinkedIn.",
+      "practice": "Consider joining a fast-growing company before starting your next."
+    }
+  ],
+  "sources": [
+    {
+      "id": "cnn",
+      "title": "LinkedIn's startup story: Connecting the business world",
+      "publisher": "CNNMoney",
+      "year": "2009",
+      "type": "interview",
+      "url": "https://money.cnn.com/2009/06/02/smallbusiness/linkedin_startup_story.smb/index.htm"
+    },
+    {
+      "id": "polsky",
+      "title": "LinkedIn cofounder Reid Hoffman talks entrepreneurship",
+      "publisher": "UChicago Polsky Center",
+      "year": "2021",
+      "type": "article",
+      "url": "https://polsky.uchicago.edu/2021/03/03/linkedin-cofounder-reid-hoffman-talks-entrepreneurship-investing-in-tech-startups"
+    },
+    {
+      "id": "investorplace",
+      "title": "LinkedIn's Founder Is Going Back Into Startup Mode",
+      "publisher": "InvestorPlace",
+      "year": "",
+      "type": "article",
+      "url": "https://investorplace.com/?p=3348903"
+    },
+    {
+      "id": "longbridge",
+      "title": "LinkedIn's Founder Is Going Back Into Startup Mode",
+      "publisher": "Longbridge",
+      "year": "",
+      "type": "article",
+      "url": "https://longbridge.com/news/294696840"
+    },
+    {
+      "id": "achievement",
+      "title": "Reid Hoffman interview",
+      "publisher": "Academy of Achievement",
+      "year": "",
+      "type": "interview",
+      "url": "https://achievement.org/video/reid-hoffman-15/"
+    },
+    {
+      "id": "stanford",
+      "title": "3 Key Lessons for an Entrepreneurial Internet Company",
+      "publisher": "Stanford eCorner",
+      "year": "2007",
+      "type": "speech",
+      "url": "https://stvp.stanford.edu/wp-content/uploads/sites/3/2024/09/3-key-lessons-for-an-entrepreneurial-internet-company-transcript.pdf"
+    },
+    {
+      "id": "bi",
+      "title": "LinkedIn founder Reid Hoffman shares 3 lessons he learned from the failure of his first company",
+      "publisher": "Business Insider India",
+      "year": "2015",
+      "type": "article",
+      "url": "https://www.businessinsider.in/linkedin-founder-reid-hoffman-shares-3-lessons-he-learned-from-the-failure-of-his-first-company/articleshow/48274447.cms"
+    },
+    {
+      "id": "foundr",
+      "title": "Reid Hoffman",
+      "publisher": "Foundr",
+      "year": "",
+      "type": "article",
+      "url": "https://foundr.com/articles/building-a-business/reid-hoffman"
+    },
+    {
+      "id": "cnbc",
+      "title": "Reid Hoffman: The billionaire philosopher",
+      "publisher": "CNBC",
+      "year": "",
+      "type": "interview",
+      "url": "https://www.cnbc.com/linkedin-founder-reid-hoffman-on-investing-his-podcast-and-scaling-up/"
+    }
+  ],
+  "order": 34,
+  "wikipedia": "Reid Hoffman"
+}

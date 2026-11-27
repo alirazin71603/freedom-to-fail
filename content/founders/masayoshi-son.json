@@ -1,0 +1,454 @@
+{
+  "slug": "masayoshi-son",
+  "name": "Masayoshi Son",
+  "wallName": "SON",
+  "initials": "MS",
+  "role": "Founder of SoftBank",
+  "companies": [
+    "SoftBank"
+  ],
+  "industry": "Technology & investing",
+  "group": "A",
+  "status": "published",
+  "descriptor": "Briefly the world's richest person in 2000, then lost about $70 billion in the dot-com crash.",
+  "lifespan": "b. 1957",
+  "portrait": {
+    "alt": "Initials of Masayoshi Son"
+  },
+  "failureTypes": [
+    "Market crash",
+    "Concentrated losses",
+    "Bad acquisitions"
+  ],
+  "lessonTags": [
+    "Surviving a collapse",
+    "Small bets with big upside",
+    "Holding through volatility"
+  ],
+  "summary": "Masayoshi Son built SoftBank into one of the biggest backers of the early internet. At the peak of the dot-com bubble his net worth was rising by about $10 billion a week; when it burst, SoftBank's shares fell 93% in a year and he lost about $70 billion. A $20 million bet on a young Chinese company, Alibaba, made just before the crash, became the asset that rebuilt SoftBank.",
+  "researchNotes": [
+    "Sources date the Alibaba investment to late 1999 or 2000; we give both.",
+    "Son is an investor and company builder, and SoftBank's later record includes further large losses. This case study covers the 2000 crash and recovery."
+  ],
+  "related": [
+    "jack-ma",
+    "jeff-bezos"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "early-bets",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1990s",
+      "headline": "Betting early on the internet",
+      "dek": "",
+      "years": "1990s",
+      "sections": [
+        {
+          "paragraphs": [
+            "Son was an early investor in internet companies, buying a stake in Yahoo! in 1995.",
+            "Not every deal worked. SoftBank bought 80% of Kingston Technology in 1996 and sold it back to the original owners in 1999 at a loss."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wikipedia"
+      ]
+    },
+    {
+      "slug": "the-peak",
+      "number": "02",
+      "title": "THE PEAK",
+      "kind": "story",
+      "kicker": "1999–2000",
+      "headline": "Richest person in the world, for three days",
+      "dek": "",
+      "years": "1999–2000",
+      "sections": [
+        {
+          "paragraphs": [
+            "At the height of the bubble in late 1999 and early 2000, Son's net worth was rising by about $10 billion a week. By his own account he was, for three days, the richest person in the world."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "bloomberg",
+            "marketrealist",
+            "wikipedia"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Around the same time he put $20 million into Alibaba, a young Chinese e-commerce start-up."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "bloomberg",
+            "marketrealist",
+            "wikipedia"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "Dates that differ",
+          "body": "Sources date SoftBank's Alibaba investment to late 1999 or 2000. 'Richest person in the world for three days' is Son's own account."
+        }
+      ],
+      "facts": [
+        {
+          "label": "Net worth rising by",
+          "value": "About $10 billion a week",
+          "status": "reported",
+          "sourceIds": [
+            "bloomberg",
+            "marketrealist",
+            "wikipedia"
+          ]
+        },
+        {
+          "label": "Into Alibaba",
+          "value": "$20 million",
+          "status": "verified",
+          "sourceIds": [
+            "bloomberg",
+            "marketrealist",
+            "wikipedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "bloomberg",
+        "marketrealist",
+        "wikipedia"
+      ]
+    },
+    {
+      "slug": "the-crash",
+      "number": "03",
+      "title": "THE CRASH",
+      "kind": "story",
+      "kicker": "2000",
+      "headline": "About $70 billion gone",
+      "dek": "",
+      "years": "2000",
+      "sections": [
+        {
+          "paragraphs": [
+            "When the bubble burst, SoftBank's shares fell 75% in two months and were down 93% by the end of 2000, leaving the company at risk of bankruptcy."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "marketrealist",
+            "wikiwand"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Son lost about $70 billion of his fortune, for years described as the largest loss of personal wealth in history."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "marketrealist",
+            "wikiwand"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A holding company full of internet stakes at the top of the bubble.",
+        "decision": "Stay heavily invested in internet companies.",
+        "challenge": "SoftBank's shares fell 93% by the end of 2000.",
+        "consequence": "Son lost about $70 billion and the company risked bankruptcy.",
+        "response": "He kept SoftBank going and held on to his best bet, Alibaba.",
+        "sourceIds": [
+          "marketrealist",
+          "wikiwand"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Share fall by end of 2000",
+          "value": "93%",
+          "status": "reported",
+          "sourceIds": [
+            "marketrealist",
+            "wikiwand"
+          ]
+        },
+        {
+          "label": "Personal loss",
+          "value": "~$70 billion",
+          "status": "reported",
+          "sourceIds": [
+            "marketrealist",
+            "wikiwand"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "marketrealist",
+        "wikiwand"
+      ]
+    },
+    {
+      "slug": "the-rebuild",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "2001–2014",
+      "headline": "Holding on to the small bet",
+      "dek": "",
+      "years": "2001–2014",
+      "sections": [
+        {
+          "paragraphs": [
+            "Son kept SoftBank going and moved into new businesses, including a broadband service with Yahoo! launched in 2001."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wayback-wiki",
+            "wikiwand-2",
+            "fortune-sama"
+          ]
+        },
+        {
+          "paragraphs": [
+            "He also held on to Alibaba. Before Alibaba's 2014 listing, SoftBank's original $20 million stake had a paper value of about $50 billion."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "wayback-wiki",
+            "wikiwand-2",
+            "fortune-sama"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Sell the Alibaba stake to raise cash, or keep holding it?",
+        "options": [
+          {
+            "label": "Sell",
+            "note": "Raise money while SoftBank struggled."
+          },
+          {
+            "label": "Hold",
+            "note": "Keep a small bet in a young company.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Before Alibaba's 2014 listing, the $20 million stake had a paper value of about $50 billion.",
+        "status": "reported",
+        "sourceIds": [
+          "wayback-wiki",
+          "wikiwand-2",
+          "fortune-sama"
+        ]
+      },
+      "sourceIds": [
+        "wayback-wiki",
+        "wikiwand-2",
+        "fortune-sama"
+      ]
+    },
+    {
+      "slug": "the-comeback",
+      "number": "05",
+      "title": "THE COMEBACK",
+      "kind": "story",
+      "kicker": "2014–2017",
+      "headline": "Using the winner to fund the next round",
+      "dek": "",
+      "years": "2014–2017",
+      "sections": [
+        {
+          "paragraphs": [
+            "The Alibaba stake gave SoftBank the value to borrow against and invest again. At its 2020 peak it was worth more than $200 billion."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "fortune-2025",
+            "japantimes"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In 2017 Son raised the $100 billion Vision Fund, one of the largest investment funds ever assembled."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "fortune-2025",
+            "japantimes"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Alibaba stake at 2020 peak",
+          "value": "Over $200 billion",
+          "status": "reported",
+          "sourceIds": [
+            "fortune-2025",
+            "japantimes"
+          ]
+        },
+        {
+          "label": "Vision Fund",
+          "value": "$100 billion, 2017",
+          "status": "verified",
+          "sourceIds": [
+            "fortune-2025",
+            "japantimes"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "fortune-2025",
+        "japantimes"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Son came back",
+    "intro": "Son's recovery rested on one small bet that grew enormous, and on not selling it during the years when SoftBank needed money most.",
+    "steps": [
+      {
+        "title": "He made small bets with huge upside",
+        "body": "His $20 million in Alibaba was a tiny sum next to his losses.",
+        "sourceIds": [
+          "fortune-sama",
+          "marketrealist"
+        ]
+      },
+      {
+        "title": "He kept the company alive",
+        "body": "Despite a 93% share collapse, SoftBank survived.",
+        "sourceIds": [
+          "marketrealist"
+        ]
+      },
+      {
+        "title": "He moved into new businesses",
+        "body": "SoftBank launched a broadband service with Yahoo! in 2001.",
+        "sourceIds": [
+          "wayback-wiki"
+        ]
+      },
+      {
+        "title": "He held the winner",
+        "body": "SoftBank kept its Alibaba stake as it grew to about $50 billion before the 2014 listing.",
+        "sourceIds": [
+          "wikiwand-2"
+        ]
+      },
+      {
+        "title": "He used the winner to raise more",
+        "body": "The stake's value supported new investments and the $100 billion Vision Fund in 2017.",
+        "sourceIds": [
+          "fortune-2025",
+          "japantimes"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Big losses need small, asymmetric bets",
+      "body": "One $20 million position rebuilt SoftBank.",
+      "practice": "Keep a few small bets that could be worth far more than you put in."
+    },
+    {
+      "title": "Survive first",
+      "body": "SoftBank came back because it did not go bankrupt.",
+      "practice": "Know the cash level at which your company would fail, and stay above it."
+    },
+    {
+      "title": "Selling winners early has a cost",
+      "body": "Holding Alibaba paid off over 14 years.",
+      "practice": "Before selling a growing asset, ask whether you need the money or just the relief."
+    }
+  ],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Masayoshi Son",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Masayoshi_Son"
+    },
+    {
+      "id": "wikiwand",
+      "title": "Masayoshi Son",
+      "publisher": "Wikipedia (via Wikiwand)",
+      "year": "",
+      "type": "archive",
+      "url": "https://wikiwand.com/EN/Masayoshi_Son"
+    },
+    {
+      "id": "wikiwand-2",
+      "title": "Masayoshi Son (Alibaba stake)",
+      "publisher": "Wikipedia (via Wikiwand)",
+      "year": "",
+      "type": "archive",
+      "url": "https://wikiwand.com/en/Masayoshi_Son"
+    },
+    {
+      "id": "wayback-wiki",
+      "title": "Masayoshi Son (archived 2022)",
+      "publisher": "Wikipedia via Wayback Machine",
+      "year": "2022",
+      "type": "archive",
+      "url": "https://webcf.waybackmachine.org/web/20220415191610/https://en.wikipedia.org/wiki/Masayoshi_Son"
+    },
+    {
+      "id": "bloomberg",
+      "title": "How SoftBank's Son Bounced Back After the Dot-Com Crash",
+      "publisher": "Bloomberg",
+      "year": "2017",
+      "type": "article",
+      "url": "https://www.bloomberg.com/news/articles/2017-10-11/how-softbank-s-son-bounced-back-after-the-dot-com-crash"
+    },
+    {
+      "id": "marketrealist",
+      "title": "Meet the man who was once richer than Bill Gates. Then, he lost $70 billion",
+      "publisher": "Market Realist",
+      "year": "2024",
+      "type": "article",
+      "url": "https://marketrealist.com/who-is-masayoshi-son-the-founder-and-ceo-of-soft-bank"
+    },
+    {
+      "id": "fortune-sama",
+      "title": "SoftBank's Masayoshi Son: excerpt from The Money Trap",
+      "publisher": "Fortune",
+      "year": "2024",
+      "type": "article",
+      "url": "https://fortune.com/asia/2024/09/17/softbank-masayoshi-son-alok-sama-morgan-stanley-money-trap-book-excerpt/",
+      "author": "Alok Sama"
+    },
+    {
+      "id": "fortune-2025",
+      "title": "AI and Trump 2.0 propel SoftBank CEO Masayoshi Son back into the spotlight",
+      "publisher": "Fortune",
+      "year": "2025",
+      "type": "article",
+      "url": "https://fortune.com/asia/2025/04/01/masayoshi-son-softbank-openai-trump/"
+    },
+    {
+      "id": "japantimes",
+      "title": "Masayoshi Son and the AI bubble",
+      "publisher": "The Japan Times",
+      "year": "2024",
+      "type": "article",
+      "url": "https://www.japantimes.co.jp/commentary/2024/10/30/japan/masayoshi-son-ai-bubble"
+    }
+  ],
+  "order": 13,
+  "wikipedia": "Masayoshi Son"
+}

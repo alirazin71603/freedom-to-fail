@@ -1,0 +1,484 @@
+{
+  "slug": "mary-kay-ash",
+  "name": "Mary Kay Ash",
+  "wallName": "MARY KAY",
+  "initials": "MK",
+  "role": "Founder of Mary Kay Cosmetics",
+  "companies": [
+    "Mary Kay"
+  ],
+  "industry": "Beauty",
+  "group": "E",
+  "status": "published",
+  "descriptor": "Passed over for men she had trained. Her husband died a month before launch. She opened anyway.",
+  "lifespan": "1918–2001",
+  "portrait": {
+    "alt": "Initials of Mary Kay Ash"
+  },
+  "failureTypes": [
+    "Discrimination",
+    "Personal tragedy",
+    "Tiny capital"
+  ],
+  "lessonTags": [
+    "Building the company you wanted to work for",
+    "Recognition",
+    "Family support"
+  ],
+  "summary": "Mary Kay Ash was a top direct-sales performer who repeatedly watched men she had trained promoted above her. In 1963, when a man she trained became her supervisor at twice her salary, she quit and began writing a book for women in business. The book became a business plan. One month before her new company was due to open, her husband, who was to run its finances, died of a heart attack. Against her lawyer's and accountant's advice, she opened on 13 September 1963 with $5,000 and her 20-year-old son.",
+  "researchNotes": [
+    "Sources differ on whether the $5,000 was Ash's life savings or came from her eldest son."
+  ],
+  "related": [
+    "estee-lauder",
+    "madam-cj-walker"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "passed-over",
+      "number": "01",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "1940s–1963",
+      "headline": "Training the men promoted above her",
+      "dek": "",
+      "years": "1940s–1963",
+      "sections": [
+        {
+          "paragraphs": [
+            "Ash became a top sales producer in direct selling, first at Stanley Home Products and then World Gift Co., but watched men with less talent and knowledge promoted ahead of her.",
+            "In 1963 she was moved to a less important position, and a man she had trained was made her supervisor at twice her salary. She quit."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "entrepreneur",
+            "texas-standard",
+            "encyclopedia-2"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A top saleswoman in direct selling.",
+        "decision": "Keep working for companies that promoted men over her.",
+        "challenge": "A man she trained became her boss at twice her salary.",
+        "consequence": "She quit in 1963.",
+        "response": "She wrote down how a fair company would work.",
+        "sourceIds": [
+          "entrepreneur",
+          "texas-standard",
+          "encyclopedia-2"
+        ]
+      },
+      "sourceIds": [
+        "entrepreneur",
+        "texas-standard",
+        "encyclopedia-2"
+      ]
+    },
+    {
+      "slug": "the-book",
+      "number": "02",
+      "title": "THE IDEA",
+      "kind": "story",
+      "kicker": "1963",
+      "headline": "A book that became a business plan",
+      "dek": "",
+      "years": "1963",
+      "sections": [
+        {
+          "paragraphs": [
+            "She retired intending to write a book to help women in business."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "texas-standard",
+            "new-world"
+          ]
+        },
+        {
+          "paragraphs": [
+            "As she listed what a good company would do, she realised she had written a business plan for her ideal company, and decided to start it herself."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "wikipedia",
+            "texas-standard",
+            "new-world"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wikipedia",
+        "texas-standard",
+        "new-world"
+      ]
+    },
+    {
+      "slug": "loss",
+      "number": "03",
+      "title": "THE SECOND FALL",
+      "kind": "story",
+      "kicker": "1963",
+      "headline": "A month before opening",
+      "dek": "",
+      "years": "1963",
+      "sections": [
+        {
+          "paragraphs": [
+            "She bought the formula for a skin cream she had used for years, rented a 500-square-foot storefront in Dallas, and recruited a sales force of nine friends. Her husband, George Hallenbeck, was to handle finances and administration."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "entrepreneur",
+            "entrepreneur-mogul",
+            "ebsco",
+            "encyclopedia"
+          ]
+        },
+        {
+          "paragraphs": [
+            "About a month before the opening, he died of a heart attack. Her lawyer and accountant advised her to cancel."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "entrepreneur",
+            "entrepreneur-mogul",
+            "ebsco",
+            "encyclopedia"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "Whose $5,000",
+          "body": "Sources differ on whether the $5,000 was Ash's life savings or came from her eldest son."
+        }
+      ],
+      "facts": [
+        {
+          "label": "Storefront",
+          "value": "500 sq ft, Dallas",
+          "status": "reported",
+          "sourceIds": [
+            "entrepreneur",
+            "entrepreneur-mogul",
+            "ebsco",
+            "encyclopedia"
+          ]
+        },
+        {
+          "label": "Sales force at launch",
+          "value": "Nine friends",
+          "status": "reported",
+          "sourceIds": [
+            "entrepreneur",
+            "entrepreneur-mogul",
+            "ebsco",
+            "encyclopedia"
+          ]
+        },
+        {
+          "label": "Starting money",
+          "value": "$5,000",
+          "status": "disputed",
+          "sourceIds": [
+            "entrepreneur",
+            "entrepreneur-mogul",
+            "ebsco",
+            "encyclopedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "entrepreneur",
+        "entrepreneur-mogul",
+        "ebsco",
+        "encyclopedia"
+      ]
+    },
+    {
+      "slug": "opening",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1963",
+      "headline": "Friday the 13th",
+      "dek": "",
+      "years": "1963",
+      "sections": [
+        {
+          "paragraphs": [
+            "Her 20-year-old son Richard Rogers left his job to take over administration. On Friday 13 September 1963 she opened Mary Kay Cosmetics in Dallas."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "history",
+            "new-world",
+            "texas-standard"
+          ]
+        },
+        {
+          "paragraphs": [
+            "She considered 13 her lucky number from then on."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "history",
+            "new-world",
+            "texas-standard"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "I believe that work is often the best antidote for grief.",
+        "speaker": "Mary Kay Ash",
+        "context": "as quoted by Entrepreneur",
+        "sourceId": "entrepreneur-mogul"
+      },
+      "decision": {
+        "question": "Cancel the launch after her husband's death, as her advisers urged, or open?",
+        "options": [
+          {
+            "label": "Cancel",
+            "note": "What her lawyer and accountant advised."
+          },
+          {
+            "label": "Open on schedule",
+            "note": "With her son running administration.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Mary Kay Cosmetics opened on 13 September 1963.",
+        "status": "verified",
+        "sourceIds": [
+          "history",
+          "new-world",
+          "texas-standard"
+        ]
+      },
+      "sourceIds": [
+        "history",
+        "new-world",
+        "texas-standard"
+      ]
+    },
+    {
+      "slug": "pink-cadillacs",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1963–2001",
+      "headline": "Pink Cadillacs",
+      "dek": "",
+      "years": "1963–2001",
+      "sections": [
+        {
+          "paragraphs": [
+            "She vowed no one in her company would face the unfair treatment she had. She rewarded top sellers with prizes such as diamond bumblebee brooches and pink Cadillacs.",
+            "By 1983 sales had reached $324 million. At her death in 2001 the company had more than 800,000 representatives in 37 countries."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "entrepreneur-mogul",
+            "encyclopedia",
+            "entrepreneur",
+            "wikiwand"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Sales, 1983",
+          "value": "$324 million",
+          "status": "verified",
+          "sourceIds": [
+            "entrepreneur-mogul",
+            "encyclopedia",
+            "entrepreneur",
+            "wikiwand"
+          ]
+        },
+        {
+          "label": "Representatives in 2001",
+          "value": "Over 800,000",
+          "status": "verified",
+          "sourceIds": [
+            "entrepreneur-mogul",
+            "encyclopedia",
+            "entrepreneur",
+            "wikiwand"
+          ]
+        },
+        {
+          "label": "Countries",
+          "value": "37",
+          "status": "reported",
+          "sourceIds": [
+            "entrepreneur-mogul",
+            "encyclopedia",
+            "entrepreneur",
+            "wikiwand"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "entrepreneur-mogul",
+        "encyclopedia",
+        "entrepreneur",
+        "wikiwand"
+      ],
+      "photo": {
+        "file": "Mary Kay Cadillacs 50th anniversary 2013 rear.jpg",
+        "alt": "Rows of pink Mary Kay Cadillacs at the company's 50th anniversary rally in Dallas",
+        "caption": "Pink Cadillacs gathered in Dallas for Mary Kay's 50th anniversary in 2013."
+      }
+    }
+  ],
+  "comeback": {
+    "pronoun": "she",
+    "title": "How Ash came back",
+    "intro": "Ash turned years of unfair treatment into a design for a better company, and then opened it in the middle of grief because her family stepped in.",
+    "steps": [
+      {
+        "title": "She left instead of waiting",
+        "body": "She quit after the final slight in 1963.",
+        "sourceIds": [
+          "encyclopedia-2"
+        ]
+      },
+      {
+        "title": "She wrote down what she'd learned",
+        "body": "Her planned book became a business plan.",
+        "sourceIds": [
+          "texas-standard"
+        ]
+      },
+      {
+        "title": "She started small",
+        "body": "A 500-square-foot storefront and nine friends.",
+        "sourceIds": [
+          "entrepreneur-mogul",
+          "entrepreneur"
+        ]
+      },
+      {
+        "title": "Her family filled the gap",
+        "body": "Her son took over administration.",
+        "sourceIds": [
+          "new-world"
+        ]
+      },
+      {
+        "title": "She rewarded people visibly",
+        "body": "Prizes and recognition built loyalty.",
+        "sourceIds": [
+          "encyclopedia"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Build the company you wished you'd worked for",
+      "body": "Ash's plan came from her frustrations.",
+      "practice": "List five things your worst employer did, and do the opposite."
+    },
+    {
+      "title": "Write it down",
+      "body": "A book draft became a business plan.",
+      "practice": "Write a page on how your ideal company would work."
+    },
+    {
+      "title": "Recognition is powerful",
+      "body": "Pink Cadillacs became a symbol of achievement.",
+      "practice": "Plan one visible way to reward your best people."
+    }
+  ],
+  "sources": [
+    {
+      "id": "entrepreneur",
+      "title": "Mary Kay Ash biography",
+      "publisher": "Entrepreneur",
+      "year": "2008",
+      "type": "article",
+      "url": "https://www.entrepreneur.com/growing-a-business/mary-kay-ash-biography/197602"
+    },
+    {
+      "id": "entrepreneur-mogul",
+      "title": "Makeup Mogul",
+      "publisher": "Entrepreneur",
+      "year": "",
+      "type": "interview",
+      "url": "https://www.entrepreneur.com/business-news/business-makeup-mogul/27110"
+    },
+    {
+      "id": "texas-standard",
+      "title": "Pink Cadillacs and lucky 13: how Mary Kay Ash built a billion-dollar business",
+      "publisher": "Texas Standard",
+      "year": "",
+      "type": "article",
+      "url": "https://texasstandard.org/stories/pink-cadillacs-and-lucky-13-how-mary-kay-ash-built-a-billion-dollar-business/"
+    },
+    {
+      "id": "encyclopedia",
+      "title": "Ash, Mary Kay",
+      "publisher": "Encyclopedia.com",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.encyclopedia.com/people/history/us-history-biographies/mary-kay-ash"
+    },
+    {
+      "id": "encyclopedia-2",
+      "title": "Ash, Mary Kay (business)",
+      "publisher": "Encyclopedia.com",
+      "year": "",
+      "type": "archive",
+      "url": "https://encyclopedia.com/education/economics-magazines/ash-mary-kay"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Mary Kay Ash",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Mary_Kay_Ash"
+    },
+    {
+      "id": "wikiwand",
+      "title": "Mary Kay Ash",
+      "publisher": "Wikipedia (via Wikiwand)",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.wikiwand.com/en/Mary_Kay_Ash"
+    },
+    {
+      "id": "new-world",
+      "title": "Mary Kay Ash",
+      "publisher": "New World Encyclopedia",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.newworldencyclopedia.org/entry/Mary_Kay_Ash"
+    },
+    {
+      "id": "ebsco",
+      "title": "Mary Kay Ash",
+      "publisher": "EBSCO Research Starters",
+      "year": "",
+      "type": "archive",
+      "url": "https://ebsco.com/research-starters/biography/mary-kay-ash"
+    },
+    {
+      "id": "history",
+      "title": "Mary Kay launches namesake makeup company",
+      "publisher": "HISTORY.com",
+      "year": "",
+      "type": "article",
+      "url": "https://www.history.com/this-day-in-history/september-13/mary-kay-launches-namesake-makeup-company"
+    }
+  ],
+  "order": 47,
+  "wikipedia": "Mary Kay Ash"
+}

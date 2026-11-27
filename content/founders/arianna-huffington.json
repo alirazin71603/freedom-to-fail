@@ -1,0 +1,457 @@
+{
+  "slug": "arianna-huffington",
+  "name": "Arianna Huffington",
+  "wallName": "HUFFINGTON",
+  "initials": "AH",
+  "role": "Co-founder of The Huffington Post; founder of Thrive Global",
+  "companies": [
+    "The Huffington Post",
+    "Thrive Global"
+  ],
+  "industry": "Media",
+  "group": "E",
+  "status": "published",
+  "descriptor": "Her second book was rejected by 36 publishers. Two years into HuffPost, she collapsed from exhaustion.",
+  "lifespan": "b. 1950",
+  "portrait": {
+    "alt": "Initials of Arianna Huffington"
+  },
+  "failureTypes": [
+    "Repeated rejection",
+    "Lost election",
+    "Burnout"
+  ],
+  "lessonTags": [
+    "Persistence through rejection",
+    "Ignoring early critics",
+    "Sustainable work"
+  ],
+  "summary": "Arianna Huffington published her first book at 23, then saw her second rejected by dozens of publishers; a bank loan let her keep writing. In 2003 she ran for governor of California and withdrew before the vote. In 2005 she co-founded The Huffington Post, which launched to harsh reviews and grew into a major news site, sold to AOL in 2011. In 2007, working 18-hour days, she collapsed from exhaustion and broke her cheekbone. That collapse became the basis of her next book and her next company, Thrive Global.",
+  "researchNotes": [
+    "Huffington has given the number of rejections as both 36 and 37.",
+    "We describe her political career only as events; this case study takes no view on her positions."
+  ],
+  "related": [
+    "oprah-winfrey",
+    "evan-williams"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "rejections",
+      "number": "01",
+      "title": "THE FIRST FALL",
+      "kind": "story",
+      "kicker": "1970s",
+      "headline": "Rejected by 36 publishers",
+      "dek": "",
+      "years": "1970s",
+      "sections": [
+        {
+          "paragraphs": [
+            "Huffington published her first book, The Female Woman, at 23; it was translated into 11 languages. Her second, about political leadership, was rejected by 36 or 37 publishers."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "success-pushing",
+            "qz",
+            "stylist",
+            "aol"
+          ]
+        },
+        {
+          "paragraphs": [
+            "She was tempted to change professions. Instead, a bank manager gave her a loan that let her keep going."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "success-pushing",
+            "qz",
+            "stylist",
+            "aol"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "One of the low points in my life was when my second book was rejected by 37 publishers.",
+        "speaker": "Arianna Huffington",
+        "context": "as quoted by CNBC",
+        "sourceId": "cnbc"
+      },
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "36 or 37?",
+          "body": "Huffington has given the number of publishers who rejected her second book as both 36 and 37."
+        }
+      ],
+      "facts": [
+        {
+          "label": "First book",
+          "value": "At 23",
+          "status": "verified",
+          "sourceIds": [
+            "success-pushing",
+            "qz",
+            "stylist",
+            "aol"
+          ]
+        },
+        {
+          "label": "Rejections for the second",
+          "value": "36 or 37",
+          "status": "recollection",
+          "sourceIds": [
+            "success-pushing",
+            "qz",
+            "stylist",
+            "aol"
+          ]
+        },
+        {
+          "label": "What kept her going",
+          "value": "A bank loan",
+          "status": "reported",
+          "sourceIds": [
+            "success-pushing",
+            "qz",
+            "stylist",
+            "aol"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "success-pushing",
+        "qz",
+        "stylist",
+        "aol"
+      ]
+    },
+    {
+      "slug": "governor",
+      "number": "02",
+      "title": "THE SECOND FALL",
+      "kind": "story",
+      "kicker": "2003",
+      "headline": "A run for governor",
+      "dek": "",
+      "years": "2003",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 2003 she ran as an independent in California's gubernatorial recall election. She withdrew a week before the vote, but her name stayed on the ballot and she finished fifth with 0.55%."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "success-pushing",
+            "wikipedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "success-pushing",
+        "wikipedia"
+      ]
+    },
+    {
+      "slug": "huffpost",
+      "number": "03",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "2005",
+      "headline": "A launch to terrible reviews",
+      "dek": "",
+      "years": "2005",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 2005 she co-founded The Huffington Post. It launched to strongly negative reviews.",
+            "It grew quickly regardless, and in 2012 became the first commercially run US digital media company to win a Pulitzer Prize."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "qz",
+            "bustle",
+            "wikipedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "qz",
+        "bustle",
+        "wikipedia"
+      ]
+    },
+    {
+      "slug": "collapse",
+      "number": "04",
+      "title": "THE THIRD FALL",
+      "kind": "story",
+      "kicker": "2007",
+      "headline": "A collapse at her desk",
+      "dek": "",
+      "years": "2007",
+      "sections": [
+        {
+          "paragraphs": [
+            "Two years into HuffPost, Huffington was working 18-hour days. On the morning of 6 April 2007 she collapsed from exhaustion and lack of sleep.",
+            "On the way down her head hit her desk, cutting her eye and breaking her cheekbone."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "oprah",
+            "success-leads"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A founder two years into a fast-growing company.",
+        "decision": "Work 18-hour days.",
+        "challenge": "She collapsed from exhaustion.",
+        "consequence": "She cut her eye and broke her cheekbone.",
+        "response": "She changed how she worked and later built a company on it.",
+        "sourceIds": [
+          "oprah",
+          "success-leads"
+        ]
+      },
+      "sourceIds": [
+        "oprah",
+        "success-leads"
+      ]
+    },
+    {
+      "slug": "thrive",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "2011–2016",
+      "headline": "From burnout to Thrive",
+      "dek": "",
+      "years": "2011–2016",
+      "sections": [
+        {
+          "paragraphs": [
+            "AOL bought The Huffington Post in 2011 for $315 million. Huffington stayed as editor-in-chief until 2016.",
+            "She wrote Thrive about redefining success, and in 2016 founded Thrive Global, a company built on the link between well-being and performance."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "leaders",
+            "success-thrive",
+            "bullock"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Carry on as before after the collapse, or change how she worked?",
+        "options": [
+          {
+            "label": "Carry on",
+            "note": "Keep the pace."
+          },
+          {
+            "label": "Change course",
+            "note": "Rethink success and rest.",
+            "chosen": true
+          }
+        ],
+        "outcome": "She wrote Thrive and founded Thrive Global in 2016.",
+        "status": "verified",
+        "sourceIds": [
+          "leaders",
+          "success-thrive",
+          "bullock"
+        ]
+      },
+      "facts": [
+        {
+          "label": "AOL paid for HuffPost",
+          "value": "$315 million, 2011",
+          "status": "verified",
+          "sourceIds": [
+            "leaders",
+            "success-thrive",
+            "bullock"
+          ]
+        },
+        {
+          "label": "Thrive Global founded",
+          "value": "2016",
+          "status": "verified",
+          "sourceIds": [
+            "leaders",
+            "success-thrive",
+            "bullock"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "leaders",
+        "success-thrive",
+        "bullock"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "she",
+    "title": "How Huffington came back",
+    "intro": "Huffington's failures were public: rejections, a lost election, a collapse. Each time she kept going, and the last one became her next business.",
+    "steps": [
+      {
+        "title": "She found money to keep writing",
+        "body": "A bank loan carried her through rejection.",
+        "sourceIds": [
+          "aol",
+          "stylist"
+        ]
+      },
+      {
+        "title": "She tried again in a new arena",
+        "body": "After politics, she co-founded HuffPost.",
+        "sourceIds": [
+          "qz"
+        ]
+      },
+      {
+        "title": "She ignored the early reviews",
+        "body": "HuffPost launched to bad press and grew anyway.",
+        "sourceIds": [
+          "bustle"
+        ]
+      },
+      {
+        "title": "She treated the collapse as a lesson",
+        "body": "She rethought how she worked.",
+        "sourceIds": [
+          "oprah",
+          "success-thrive"
+        ]
+      },
+      {
+        "title": "She turned the lesson into a company",
+        "body": "Thrive Global grew from that experience.",
+        "sourceIds": [
+          "leaders"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Rejection counts aren't verdicts",
+      "body": "Dozens of publishers said no to one book.",
+      "practice": "Decide how many rejections you'll accept before changing approach."
+    },
+    {
+      "title": "Early critics don't decide the outcome",
+      "body": "HuffPost's bad reviews didn't stop it.",
+      "practice": "Note the criticism worth acting on and set aside the rest."
+    },
+    {
+      "title": "Burnout is a business risk",
+      "body": "Huffington's collapse came at peak growth.",
+      "practice": "Set one rule for rest this week and keep it."
+    }
+  ],
+  "sources": [
+    {
+      "id": "success-pushing",
+      "title": "Arianna Huffington: Pushing the Limits",
+      "publisher": "SUCCESS",
+      "year": "",
+      "type": "article",
+      "url": "https://www.success.com/?p=5929"
+    },
+    {
+      "id": "qz",
+      "title": "Arianna Huffington was depressed and broke until a loan changed her life",
+      "publisher": "Quartz",
+      "year": "",
+      "type": "interview",
+      "url": "https://qz.com/work/1175613/arianna-huffington-was-depressed-and-broke-until-a-loan-changed-her-life"
+    },
+    {
+      "id": "stylist",
+      "title": "\"I was rejected 36 times but I carried on\"",
+      "publisher": "Stylist",
+      "year": "",
+      "type": "interview",
+      "url": "https://stylist.co.uk/people/arianna-huffington-shares-the-advice-that-pushed-her-to-success-work-career-women-sleep-revolution-failure/28025"
+    },
+    {
+      "id": "aol",
+      "title": "Arianna Huffington is pushing us to rethink our workdays",
+      "publisher": "AOL",
+      "year": "",
+      "type": "interview",
+      "url": "https://www.aol.com/arianna-huffington-pushing-us-rethink-120000068.html"
+    },
+    {
+      "id": "cnbc",
+      "title": "HuffPost founder faced rejection before kick-starting her career",
+      "publisher": "CNBC",
+      "year": "2019",
+      "type": "article",
+      "url": "https://www.cnbc.com/2019/06/25/huffington-post-founder-faced-rejection-before-kick-starting-career.html"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Arianna Huffington",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Arianna_Huffington"
+    },
+    {
+      "id": "bustle",
+      "title": "Arianna Huffington beat burnout",
+      "publisher": "Bustle",
+      "year": "",
+      "type": "interview",
+      "url": "https://www.bustle.com/life/arianna-huffington-beat-burnout-and-you-can-too"
+    },
+    {
+      "id": "oprah",
+      "title": "Arianna Huffington on a new definition of success",
+      "publisher": "Oprah.com",
+      "year": "",
+      "type": "article",
+      "url": "https://www.oprah.com/own-super-soul-sunday/arianna-huffington-on-a-new-definition-of-success"
+    },
+    {
+      "id": "success-leads",
+      "title": "Arianna Huffington leads the charge for well-being in the workplace",
+      "publisher": "SUCCESS",
+      "year": "",
+      "type": "article",
+      "url": "https://www.success.com/arianna-huffington-leads-the-charge-for-well-being-in-the-workplace"
+    },
+    {
+      "id": "success-thrive",
+      "title": "Arianna Huffington's Thrive",
+      "publisher": "SUCCESS",
+      "year": "",
+      "type": "article",
+      "url": "https://www.success.com/?p=22034"
+    },
+    {
+      "id": "leaders",
+      "title": "Arianna Huffington",
+      "publisher": "Leaders.com",
+      "year": "",
+      "type": "article",
+      "url": "https://leaders.com/person/arianna-huffington/"
+    },
+    {
+      "id": "bullock",
+      "title": "Business Lessons from Arianna Huffington",
+      "publisher": "Lilach Bullock",
+      "year": "",
+      "type": "article",
+      "url": "https://www.lilachbullock.com/arianna-huffington-business-lessons/"
+    }
+  ],
+  "order": 45,
+  "wikipedia": "Arianna Huffington"
+}

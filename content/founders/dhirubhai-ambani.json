@@ -1,0 +1,438 @@
+{
+  "slug": "dhirubhai-ambani",
+  "name": "Dhirubhai Ambani",
+  "wallName": "AMBANI",
+  "initials": "DA",
+  "role": "Founder of Reliance Industries",
+  "companies": [
+    "Reliance Commercial Corporation",
+    "Reliance Industries"
+  ],
+  "industry": "Industrials",
+  "group": "C",
+  "status": "published",
+  "descriptor": "Worked at a petrol station in Aden. Started Reliance in a 350-square-foot room. Went public when the banks said no.",
+  "lifespan": "1932–2002",
+  "portrait": {
+    "alt": "Initials of Dhirubhai Ambani"
+  },
+  "failureTypes": [
+    "No capital",
+    "Banks refused finance",
+    "Partnership split"
+  ],
+  "lessonTags": [
+    "Moving up the value chain",
+    "Raising from the public",
+    "Building a brand"
+  ],
+  "summary": "Dhirubhai Ambani left India as a teenager to work in Aden, where he worked at a petrol station and as a clerk. In 1958 he came back to Bombay and started Reliance Commercial Corporation, a small trading firm, in a single room. He moved from trading spices and yarn into making textiles, and when India's nationalised banks refused to finance him, he raised money from ordinary investors with a 1977 public offering.",
+  "researchNotes": [
+    "Sources disagree on how much money Ambani brought back from Aden (from Rs 500 to Rs 50,000); we do not give a single figure.",
+    "Reliance's later growth also drew accusations of using political connections. This case study covers the founding years."
+  ],
+  "related": [
+    "narayana-murthy",
+    "kiran-mazumdar-shaw"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "aden",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1950s",
+      "headline": "A petrol station in Aden",
+      "dek": "",
+      "years": "1950s",
+      "sections": [
+        {
+          "paragraphs": [
+            "As a young man Ambani moved to Aden, then a British-controlled trading hub, to work for A. Besse & Co. He is widely reported to have worked at a petrol station there, later managing the company's filling station at the port.",
+            "There he learned trading, accounting and other business skills."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "businesstoday-2026",
+            "daiict",
+            "britannica",
+            "wikipedia"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "How much he brought back",
+          "body": "Sources disagree on how much money Ambani brought back from Aden, from Rs 500 to Rs 50,000, so we don't give a figure."
+        }
+      ],
+      "sourceIds": [
+        "businesstoday-2026",
+        "daiict",
+        "britannica",
+        "wikipedia"
+      ]
+    },
+    {
+      "slug": "one-room",
+      "number": "02",
+      "title": "THE START",
+      "kind": "story",
+      "kicker": "1958",
+      "headline": "One room, one table, three chairs",
+      "dek": "",
+      "years": "1958",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1958 Ambani returned to India and started Reliance Commercial Corporation, exporting spices and importing polyester yarn."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "businesstoday-2026",
+            "wikiwand"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Its first office was a 350-square-foot room in Masjid Bunder, Bombay, with a telephone, one table and three chairs."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "businesstoday-2026",
+            "wikiwand"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Founded",
+          "value": "1958",
+          "status": "verified",
+          "sourceIds": [
+            "businesstoday-2026",
+            "wikiwand"
+          ]
+        },
+        {
+          "label": "First office",
+          "value": "350 sq ft, Masjid Bunder",
+          "status": "reported",
+          "sourceIds": [
+            "businesstoday-2026",
+            "wikiwand"
+          ]
+        },
+        {
+          "label": "Furniture",
+          "value": "One table, three chairs",
+          "status": "reported",
+          "sourceIds": [
+            "businesstoday-2026",
+            "wikiwand"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "businesstoday-2026",
+        "wikiwand"
+      ]
+    },
+    {
+      "slug": "the-split",
+      "number": "03",
+      "title": "THE SETBACK",
+      "kind": "story",
+      "kicker": "1960s",
+      "headline": "A partnership that ended",
+      "dek": "",
+      "years": "1960s",
+      "sections": [
+        {
+          "paragraphs": [
+            "Ambani built the early trading business with his cousin Champaklal Damani. In 1965 the partnership ended, and Ambani carried on alone.",
+            "He shifted to yarn trading around 1962 and renamed the company Reliance Textile Industries a few years later."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "businesstoday-2017",
+            "daiict"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A young trading business run with his cousin.",
+        "decision": "Carry on after the partnership ended in 1965.",
+        "challenge": "He lost his partner in the business.",
+        "consequence": "He had to build the company alone.",
+        "response": "He moved from trading into making textiles.",
+        "sourceIds": [
+          "businesstoday-2017",
+          "daiict"
+        ]
+      },
+      "sourceIds": [
+        "businesstoday-2017",
+        "daiict"
+      ]
+    },
+    {
+      "slug": "naroda",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1966–1975",
+      "headline": "From trading to manufacturing",
+      "dek": "",
+      "years": "1966–1975",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1966 Ambani bought land at Naroda in Gujarat and set up a textile mill, selling cloth under the Vimal brand."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "daiict",
+            "business-standard"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In 1975 a World Bank technical team called the Naroda mill one of the best composite textile mills in India, 'excellent even by developed country standards'."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "daiict",
+            "business-standard"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Stay a trader, or start manufacturing?",
+        "options": [
+          {
+            "label": "Keep trading yarn",
+            "note": "Lower risk."
+          },
+          {
+            "label": "Build a textile mill at Naroda",
+            "note": "Make what he sold.",
+            "chosen": true
+          }
+        ],
+        "outcome": "The mill opened in 1966; in 1975 a World Bank team praised it.",
+        "status": "reported",
+        "sourceIds": [
+          "daiict",
+          "business-standard"
+        ]
+      },
+      "sourceIds": [
+        "daiict",
+        "business-standard"
+      ]
+    },
+    {
+      "slug": "the-ipo",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1977",
+      "headline": "Going to the public when banks said no",
+      "dek": "",
+      "years": "1977",
+      "sections": [
+        {
+          "paragraphs": [
+            "When India's nationalised banks refused to finance him, Ambani took Reliance public in 1977. The issue was subscribed seven times."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "britannica",
+            "businesstoday-2017",
+            "nagpurtoday"
+          ]
+        },
+        {
+          "paragraphs": [
+            "It drew equity from about 58,000 investors, many in small towns, and helped bring the stock market to ordinary Indian savers."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "britannica",
+            "businesstoday-2017",
+            "nagpurtoday"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Year",
+          "value": "1977",
+          "status": "verified",
+          "sourceIds": [
+            "britannica",
+            "businesstoday-2017",
+            "nagpurtoday"
+          ]
+        },
+        {
+          "label": "Oversubscribed",
+          "value": "Seven times",
+          "status": "reported",
+          "sourceIds": [
+            "britannica",
+            "businesstoday-2017",
+            "nagpurtoday"
+          ]
+        },
+        {
+          "label": "Investors",
+          "value": "About 58,000",
+          "status": "reported",
+          "sourceIds": [
+            "britannica",
+            "businesstoday-2017",
+            "nagpurtoday"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "britannica",
+        "businesstoday-2017",
+        "nagpurtoday"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Ambani built Reliance",
+    "intro": "Ambani started without capital or connections. Each time a source of money closed, he found another, and each time a business plateaued, he moved further up the chain.",
+    "steps": [
+      {
+        "title": "He learned trade abroad first",
+        "body": "Years in Aden taught him trading and accounting.",
+        "sourceIds": [
+          "britannica"
+        ]
+      },
+      {
+        "title": "He started small and cheap",
+        "body": "Reliance began in a single 350-square-foot room.",
+        "sourceIds": [
+          "wikiwand"
+        ]
+      },
+      {
+        "title": "He carried on after the partnership ended",
+        "body": "When the partnership with his cousin ended in 1965, he continued alone.",
+        "sourceIds": [
+          "businesstoday-2017"
+        ]
+      },
+      {
+        "title": "He moved into making what he traded",
+        "body": "The Naroda mill in 1966 turned a trader into a manufacturer.",
+        "sourceIds": [
+          "daiict",
+          "britannica"
+        ]
+      },
+      {
+        "title": "He raised from the public",
+        "body": "When banks refused, the 1977 IPO drew about 58,000 investors.",
+        "sourceIds": [
+          "britannica",
+          "nagpurtoday"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Move up the value chain",
+      "body": "Ambani went from trading yarn to making cloth.",
+      "practice": "Ask what your supplier earns that you could earn by making it yourself."
+    },
+    {
+      "title": "If one funding door closes, find another",
+      "body": "Banks refused; the public said yes.",
+      "practice": "List three different ways you could raise money, not just one."
+    },
+    {
+      "title": "Quality earns credibility",
+      "body": "The World Bank's praise of Naroda helped Reliance's reputation.",
+      "practice": "Find an outside judge whose approval would prove your quality."
+    }
+  ],
+  "sources": [
+    {
+      "id": "businesstoday-2026",
+      "title": "The road from Aden to Jamnagar: how Dhirubhai Ambani built the Reliance empire",
+      "publisher": "Business Today",
+      "year": "2026",
+      "type": "article",
+      "url": "https://www.businesstoday.in/latest/corporate/story/the-road-from-aden-to-jamnagar-how-dhirubhai-ambani-built-the-reliance-empire-537929-2026-06-19"
+    },
+    {
+      "id": "businesstoday-2017",
+      "title": "15 main events in Ambani family's rise to the top",
+      "publisher": "Business Today",
+      "year": "2017",
+      "type": "article",
+      "url": "https://businesstoday.in/amp/in-the-news/photo/mukesh-ambani-anil-ambani-dhirubhai-ambani-rise-to-the-top-5394-2017-02-16"
+    },
+    {
+      "id": "daiict",
+      "title": "Dhirubhai Ambani: short biography",
+      "publisher": "DA-IICT",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.daiict.ac.in/themes/daiict/images/short-biography.pdf"
+    },
+    {
+      "id": "britannica",
+      "title": "Dhirubhai Ambani",
+      "publisher": "Britannica Money",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.britannica.com/EBchecked/topic/859119"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Dhirubhai Ambani",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Dhirubhai_Ambani"
+    },
+    {
+      "id": "wikiwand",
+      "title": "Dhirubhai Ambani",
+      "publisher": "Wikipedia (via Wikiwand)",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.wikiwand.com/en/articles/Dhirubhai_Ambani"
+    },
+    {
+      "id": "business-standard",
+      "title": "40 years ago, and now: he changed the idiom of doing business",
+      "publisher": "Business Standard",
+      "year": "2015",
+      "type": "article",
+      "url": "https://www.business-standard.com/article/companies/40-years-ago-and-now-he-changed-the-idiom-of-doing-business-115011400005_1.html"
+    },
+    {
+      "id": "nagpurtoday",
+      "title": "The story of Reliance Industries",
+      "publisher": "Nagpur Today",
+      "year": "2015",
+      "type": "article",
+      "url": "https://www.nagpurtoday.in/?p=124418"
+    }
+  ],
+  "order": 25,
+  "wikipedia": "Dhirubhai Ambani"
+}

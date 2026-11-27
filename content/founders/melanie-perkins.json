@@ -1,0 +1,458 @@
+{
+  "slug": "melanie-perkins",
+  "name": "Melanie Perkins",
+  "wallName": "PERKINS",
+  "initials": "MP",
+  "role": "Co-founder of Canva (with Cliff Obrecht and Cameron Adams)",
+  "companies": [
+    "Fusion Books",
+    "Canva"
+  ],
+  "industry": "Software",
+  "group": "B",
+  "status": "published",
+  "descriptor": "More than 100 investors said no to Canva. She learned to kitesurf to keep talking to the one who might say yes.",
+  "lifespan": "b. 1987",
+  "portrait": {
+    "alt": "Initials of Melanie Perkins"
+  },
+  "failureTypes": [
+    "Investor rejection",
+    "Outsider location",
+    "No technical background"
+  ],
+  "lessonTags": [
+    "Proving the idea small",
+    "Relationship building",
+    "Filling the gap in your team"
+  ],
+  "summary": "Melanie Perkins started an online yearbook company, Fusion Books, from her mother's living room in Perth at 19. When she tried to fund a much bigger idea, a design platform for everyone, more than 100 investors turned her down: she was in Australia, in a relationship with her co-founder, and not technical. She kept building a relationship with one investor, Bill Tai, found a technical co-founder and launched Canva in 2013.",
+  "related": [
+    "sara-blakely",
+    "tobias-lutke"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "fusion-books",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "2007",
+      "headline": "Yearbooks from her mother's living room",
+      "dek": "",
+      "years": "2007",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 2007, at 19, Perkins and her partner Cliff Obrecht founded Fusion Books, which let schools design yearbooks with an online drag-and-drop editor."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "hustlefund",
+            "inc"
+          ]
+        },
+        {
+          "paragraphs": [
+            "They worked from her mother's living room, which also housed the printing equipment. The business grew across Australia and later operated in New Zealand and France."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "wikipedia",
+            "hustlefund",
+            "inc"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Age at founding",
+          "value": "19",
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "hustlefund",
+            "inc"
+          ]
+        },
+        {
+          "label": "Product",
+          "value": "Online yearbook design for schools",
+          "status": "reported",
+          "sourceIds": [
+            "wikipedia",
+            "hustlefund",
+            "inc"
+          ]
+        },
+        {
+          "label": "Office",
+          "value": "Her mother's living room",
+          "status": "reported",
+          "sourceIds": [
+            "wikipedia",
+            "hustlefund",
+            "inc"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wikipedia",
+        "hustlefund",
+        "inc"
+      ]
+    },
+    {
+      "slug": "the-bigger-idea",
+      "number": "02",
+      "title": "THE IDEA",
+      "kind": "story",
+      "kicker": "2007–2011",
+      "headline": "Yearbooks were the test",
+      "dek": "",
+      "years": "2007–2011",
+      "sections": [
+        {
+          "paragraphs": [
+            "Fusion Books showed that people with no design training could design if the tool was simple enough. It was a small part of a much larger ambition."
+          ],
+          "status": "interpretation",
+          "sourceIds": [
+            "bi",
+            "hsg"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Perkins wanted a single platform where anyone could design anything."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "bi",
+            "hsg"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "bi",
+        "hsg"
+      ]
+    },
+    {
+      "slug": "100-nos",
+      "number": "03",
+      "title": "THE REJECTIONS",
+      "kind": "story",
+      "kicker": "2011–2012",
+      "headline": "More than 100 investors said no",
+      "dek": "",
+      "years": "2011–2012",
+      "sections": [
+        {
+          "paragraphs": [
+            "Perkins spent about three months in San Francisco, living with her brother and pitching venture capitalists. More than 100 turned the idea down.",
+            "Their concerns included the company's location in Australia, the founders' romantic relationship and their lack of technical backgrounds."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "inc",
+            "wikipedia",
+            "bi"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "I remember thinking, 'Why is this so hard?'",
+        "speaker": "Melanie Perkins",
+        "context": "interview",
+        "sourceId": "inc"
+      },
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "What investors objected to",
+          "body": "Reported concerns included the company's location in Australia, the founders' relationship and their lack of technical backgrounds. A technical co-founder answered the last."
+        }
+      ],
+      "breakdown": {
+        "situation": "A founder from Perth pitching a design platform in San Francisco.",
+        "decision": "Pitch venture capitalists directly for about three months.",
+        "challenge": "More than 100 said no.",
+        "consequence": "Investors worried about location, the founders' relationship and their lack of technical background.",
+        "response": "She built a relationship with one investor, Bill Tai, and found a technical co-founder.",
+        "sourceIds": [
+          "inc",
+          "wikipedia",
+          "bi"
+        ]
+      },
+      "sourceIds": [
+        "inc",
+        "wikipedia",
+        "bi"
+      ]
+    },
+    {
+      "slug": "kitesurfing",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "2011–2012",
+      "headline": "Learning to kitesurf to keep a conversation going",
+      "dek": "",
+      "years": "2011–2012",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 2011 the Silicon Valley investor Bill Tai visited Perth to judge a start-up competition, where Perkins met him. He was interested if she could find a strong technical team.",
+            "She took kitesurfing lessons to build a relationship with Tai, and in 2012 was invited to MaiTai, his gathering of investors and kitesurfers in Maui."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "betaboom",
+            "forbes-it",
+            "bi"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Keep cold-pitching, or build a real relationship with one interested investor?",
+        "options": [
+          {
+            "label": "Keep pitching widely",
+            "note": "More meetings, more chances."
+          },
+          {
+            "label": "Learn kitesurfing to stay close to Bill Tai",
+            "note": "Fit into his world.",
+            "chosen": true
+          }
+        ],
+        "outcome": "She was invited to MaiTai in 2012, where she met people who led to Canva's team.",
+        "status": "reported",
+        "sourceIds": [
+          "betaboom",
+          "forbes-it",
+          "bi"
+        ]
+      },
+      "sourceIds": [
+        "betaboom",
+        "forbes-it",
+        "bi"
+      ]
+    },
+    {
+      "slug": "canva",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "2013",
+      "headline": "A technical co-founder, then Canva",
+      "dek": "",
+      "years": "2013",
+      "sections": [
+        {
+          "paragraphs": [
+            "Through Google Maps co-creator Lars Rasmussen, the founders met Cameron Adams, who became Canva's third co-founder. Tai and Rasmussen were among the early backers."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "hustlefund",
+            "wikipedia",
+            "rework"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Canva launched in 2013. By 2021 it reached a peak valuation of about $40 billion."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "hustlefund",
+            "wikipedia",
+            "rework"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Launched",
+          "value": "2013",
+          "status": "verified",
+          "sourceIds": [
+            "hustlefund",
+            "wikipedia",
+            "rework"
+          ]
+        },
+        {
+          "label": "Third co-founder",
+          "value": "Cameron Adams",
+          "status": "verified",
+          "sourceIds": [
+            "hustlefund",
+            "wikipedia",
+            "rework"
+          ]
+        },
+        {
+          "label": "Peak valuation, 2021",
+          "value": "About $40 billion",
+          "status": "reported",
+          "sourceIds": [
+            "hustlefund",
+            "wikipedia",
+            "rework"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hustlefund",
+        "wikipedia",
+        "rework"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "she",
+    "title": "How Perkins broke through",
+    "intro": "Perkins didn't recover from a collapse; she worked through more than 100 rejections. She did it by answering the objections one by one, not by pitching harder.",
+    "steps": [
+      {
+        "title": "She proved the idea in a small market first",
+        "body": "Fusion Books showed non-designers could design with the right tool.",
+        "sourceIds": [
+          "hustlefund",
+          "hsg"
+        ]
+      },
+      {
+        "title": "She treated every 'no' as feedback",
+        "body": "The founders refined Canva's concept after each rejection.",
+        "sourceIds": [
+          "surface"
+        ]
+      },
+      {
+        "title": "She invested in one relationship",
+        "body": "She met Bill Tai in Perth and kept in touch, even learning to kitesurf.",
+        "sourceIds": [
+          "betaboom",
+          "bi"
+        ]
+      },
+      {
+        "title": "She fixed the objection she could fix",
+        "body": "Investors worried about a non-technical team, so she found Cameron Adams as a technical co-founder.",
+        "sourceIds": [
+          "wikipedia",
+          "hustlefund"
+        ]
+      },
+      {
+        "title": "She stayed where she was",
+        "body": "Canva launched in 2013 and was built from Australia.",
+        "sourceIds": [
+          "rework"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "List the objections and fix the fixable ones",
+      "body": "A non-technical team was solvable; geography was not.",
+      "practice": "Write down every reason investors give for saying no, and act on the top one."
+    },
+    {
+      "title": "One believer can be enough",
+      "body": "Tai's interest opened the network that funded Canva.",
+      "practice": "Identify the one person most likely to back you and plan how to stay in their world."
+    },
+    {
+      "title": "Small businesses can be prototypes",
+      "body": "Fusion Books tested Canva's core idea.",
+      "practice": "Find a narrow market where you can test your big idea profitably."
+    }
+  ],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Melanie Perkins",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Melanie_Perkins"
+    },
+    {
+      "id": "hustlefund",
+      "title": "Melanie Perkins: The Canva Founder's Story for Investors",
+      "publisher": "Hustle Fund",
+      "year": "",
+      "type": "article",
+      "url": "https://www2.hustlefund.vc/post/angel-squad-melanie-perkins-investments-the-australian-founder-who-got-rejected-by-100-vcs-and-built-canva-into-a-42-billion-company"
+    },
+    {
+      "id": "inc",
+      "title": "10 Facts About Canva CEO Melanie Perkins",
+      "publisher": "Inc.",
+      "year": "",
+      "type": "article",
+      "url": "https://www.inc.com/larry-kim/10-facts-about-canva-ceo-melanie-perkins.html",
+      "author": "Larry Kim"
+    },
+    {
+      "id": "bi",
+      "title": "This 28-year-old startup founder learned to kiteboard to impress investors",
+      "publisher": "Business Insider India",
+      "year": "2016",
+      "type": "article",
+      "url": "https://businessinsider.in/this-28-year-old-startup-founder-learned-to-kiteboard-to-impress-investors-and-it-paid-off-big-time/amp_articleshow/53619090.cms"
+    },
+    {
+      "id": "hsg",
+      "title": "Melanie Perkins and Canva",
+      "publisher": "HSG Capital",
+      "year": "",
+      "type": "article",
+      "url": "https://www.hsgcap.com/?p=2639"
+    },
+    {
+      "id": "surface",
+      "title": "Melanie Perkins profile",
+      "publisher": "Surface",
+      "year": "",
+      "type": "article",
+      "url": "https://www.surfacemag.com/?p=145316"
+    },
+    {
+      "id": "betaboom",
+      "title": "How Melanie Perkins and Canva Revolutionized the World",
+      "publisher": "BetaBoom",
+      "year": "",
+      "type": "article",
+      "url": "https://betaboom.com/?p=26668"
+    },
+    {
+      "id": "forbes-it",
+      "title": "Melanie Perkins, storia della fondatrice miliardaria di Canva",
+      "publisher": "Forbes Italia",
+      "year": "2026",
+      "type": "article",
+      "url": "https://forbes.it/2026/06/30/melanie-perkins-storia-fondatrice-miliardaria-canva"
+    },
+    {
+      "id": "rework",
+      "title": "Melanie Perkins Leadership Style",
+      "publisher": "Rework",
+      "year": "",
+      "type": "article",
+      "url": "https://resources.rework.com/libraries/leadership-legends/melanie-perkins-leadership"
+    }
+  ],
+  "order": 18,
+  "wikipedia": "Melanie Perkins"
+}

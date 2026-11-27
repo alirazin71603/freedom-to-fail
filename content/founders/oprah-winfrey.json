@@ -1,0 +1,511 @@
+{
+  "slug": "oprah-winfrey",
+  "name": "Oprah Winfrey",
+  "wallName": "OPRAH",
+  "initials": "OW",
+  "role": "Media executive; founder of Harpo Productions",
+  "companies": [
+    "Harpo Productions",
+    "OWN"
+  ],
+  "industry": "Media",
+  "group": "B",
+  "status": "published",
+  "descriptor": "Removed from the evening news in Baltimore at 23. The 'demotion' put her on a talk show.",
+  "lifespan": "b. 1954",
+  "portrait": {
+    "alt": "Initials of Oprah Winfrey"
+  },
+  "failureTypes": [
+    "Removed from her job",
+    "Wrong role",
+    "Public demotion"
+  ],
+  "lessonTags": [
+    "Finding your format",
+    "Turning a demotion into a platform",
+    "Betting on a bigger market"
+  ],
+  "summary": "Oprah Winfrey was hired in 1976 as a co-anchor of Baltimore's 6 p.m. news, at 22. Less than a year later she was taken off the newscast. The station moved her to a new local talk show, People Are Talking, partly to use up her contract. She found her format there, moved to Chicago in 1983 to host a last-place morning show, and within months made it number one. In 1985 it was renamed The Oprah Winfrey Show.",
+  "researchNotes": [
+    "Details of her removal from the news come from Winfrey's own interviews, labelled as recollection."
+  ],
+  "related": [
+    "arianna-huffington",
+    "mary-kay-ash"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "baltimore",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1976",
+      "headline": "'What's an Oprah?'",
+      "dek": "",
+      "years": "1976",
+      "sections": [
+        {
+          "paragraphs": [
+            "After working as a reporter and anchor in Nashville, Winfrey moved to Baltimore's WJZ-TV in 1976, at 22, as co-anchor of the expanded 6 p.m. news alongside the veteran anchor Jerry Turner."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "philly",
+            "aol-parade",
+            "baltimore-mag",
+            "fishbowl"
+          ]
+        },
+        {
+          "paragraphs": [
+            "The station promoted her with the tagline 'What's an Oprah?'. The pairing was difficult from the start; Turner had expected a friend to get the seat."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "philly",
+            "aol-parade",
+            "baltimore-mag",
+            "fishbowl"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Station",
+          "value": "WJZ-TV, Baltimore",
+          "status": "verified",
+          "sourceIds": [
+            "philly",
+            "aol-parade",
+            "baltimore-mag",
+            "fishbowl"
+          ]
+        },
+        {
+          "label": "Age",
+          "value": "22",
+          "status": "reported",
+          "sourceIds": [
+            "philly",
+            "aol-parade",
+            "baltimore-mag",
+            "fishbowl"
+          ]
+        },
+        {
+          "label": "Slot",
+          "value": "Co-anchor, 6 p.m. news",
+          "status": "reported",
+          "sourceIds": [
+            "philly",
+            "aol-parade",
+            "baltimore-mag",
+            "fishbowl"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "philly",
+        "aol-parade",
+        "baltimore-mag",
+        "fishbowl"
+      ]
+    },
+    {
+      "slug": "removed",
+      "number": "02",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "1977",
+      "headline": "Taken off the news",
+      "dek": "",
+      "years": "1977",
+      "sections": [
+        {
+          "paragraphs": [
+            "By her account she struggled to keep her distance from the stories she covered, and was not suited to hard news. She has said she was removed from the 6 p.m. news on 1 April 1977, and at first thought it was an April Fool's joke.",
+            "She later described it simply: 'I failed in Baltimore.' The station did not want to pay out her contract, so it found her something else to do."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "adweek",
+            "aol-parade",
+            "aol-people"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "I failed. I failed in Baltimore.",
+        "speaker": "Oprah Winfrey",
+        "context": "CBS Sunday Morning, 2026",
+        "sourceId": "aol-parade"
+      },
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "Her account",
+          "body": "Details of her removal from the news come from Winfrey's own interviews and are shown as recollection."
+        }
+      ],
+      "breakdown": {
+        "situation": "A young co-anchor in a difficult pairing.",
+        "decision": "Stay close to the people in her stories.",
+        "challenge": "She was not suited to hard news.",
+        "consequence": "She was removed from the 6 p.m. news in 1977.",
+        "response": "The station moved her to other work rather than pay out her contract.",
+        "sourceIds": [
+          "adweek",
+          "aol-parade",
+          "aol-people"
+        ]
+      },
+      "sourceIds": [
+        "adweek",
+        "aol-parade",
+        "aol-people"
+      ]
+    },
+    {
+      "slug": "people-are-talking",
+      "number": "03",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1978–1983",
+      "headline": "A talk show meant to get rid of her",
+      "dek": "",
+      "years": "1978–1983",
+      "sections": [
+        {
+          "paragraphs": [
+            "In August 1978 WJZ launched a local talk show, People Are Talking, with Winfrey and Richard Sher as co-hosts. She has said she was put on it partly to use up her contract."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "tmdb",
+            "aol-people",
+            "soulofamerica",
+            "adweek"
+          ]
+        },
+        {
+          "paragraphs": [
+            "It was where she found her calling. The show outperformed everything in its time slot, and she hosted it for about six years."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "tmdb",
+            "aol-people",
+            "soulofamerica",
+            "adweek"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Treat the talk show as a demotion, or as a new chance?",
+        "options": [
+          {
+            "label": "See it as a dead end",
+            "note": "It was partly meant to use up her contract."
+          },
+          {
+            "label": "Commit to it",
+            "note": "Try a format that suited her.",
+            "chosen": true
+          }
+        ],
+        "outcome": "The show led its time slot, and she hosted it for about six years.",
+        "status": "reported",
+        "sourceIds": [
+          "tmdb",
+          "aol-people",
+          "soulofamerica",
+          "adweek"
+        ]
+      },
+      "sourceIds": [
+        "tmdb",
+        "aol-people",
+        "soulofamerica",
+        "adweek"
+      ]
+    },
+    {
+      "slug": "chicago",
+      "number": "04",
+      "title": "THE BIG BET",
+      "kind": "story",
+      "kicker": "1983–1984",
+      "headline": "A last-place show in a bigger market",
+      "dek": "",
+      "years": "1983–1984",
+      "sections": [
+        {
+          "paragraphs": [
+            "In December 1983 Winfrey left for Chicago, the third-largest television market and home of Phil Donahue, to host AM Chicago on WLS-TV, a half-hour morning show that was a chronic last-place finisher."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "cbs-tbt",
+            "encyclopedia",
+            "philly"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Within a few months she took it to number one."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "cbs-tbt",
+            "encyclopedia",
+            "philly"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Show",
+          "value": "AM Chicago, WLS-TV",
+          "status": "verified",
+          "sourceIds": [
+            "cbs-tbt",
+            "encyclopedia",
+            "philly"
+          ]
+        },
+        {
+          "label": "Ratings when she arrived",
+          "value": "Last place",
+          "status": "reported",
+          "sourceIds": [
+            "cbs-tbt",
+            "encyclopedia",
+            "philly"
+          ]
+        },
+        {
+          "label": "Within months",
+          "value": "Number one",
+          "status": "reported",
+          "sourceIds": [
+            "cbs-tbt",
+            "encyclopedia",
+            "philly"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cbs-tbt",
+        "encyclopedia",
+        "philly"
+      ]
+    },
+    {
+      "slug": "the-show",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1985",
+      "headline": "The Oprah Winfrey Show",
+      "dek": "",
+      "years": "1985",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1985 AM Chicago was renamed The Oprah Winfrey Show. The show later went national and ran for 25 years."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "philly",
+            "aol-people",
+            "cbs-remembers"
+          ]
+        },
+        {
+          "paragraphs": [
+            "When she left WJZ, Jerry Turner, the co-anchor of her failed newscast, sent her off with warm wishes."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "philly",
+            "aol-people",
+            "cbs-remembers"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "philly",
+        "aol-people",
+        "cbs-remembers"
+      ],
+      "photo": {
+        "file": "Harpo Studio sign.jpg",
+        "alt": "The Harpo Studios sign in Chicago",
+        "caption": "The Harpo Studios sign in Chicago, where The Oprah Winfrey Show was later produced, photographed in 2007."
+      }
+    }
+  ],
+  "comeback": {
+    "pronoun": "she",
+    "title": "How Winfrey came back",
+    "intro": "Winfrey's comeback started with a role she did not choose. She treated the demotion as a chance to find the format she was actually good at, then took it to a bigger stage.",
+    "steps": [
+      {
+        "title": "She accepted the demotion instead of quitting",
+        "body": "When the station moved her off the news, she stayed and took the new role.",
+        "sourceIds": [
+          "aol-people",
+          "koimoi"
+        ]
+      },
+      {
+        "title": "She found what she was good at",
+        "body": "Her empathy, a problem on the news desk, made People Are Talking work.",
+        "sourceIds": [
+          "aol-people",
+          "soulofamerica"
+        ]
+      },
+      {
+        "title": "She built a track record locally",
+        "body": "She co-hosted the show for about six years.",
+        "sourceIds": [
+          "adweek"
+        ]
+      },
+      {
+        "title": "She moved to a bigger market",
+        "body": "In 1983 she took over AM Chicago in the third-largest TV market.",
+        "sourceIds": [
+          "encyclopedia"
+        ]
+      },
+      {
+        "title": "She turned around a failing show",
+        "body": "Within months the last-place show was number one, and in 1985 it took her name.",
+        "sourceIds": [
+          "philly"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "A demotion can show you your real strength",
+      "body": "What hurt her as a reporter helped her as a host.",
+      "practice": "List the traits that cause you problems at work, and the roles where they would help."
+    },
+    {
+      "title": "Prove it small, then move up",
+      "body": "Six years in Baltimore prepared her for Chicago.",
+      "practice": "Build a measurable track record before you ask for the bigger stage."
+    },
+    {
+      "title": "Take over things that are failing",
+      "body": "AM Chicago was in last place when she arrived.",
+      "practice": "Look for a struggling project where improvement will be easy to see."
+    }
+  ],
+  "sources": [
+    {
+      "id": "philly",
+      "title": "The Philadelphia Inquirer, page 459",
+      "publisher": "The Philadelphia Inquirer (via Newspapers.com)",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.newspapers.com/newspage/169354352/"
+    },
+    {
+      "id": "aol-parade",
+      "title": "Oprah Winfrey Reveals Her First News Co-Anchor 'Hated' Her",
+      "publisher": "Parade (via AOL)",
+      "year": "2026",
+      "type": "article",
+      "url": "https://www.aol.com/articles/oprah-winfrey-reveals-her-first-182042764.html"
+    },
+    {
+      "id": "aol-people",
+      "title": "Oprah Winfrey Was Fired as a Local TV News Reporter. It Led to Her Iconic Talk Show",
+      "publisher": "People (via AOL)",
+      "year": "",
+      "type": "article",
+      "url": "https://www.aol.com/lifestyle/oprah-winfrey-fired-local-tv-200000681.html"
+    },
+    {
+      "id": "baltimore-mag",
+      "title": "When Oprah Was Ours",
+      "publisher": "Baltimore Magazine",
+      "year": "2011",
+      "type": "article",
+      "url": "https://www.baltimoremagazine.com/section/community/when-oprah-was-ours/"
+    },
+    {
+      "id": "fishbowl",
+      "title": "Back when Oprah lived in Baltimore",
+      "publisher": "Baltimore Fishbowl",
+      "year": "",
+      "type": "article",
+      "url": "https://baltimorefishbowl.com/stories/back-oprah-lived-baltimore/"
+    },
+    {
+      "id": "adweek",
+      "title": "Oprah on Her Time at WJZ",
+      "publisher": "Adweek TVSpy",
+      "year": "",
+      "type": "article",
+      "url": "https://www.adweek.com/tvspy/oprah-on-her-time-at-wjz-humiliated-embarrassed-and-sexually-harassed/"
+    },
+    {
+      "id": "tmdb",
+      "title": "People Are Talking (1978)",
+      "publisher": "The Movie Database",
+      "year": "",
+      "type": "archive",
+      "url": "https://themoviedb.org/tv/5794"
+    },
+    {
+      "id": "soulofamerica",
+      "title": "Oprah's Baltimore Milestone",
+      "publisher": "Soul of America",
+      "year": "",
+      "type": "article",
+      "url": "https://soulofamerica.com/us-cities/baltimore/oprahs-baltimore-milestone/"
+    },
+    {
+      "id": "koimoi",
+      "title": "Oprah Winfrey's First TV Job Ended In Failure",
+      "publisher": "Koimoi",
+      "year": "",
+      "type": "article",
+      "url": "https://koimoi.com/television/oprah-winfreys-first-tv-job-ended-in-failure-but-her-demotion-paved-the-way-for-her-historic-talk-show-success"
+    },
+    {
+      "id": "cbs-tbt",
+      "title": "#TBT: Happy Birthday, Oprah!",
+      "publisher": "CBS News Baltimore",
+      "year": "",
+      "type": "article",
+      "url": "https://cbsnews.com/baltimore/news/tbt-happy-birthday-oprah"
+    },
+    {
+      "id": "cbs-remembers",
+      "title": "WJZ Remembers Oprah As She Starts New Chapter",
+      "publisher": "CBS News Baltimore",
+      "year": "2011",
+      "type": "article",
+      "url": "https://www.cbsnews.com/baltimore/news/wjz-remembers-oprah-as-she-starts-new-chapter"
+    },
+    {
+      "id": "encyclopedia",
+      "title": "On Television",
+      "publisher": "Encyclopedia.com",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.encyclopedia.com/women/culture-magazines/television"
+    }
+  ],
+  "order": 17,
+  "wikipedia": "Oprah Winfrey"
+}

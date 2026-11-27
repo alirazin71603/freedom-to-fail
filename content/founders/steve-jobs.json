@@ -1,0 +1,916 @@
+{
+  "slug": "steve-jobs",
+  "name": "Steve Jobs",
+  "wallName": "JOBS",
+  "initials": "SJ",
+  "role": "Co-founder of Apple; founder of NeXT; CEO of Pixar",
+  "companies": [
+    "Apple",
+    "NeXT",
+    "Pixar"
+  ],
+  "industry": "Technology",
+  "group": "A",
+  "status": "published",
+  "descriptor": "Pushed out of the company he co-founded. Came back 12 years later.",
+  "lifespan": "1955–2011",
+  "portrait": {
+    "alt": "Initials of Steve Jobs"
+  },
+  "failureTypes": [
+    "Lost control of company",
+    "Failed products",
+    "Co-founder / board conflict",
+    "Near-bankruptcy (company)"
+  ],
+  "lessonTags": [
+    "Focus",
+    "Rebuilding after being fired",
+    "Learning from product failure",
+    "Timing"
+  ],
+  "summary": "Apple's co-founder lost his operating role in 1985 after a boardroom power struggle. He spent the next decade building NeXT, which struggled commercially, and funding Pixar, which lost money for years. Apple's purchase of NeXT in 1996 brought him back to a company in deep trouble.",
+  "researchNotes": [
+    "Jobs's own framing of his firing comes from his 2005 Stanford speech; it is presented as his recollection.",
+    "Reported prices for Apple's purchase of NeXT range from about $400M to $430M depending on the source and on whether stock is counted; we show the range."
+  ],
+  "lastReviewed": "2026-11",
+  "related": [
+    "walt-disney",
+    "jack-ma"
+  ],
+  "journey": [
+    {
+      "label": "Atari",
+      "years": "1974",
+      "kind": "job",
+      "note": "Technician at the video-game maker."
+    },
+    {
+      "label": "Apple",
+      "years": "1976–1985",
+      "kind": "venture",
+      "note": "Co-founded with Steve Wozniak; Apple II becomes a hit."
+    },
+    {
+      "label": "Pushed out",
+      "years": "1985",
+      "kind": "setback",
+      "note": "Loses operating role, then resigns."
+    },
+    {
+      "label": "NeXT",
+      "years": "1985–1997",
+      "kind": "venture",
+      "note": "Hardware flops; software survives."
+    },
+    {
+      "label": "Pixar",
+      "years": "1986–2006",
+      "kind": "pivot",
+      "note": "Funds a graphics unit through years of losses."
+    },
+    {
+      "label": "Apple, again",
+      "years": "1997–2011",
+      "kind": "success",
+      "note": "Returns via the NeXT acquisition."
+    }
+  ],
+  "timeline": [
+    {
+      "year": "1972",
+      "title": "Drops out of Reed College",
+      "detail": "Leaves after one semester but keeps auditing classes, including calligraphy.",
+      "kind": "context",
+      "status": "recollection",
+      "chapter": "the-beginning",
+      "sourceIds": [
+        "stanford-2005",
+        "isaacson"
+      ]
+    },
+    {
+      "year": "1976",
+      "title": "Apple is founded",
+      "detail": "Jobs and Steve Wozniak start Apple; the Apple I is sold as a bare circuit board.",
+      "kind": "milestone",
+      "status": "verified",
+      "chapter": "the-beginning",
+      "sourceIds": [
+        "isaacson"
+      ]
+    },
+    {
+      "year": "1980",
+      "title": "Apple goes public",
+      "detail": "Apple's December 1980 IPO makes its founders wealthy. The same year the Apple III launches with reliability problems.",
+      "kind": "milestone",
+      "status": "verified",
+      "chapter": "the-beginning",
+      "sourceIds": [
+        "isaacson"
+      ]
+    },
+    {
+      "year": "1983",
+      "title": "Lisa launches at $9,995",
+      "detail": "Technically ambitious, commercially weak. Jobs had already been moved off the project.",
+      "kind": "setback",
+      "status": "verified",
+      "chapter": "the-misfires",
+      "sourceIds": [
+        "isaacson",
+        "becoming"
+      ]
+    },
+    {
+      "year": "1984",
+      "title": "Macintosh launches",
+      "detail": "Strong debut, then sales fall short of forecasts during 1984–85.",
+      "kind": "milestone",
+      "status": "reported",
+      "chapter": "the-misfires",
+      "sourceIds": [
+        "isaacson"
+      ]
+    },
+    {
+      "year": "1985",
+      "title": "Board sides with Sculley",
+      "detail": "After a power struggle with CEO John Sculley, Jobs is removed from running the Macintosh division and resigns in September.",
+      "kind": "setback",
+      "status": "verified",
+      "chapter": "the-fall",
+      "sourceIds": [
+        "isaacson",
+        "stanford-2005",
+        "computinghistory"
+      ]
+    },
+    {
+      "year": "1985",
+      "title": "Founds NeXT",
+      "detail": "Starts a computer company aimed at higher education, taking several Apple employees with him.",
+      "kind": "decision",
+      "status": "verified",
+      "chapter": "the-wilderness",
+      "sourceIds": [
+        "fortune-next"
+      ]
+    },
+    {
+      "year": "1986",
+      "title": "Buys Lucasfilm's graphics group",
+      "detail": "Pays about $5M plus $5M of capital; the unit becomes Pixar.",
+      "kind": "decision",
+      "status": "reported",
+      "chapter": "the-wilderness",
+      "sourceIds": [
+        "isaacson"
+      ]
+    },
+    {
+      "year": "1993",
+      "title": "NeXT exits hardware",
+      "detail": "The NeXT computer sells poorly; the company becomes a software business.",
+      "kind": "setback",
+      "status": "verified",
+      "chapter": "the-wilderness",
+      "sourceIds": [
+        "fortune-next"
+      ]
+    },
+    {
+      "year": "1995",
+      "title": "Toy Story and Pixar IPO",
+      "detail": "The first fully computer-animated feature is released in November; Pixar goes public days later.",
+      "kind": "milestone",
+      "status": "verified",
+      "chapter": "the-turning-point",
+      "sourceIds": [
+        "isaacson"
+      ]
+    },
+    {
+      "year": "1996",
+      "title": "Apple announces NeXT purchase",
+      "detail": "Announced 20 December 1996; Apple wants NeXT's operating system. Jobs returns as an adviser.",
+      "kind": "decision",
+      "status": "verified",
+      "chapter": "the-turning-point",
+      "sourceIds": [
+        "computinghistory",
+        "fortune-next"
+      ]
+    },
+    {
+      "year": "1997",
+      "title": "Interim CEO",
+      "detail": "Gil Amelio departs in July; Jobs becomes interim CEO in September. Microsoft invests $150M in August.",
+      "kind": "decision",
+      "status": "verified",
+      "chapter": "the-comeback",
+      "sourceIds": [
+        "computinghistory",
+        "time-obit"
+      ]
+    },
+    {
+      "year": "1998",
+      "title": "iMac",
+      "detail": "The first major product of the new era ships in August.",
+      "kind": "milestone",
+      "status": "verified",
+      "chapter": "the-comeback",
+      "sourceIds": [
+        "isaacson"
+      ]
+    },
+    {
+      "year": "2001",
+      "title": "iPod",
+      "detail": "Apple moves beyond the Mac.",
+      "kind": "milestone",
+      "status": "verified",
+      "chapter": "the-breakthrough",
+      "sourceIds": [
+        "isaacson"
+      ]
+    },
+    {
+      "year": "2006",
+      "title": "Disney acquires Pixar",
+      "detail": "An all-stock deal valued at about $7.4B makes Jobs Disney's largest individual shareholder.",
+      "kind": "milestone",
+      "status": "verified",
+      "chapter": "the-breakthrough",
+      "sourceIds": [
+        "isaacson"
+      ]
+    },
+    {
+      "year": "2007",
+      "title": "iPhone",
+      "detail": "Announced in January, released in June.",
+      "kind": "milestone",
+      "status": "verified",
+      "chapter": "the-breakthrough",
+      "sourceIds": [
+        "isaacson"
+      ]
+    },
+    {
+      "year": "2011",
+      "title": "Dies at 56",
+      "detail": "Jobs dies on 5 October 2011, weeks after stepping down as CEO.",
+      "kind": "context",
+      "status": "verified",
+      "chapter": "the-breakthrough",
+      "sourceIds": [
+        "time-obit"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "slug": "the-beginning",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1955–1980",
+      "headline": "A dropout, a friend, and a circuit board",
+      "dek": "Before Apple was a company, it was two people selling a board that customers had to finish building themselves.",
+      "years": "1955–1980",
+      "sections": [
+        {
+          "paragraphs": [
+            "Steve Jobs was born in San Francisco in 1955 and adopted by Paul and Clara Jobs. He enrolled at Reed College in Oregon in 1972 and left after one semester, saying later that he could not justify his parents' savings being spent on tuition.",
+            "He kept auditing classes. One was calligraphy, which he later credited with shaping the Macintosh's typography. That link is his own account, told in hindsight."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "stanford-2005"
+          ]
+        },
+        {
+          "heading": "The first company",
+          "paragraphs": [
+            "After a stint at Atari, Jobs co-founded Apple with Steve Wozniak in 1976. Wozniak designed the Apple I; Jobs pushed to sell it. The Apple II followed in 1977 and turned Apple into a real business. Apple went public in December 1980.",
+            "This chapter matters for what came after. Early success gave Jobs credibility, and it also gave him a fixed idea of how products should be made. Both would be tested."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "isaacson"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Apple founded",
+          "value": "1976",
+          "status": "verified",
+          "sourceIds": [
+            "isaacson"
+          ]
+        },
+        {
+          "label": "Co-founder",
+          "value": "Steve Wozniak",
+          "status": "verified",
+          "sourceIds": [
+            "isaacson"
+          ]
+        },
+        {
+          "label": "IPO",
+          "value": "Dec 1980",
+          "status": "verified",
+          "sourceIds": [
+            "isaacson"
+          ]
+        }
+      ],
+      "showJourney": true,
+      "sourceIds": [
+        "stanford-2005",
+        "isaacson"
+      ],
+      "photo": {
+        "file": "Apple I Computer.jpg",
+        "alt": "An Apple I circuit board in a wooden case",
+        "caption": "An Apple I, the company's first product (1976), on display at the Smithsonian."
+      }
+    },
+    {
+      "slug": "the-misfires",
+      "number": "02",
+      "title": "THE MISFIRES",
+      "kind": "story",
+      "kicker": "1980–1985",
+      "headline": "Two expensive products that did not sell",
+      "dek": "Apple's success with the Apple II hid how hard the next product would be. The Apple III and the Lisa both missed.",
+      "years": "1980–1985",
+      "sections": [
+        {
+          "paragraphs": [
+            "The Apple III launched in 1980 with reliability problems and never matched the Apple II. The Lisa, released in 1983, introduced a graphical interface and a mouse to Apple's business customers, but at $9,995 it was far too expensive for its market.",
+            "Jobs had been moved off the Lisa team before launch and took over the smaller Macintosh project. The Mac launched in January 1984 to enormous attention. Sales then fell short of the forecasts Apple had planned around."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "isaacson",
+            "becoming"
+          ]
+        },
+        {
+          "heading": "Why it matters",
+          "paragraphs": [
+            "Both failures came from products pitched at a price or performance their buyers would not accept. The pattern of ambitious design, a high price and weak volume showed up again at NeXT. Jobs only broke it after he returned to Apple."
+          ],
+          "status": "interpretation"
+        }
+      ],
+      "breakdown": {
+        "situation": "Apple needed a successor to the Apple II.",
+        "decision": "Build technically ambitious machines (Apple III, Lisa) for business buyers.",
+        "challenge": "Reliability problems and a $9,995 price for the Lisa.",
+        "consequence": "Weak sales; internal conflict over which project mattered.",
+        "response": "Focus shifted to the cheaper Macintosh, led by Jobs.",
+        "sourceIds": [
+          "isaacson",
+          "becoming"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Lisa price",
+          "value": "$9,995",
+          "status": "verified",
+          "sourceIds": [
+            "isaacson"
+          ]
+        },
+        {
+          "label": "Mac launch",
+          "value": "Jan 1984",
+          "status": "verified",
+          "sourceIds": [
+            "isaacson"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "isaacson",
+        "becoming"
+      ],
+      "photo": {
+        "file": "Apple Computer, 1983 (Lisa).jpg",
+        "alt": "A man using an Apple Lisa computer",
+        "caption": "An Apple Lisa in use at an Apple convention in Boston, spring 1983. It cost $9,995."
+      }
+    },
+    {
+      "slug": "the-fall",
+      "number": "03",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "1985",
+      "headline": "Pushed out of the company he started",
+      "dek": "In 1985 Apple's board backed the CEO Jobs had recruited and removed him from operations. By September he had resigned.",
+      "years": "1983–1985",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1983 Jobs recruited John Sculley from Pepsi to run Apple. Two years later, as Mac sales disappointed, the two clashed over strategy and control. In May 1985 the board sided with Sculley, and Jobs was removed from leading the Macintosh division.",
+            "He was left with a title and no operating role. In September 1985 he resigned from Apple."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "isaacson",
+            "computinghistory"
+          ]
+        },
+        {
+          "heading": "How he described it",
+          "paragraphs": [
+            "In his 2005 Stanford speech, Jobs said that losing the focus of his adult life in public was devastating, and that for a few months he did not know what to do. That is the only first-hand account here. We do not add detail beyond what he said."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "stanford-2005"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "Mac sales fell short; Apple was under financial pressure.",
+        "decision": "Jobs challenged CEO John Sculley for control of the company's direction.",
+        "challenge": "The board, not the founder, held the power to decide.",
+        "consequence": "Jobs lost his operating role in May 1985 and resigned in September.",
+        "response": "Within weeks he founded NeXT.",
+        "sourceIds": [
+          "isaacson",
+          "computinghistory"
+        ]
+      },
+      "decision": {
+        "question": "Stay at Apple without real authority, or leave?",
+        "options": [
+          {
+            "label": "Stay as chairman with no operating role",
+            "note": "Keeps a symbolic seat; no influence over products."
+          },
+          {
+            "label": "Resign and start again",
+            "note": "Gives up the platform he built.",
+            "chosen": true
+          }
+        ],
+        "outcome": "He resigned and founded NeXT, taking several Apple employees with him.",
+        "status": "verified",
+        "sourceIds": [
+          "isaacson",
+          "fortune-next"
+        ]
+      },
+      "sourceIds": [
+        "isaacson",
+        "stanford-2005",
+        "computinghistory"
+      ],
+      "photo": {
+        "file": "Computer macintosh 128k, 1984 (all about Apple onlus).jpg",
+        "alt": "The original beige Macintosh computer",
+        "caption": "The original 1984 Macintosh, in a museum display. Its sales fell short of forecasts."
+      }
+    },
+    {
+      "slug": "the-wilderness",
+      "number": "04",
+      "title": "THE WILDERNESS",
+      "kind": "story",
+      "kicker": "1985–1995",
+      "headline": "A beautiful computer nobody bought, and a studio that kept losing money",
+      "dek": "NeXT and Pixar were the lowest stretch of his career by commercial measures. Both taught him things Apple would later need.",
+      "years": "1985–1995",
+      "sections": [
+        {
+          "heading": "NeXT",
+          "paragraphs": [
+            "NeXT launched its first computer, a black magnesium cube, in 1988. It was praised for its software and criticised for its price. Sales were small. In 1993 NeXT stopped making hardware and sold its hardware business to Canon, keeping its NeXTSTEP software."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "fortune-next",
+            "time-obit"
+          ]
+        },
+        {
+          "heading": "Pixar",
+          "paragraphs": [
+            "In 1986 Jobs bought Lucasfilm's computer graphics division, reportedly paying about $5 million and committing about $5 million more in capital. It sold hardware and made short films and adverts, and it lost money for years. Jobs kept funding it."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "isaacson"
+          ]
+        },
+        {
+          "heading": "What this period actually was",
+          "paragraphs": [
+            "This was not one failure. It was a decade of partial ones: the wrong price, the wrong market, a business model that did not work. Jobs's response was to narrow down. NeXT became a software company, and Pixar moved toward feature films."
+          ],
+          "status": "interpretation"
+        }
+      ],
+      "breakdown": {
+        "situation": "Two companies, both burning cash.",
+        "decision": "Build premium NeXT hardware; keep funding Pixar.",
+        "challenge": "NeXT's price limited its market; Pixar's hardware business did not scale.",
+        "consequence": "NeXT exits hardware in 1993; Pixar survives on Jobs's money.",
+        "response": "Narrow each company to its strongest asset: software and storytelling.",
+        "sourceIds": [
+          "fortune-next",
+          "isaacson"
+        ]
+      },
+      "decision": {
+        "question": "Keep funding a money-losing Pixar or cut his losses?",
+        "options": [
+          {
+            "label": "Sell or shut Pixar",
+            "note": "Stops the cash drain."
+          },
+          {
+            "label": "Keep funding, refocus on film",
+            "note": "Bets on Toy Story.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Toy Story (1995) and the Pixar IPO changed his financial position and his reputation.",
+        "status": "reported",
+        "sourceIds": [
+          "isaacson"
+        ]
+      },
+      "showJourney": true,
+      "sourceIds": [
+        "fortune-next",
+        "isaacson",
+        "time-obit"
+      ],
+      "photo": {
+        "file": "NeXTcube computer (1990) - Computer History Museum.jpg",
+        "alt": "A black NeXT cube computer with monitor",
+        "caption": "A NeXT cube at the Computer History Museum: praised for its software, held back by its price."
+      }
+    },
+    {
+      "slug": "the-turning-point",
+      "number": "05",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1995–1997",
+      "headline": "Apple needed an operating system. It got Jobs back too.",
+      "dek": "Apple had failed to build its next-generation software. NeXT had exactly that, and selling it brought its founder back.",
+      "years": "1995–1997",
+      "sections": [
+        {
+          "paragraphs": [
+            "Toy Story was released in November 1995 and Pixar went public within days. Meanwhile Apple was in trouble: TIME later reported $1.8 billion in losses across fiscal 1996 and 1997, and its in-house next-generation operating system had stalled.",
+            "On 20 December 1996, Apple announced it would buy NeXT for its software. The deal closed in February 1997. Reported prices range from about $400 million to $430 million. Jobs came back as an adviser to CEO Gil Amelio.",
+            "By July 1997 Amelio was out. In September Jobs became interim CEO."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "computinghistory",
+            "fortune-next",
+            "time-obit"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "NeXT deal announced",
+          "value": "20 Dec 1996",
+          "status": "verified",
+          "sourceIds": [
+            "computinghistory"
+          ]
+        },
+        {
+          "label": "Reported price",
+          "value": "$400M–$430M",
+          "status": "reported",
+          "sourceIds": [
+            "computinghistory",
+            "fortune-next",
+            "time-obit"
+          ]
+        },
+        {
+          "label": "Apple losses FY96–97",
+          "value": "$1.8B",
+          "status": "reported",
+          "sourceIds": [
+            "time-obit"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "Timing, not just persistence",
+          "body": "NeXT's software became valuable because Apple's own project had failed. Jobs did not plan that. It was an opportunity he was ready to take, which is a different lesson from 'never give up'."
+        }
+      ],
+      "sourceIds": [
+        "computinghistory",
+        "fortune-next",
+        "time-obit"
+      ]
+    },
+    {
+      "slug": "the-comeback",
+      "number": "06",
+      "title": "THE COMEBACK",
+      "kind": "story",
+      "kicker": "1997–1998",
+      "headline": "Cut almost everything, then build one thing well",
+      "dek": "The returning Jobs did less, not more. Apple's product line shrank to a handful of machines.",
+      "years": "1997–1998",
+      "sections": [
+        {
+          "heading": "What he stopped",
+          "paragraphs": [
+            "Jobs cut Apple's sprawling product line down to a few core machines, which Isaacson describes as a simple grid of consumer and professional desktops and laptops. Apple also ended its programme of licensing the Mac OS to clone makers."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "isaacson"
+          ]
+        },
+        {
+          "heading": "What he started",
+          "paragraphs": [
+            "In August 1997 Apple announced a $150 million investment from Microsoft, a long-time rival, along with a settlement of disputes between the two companies. In August 1998 the iMac shipped. It was the first product that showed the new Apple."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "time-obit",
+            "isaacson"
+          ]
+        },
+        {
+          "heading": "How his thinking changed",
+          "paragraphs": [
+            "The founder who once fought his board now ran a company built around focus and saying no. Jobs himself linked this to the years away from Apple."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "stanford-2005"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "awful-tasting medicine, but I guess the patient needed it.",
+        "speaker": "Steve Jobs",
+        "context": "On being fired from Apple, Stanford commencement, 2005",
+        "sourceId": "stanford-2005"
+      },
+      "breakdown": {
+        "situation": "Apple was losing money with too many products.",
+        "decision": "Cut the line to a handful; accept Microsoft's investment.",
+        "challenge": "Alienating loyal users and partners (clone makers).",
+        "consequence": "Clearer product line; iMac ships in 1998.",
+        "response": "A sequence of focused launches over the next decade.",
+        "sourceIds": [
+          "isaacson",
+          "time-obit"
+        ]
+      },
+      "sourceIds": [
+        "isaacson",
+        "time-obit",
+        "stanford-2005"
+      ],
+      "photo": {
+        "file": "IMac Bondi Blue.jpg",
+        "alt": "A translucent blue iMac G3",
+        "caption": "The original 'Bondi Blue' iMac, which shipped in August 1998."
+      }
+    },
+    {
+      "slug": "the-breakthrough",
+      "number": "07",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "2001–2011",
+      "headline": "From computer maker to consumer-technology company",
+      "dek": "In the decade after the iMac, Apple launched products in categories it had never been in.",
+      "years": "2001–2011",
+      "sections": [
+        {
+          "paragraphs": [
+            "The iPod launched in 2001, the iTunes Store in 2003 and the iPhone in 2007. In 2006 Disney acquired Pixar in an all-stock deal valued at about $7.4 billion, making Jobs Disney's largest individual shareholder.",
+            "Jobs was diagnosed with pancreatic cancer in 2003. He stepped down as CEO in August 2011 and died on 5 October 2011."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "isaacson",
+            "time-obit"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "iPod",
+          "value": "2001",
+          "status": "verified",
+          "sourceIds": [
+            "isaacson"
+          ]
+        },
+        {
+          "label": "iPhone",
+          "value": "2007",
+          "status": "verified",
+          "sourceIds": [
+            "isaacson"
+          ]
+        },
+        {
+          "label": "Disney–Pixar deal",
+          "value": "~$7.4B (2006)",
+          "status": "verified",
+          "sourceIds": [
+            "isaacson"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "isaacson",
+        "time-obit"
+      ],
+      "photo": {
+        "file": "Steve Jobs presents iPhone.jpg",
+        "alt": "Steve Jobs on stage holding up the first iPhone",
+        "caption": "Jobs introduces the iPhone at Macworld in San Francisco, 9 January 2007."
+      }
+    },
+    {
+      "slug": "the-lessons",
+      "number": "08",
+      "title": "THE LESSONS",
+      "kind": "lessons",
+      "kicker": "What to take from it",
+      "headline": "What Jobs's comeback actually teaches",
+      "dek": "Not 'never give up'. These are the specific decisions that changed the outcome.",
+      "sourceIds": [],
+      "sections": []
+    },
+    {
+      "slug": "sources",
+      "number": "09",
+      "title": "SOURCES",
+      "kind": "sources",
+      "kicker": "Research",
+      "headline": "Sources & further reading",
+      "dek": "Where each claim comes from, and how confident we are in it.",
+      "sourceIds": [],
+      "sections": []
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Control of a company is a structural question, not a moral one",
+      "body": "Jobs recruited the CEO who later replaced him. The board's authority, not his role as founder, decided the outcome.",
+      "practice": "Before you hire a CEO or raise money, write down who can remove whom, and under what conditions."
+    },
+    {
+      "title": "A great product at the wrong price is still a failure",
+      "body": "The Lisa and the NeXT cube were both admired and both too expensive for the buyers they were made for.",
+      "practice": "Test willingness to pay with real buyers before committing to the final design."
+    },
+    {
+      "title": "Narrow down to your strongest asset",
+      "body": "NeXT survived by dropping hardware. Pixar survived by moving from hardware to films.",
+      "practice": "List what customers actually pay you for. Consider cutting everything else."
+    },
+    {
+      "title": "Be ready for opportunities you didn't plan",
+      "body": "Apple needed NeXT's software because its own project failed. NeXT could take the opening because it had kept improving that software.",
+      "practice": "Keep investing in your one asset that would be valuable to a bigger player."
+    },
+    {
+      "title": "Focus is mostly saying no",
+      "body": "On returning, Jobs cut Apple's product line rather than adding to it.",
+      "practice": "Each quarter, end one project so you can do the remaining ones properly."
+    }
+  ],
+  "sources": [
+    {
+      "id": "isaacson",
+      "title": "Steve Jobs",
+      "author": "Walter Isaacson",
+      "publisher": "Simon & Schuster",
+      "year": "2011",
+      "type": "book",
+      "note": "Authorised biography based on interviews with Jobs and others. Main source for dates and internal events."
+    },
+    {
+      "id": "becoming",
+      "title": "Becoming Steve Jobs",
+      "author": "Brent Schlender & Rick Tetzeli",
+      "publisher": "Crown Business",
+      "year": "2015",
+      "type": "book",
+      "note": "Second perspective on the NeXT and Pixar years."
+    },
+    {
+      "id": "stanford-2005",
+      "title": "'You've got to find what you love,' Jobs says — Stanford Commencement Address",
+      "author": "Steve Jobs",
+      "publisher": "Stanford News",
+      "year": "2005",
+      "type": "speech",
+      "url": "https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says",
+      "note": "Jobs's own account (prepared text). Used for recollections only."
+    },
+    {
+      "id": "computinghistory",
+      "title": "Apple buys NeXT, and Steve Jobs returns",
+      "publisher": "Centre for Computing History",
+      "type": "archive",
+      "url": "https://www.computinghistory.org.uk/det/5547/Apple-buys-NeXT-and-Steve-Jobs-returns/",
+      "note": "Announcement and completion dates and the reported $427M price."
+    },
+    {
+      "id": "fortune-next",
+      "title": "Steve Jobs Sold NeXT to Apple 20 Years Ago Today",
+      "author": "Don Reisinger",
+      "publisher": "Fortune",
+      "year": "2016",
+      "type": "article",
+      "url": "https://fortune.com/2016/12/20/apple-next-anniversary/",
+      "note": "NeXT history and the 1993 hardware exit."
+    },
+    {
+      "id": "time-obit",
+      "title": "Steve Jobs, 1955–2011: Mourning Technology's Great Reinventor",
+      "publisher": "TIME",
+      "year": "2011",
+      "type": "article",
+      "url": "https://content.time.com/time/business/article/0,8599,2096251-3,00.html",
+      "note": "Apple's 1996–97 losses and the NeXT price."
+    }
+  ],
+  "order": 1,
+  "wikipedia": "Steve Jobs",
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Jobs came back",
+    "intro": "Jobs did not return to Apple by waiting to be asked. Over twelve years he made a series of choices that left him holding exactly what Apple needed when its own plans failed.",
+    "steps": [
+      {
+        "title": "He started again within weeks",
+        "body": "Rather than stay at Apple with a title and no power, he resigned in September 1985 and founded NeXT straight away, taking a small team with him.",
+        "sourceIds": [
+          "isaacson",
+          "fortune-next"
+        ]
+      },
+      {
+        "title": "He kept funding the bet that was losing money",
+        "body": "Pixar lost money for years. Jobs kept paying for it and moved it from selling hardware toward making films, which led to Toy Story and Pixar's 1995 stock listing.",
+        "sourceIds": [
+          "isaacson"
+        ]
+      },
+      {
+        "title": "He cut each company down to its strongest asset",
+        "body": "When NeXT's computer did not sell, NeXT stopped making hardware in 1993 and kept its software. That software is what Apple bought in 1996.",
+        "sourceIds": [
+          "fortune-next",
+          "computinghistory"
+        ]
+      },
+      {
+        "title": "He said yes when the opening came",
+        "body": "Apple's own next-generation operating system had stalled. Buying NeXT brought Jobs back as an adviser, and by September 1997 he was interim CEO.",
+        "sourceIds": [
+          "computinghistory",
+          "time-obit"
+        ]
+      },
+      {
+        "title": "He fixed Apple by doing less",
+        "body": "He cut the product line to a handful of machines, ended the Mac clone programme and accepted a $150 million investment from Microsoft. Then he shipped one focused product, the iMac, in 1998.",
+        "sourceIds": [
+          "isaacson",
+          "time-obit"
+        ]
+      }
+    ]
+  }
+}

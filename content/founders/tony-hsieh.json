@@ -1,0 +1,475 @@
+{
+  "slug": "tony-hsieh",
+  "name": "Tony Hsieh",
+  "wallName": "HSIEH",
+  "initials": "TH",
+  "role": "Co-founder of LinkExchange; investor in and later CEO of Zappos (not its original founder)",
+  "companies": [
+    "LinkExchange",
+    "Venture Frogs",
+    "Zappos"
+  ],
+  "industry": "E-commerce",
+  "group": "D",
+  "status": "published",
+  "descriptor": "Zappos ran out of money again and again. He sold nearly every property he owned to keep it open.",
+  "lifespan": "1973–2020",
+  "portrait": {
+    "alt": "Initials of Tony Hsieh"
+  },
+  "failureTypes": [
+    "Repeated cash crises",
+    "Near bankruptcy",
+    "Pressure from investors"
+  ],
+  "lessonTags": [
+    "Putting your own money in",
+    "Customer service as strategy",
+    "Choosing investors"
+  ],
+  "summary": "Tony Hsieh sold his first company, LinkExchange, to Microsoft in 1998, and with Alfred Lin started an investment firm, Venture Frogs, which backed an online shoe store that became Zappos. Hsieh became its CEO. For years Zappos was on the brink of bankruptcy; Hsieh kept putting in money from his own account and eventually sold almost all his real estate to keep it alive. Zappos passed $1 billion in gross sales in 2008. During the credit crisis, pressure from investors and lenders led him to sell it to Amazon in 2009.",
+  "researchNotes": [
+    "Tony Hsieh died in November 2020. This case study covers his business career and does not discuss the circumstances of his death.",
+    "Sources give $265 million or $295 million for the LinkExchange sale; we use $265 million, the figure most sources give."
+  ],
+  "related": [
+    "jeff-bezos",
+    "brian-chesky"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "linkexchange",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1996–1998",
+      "headline": "LinkExchange",
+      "dek": "",
+      "years": "1996–1998",
+      "sections": [
+        {
+          "paragraphs": [
+            "After five months at Oracle, Hsieh left to co-found LinkExchange, a banner-ad network, with college classmates."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In November 1998 Microsoft bought LinkExchange for $265 million. Hsieh personally netted about $40 million."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "wikipedia"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "honesty",
+          "title": "What this case study covers",
+          "body": "Tony Hsieh died in November 2020. This case study covers his business career and does not discuss the circumstances of his death."
+        }
+      ],
+      "facts": [
+        {
+          "label": "Sold to",
+          "value": "Microsoft, 1998",
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia"
+          ]
+        },
+        {
+          "label": "Price",
+          "value": "$265 million",
+          "status": "reported",
+          "sourceIds": [
+            "wikipedia"
+          ]
+        },
+        {
+          "label": "His share",
+          "value": "About $40 million",
+          "status": "reported",
+          "sourceIds": [
+            "wikipedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wikipedia"
+      ]
+    },
+    {
+      "slug": "venture-frogs",
+      "number": "02",
+      "title": "THE BET",
+      "kind": "story",
+      "kicker": "1999–2000",
+      "headline": "A shoe store nobody would fund",
+      "dek": "",
+      "years": "1999–2000",
+      "sections": [
+        {
+          "paragraphs": [
+            "Hsieh and Alfred Lin started Venture Frogs to invest in internet start-ups. Nick Swinmurn, who'd been hearing nothing but no from investors, pitched an online shoe store."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "fortune-swinmurn"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Swinmurn's pitch: footwear was a $40 billion US market, and 5% was already sold by mail-order catalogue. Venture Frogs invested, and Hsieh joined as CEO."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "wikipedia",
+            "fortune-swinmurn"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wikipedia",
+        "fortune-swinmurn"
+      ]
+    },
+    {
+      "slug": "brink",
+      "number": "03",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "2000–2003",
+      "headline": "On the brink, every few months",
+      "dek": "",
+      "years": "2000–2003",
+      "sections": [
+        {
+          "paragraphs": [
+            "After the dot-com crash, Zappos repeatedly came close to bankruptcy. Every few months Hsieh put in cash from his personal account, and the Venture Frogs fund ran dry.",
+            "He sold every property he had bought except the one he lived in and a party loft he couldn't sell in the bad economy. The empty loft became free housing for employees."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "financial-mirror",
+            "hsieh-book",
+            "fortune-swinmurn"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "An online shoe store after the dot-com crash.",
+        "decision": "Keep funding it personally.",
+        "challenge": "Zappos kept running out of money.",
+        "consequence": "He sold almost all his property.",
+        "response": "He cut costs and built the company around customer service.",
+        "sourceIds": [
+          "financial-mirror",
+          "hsieh-book",
+          "fortune-swinmurn"
+        ]
+      },
+      "decision": {
+        "question": "Let Zappos close, or keep putting in his own money?",
+        "options": [
+          {
+            "label": "Let it close",
+            "note": "Keep his fortune."
+          },
+          {
+            "label": "Keep funding it",
+            "note": "Sell his property to buy time.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Zappos survived and passed $1 billion in gross sales in 2008.",
+        "status": "recollection",
+        "sourceIds": [
+          "financial-mirror",
+          "hsieh-book",
+          "fortune-swinmurn"
+        ]
+      },
+      "sourceIds": [
+        "financial-mirror",
+        "hsieh-book",
+        "fortune-swinmurn"
+      ]
+    },
+    {
+      "slug": "service",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "2003–2008",
+      "headline": "Service as the brand",
+      "dek": "",
+      "years": "2003–2008",
+      "sections": [
+        {
+          "paragraphs": [
+            "Zappos focused relentlessly on customer service, running its warehouse around the clock so some orders arrived within hours."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "asu",
+            "littlesis",
+            "ebsco"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Gross merchandise sales grew from $1.6 million in 2000 to more than $1 billion in 2008."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "asu",
+            "littlesis",
+            "ebsco"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Gross sales, 2000",
+          "value": "$1.6 million",
+          "status": "verified",
+          "sourceIds": [
+            "asu",
+            "littlesis",
+            "ebsco"
+          ]
+        },
+        {
+          "label": "Gross sales, 2008",
+          "value": "Over $1 billion",
+          "status": "verified",
+          "sourceIds": [
+            "asu",
+            "littlesis",
+            "ebsco"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "asu",
+        "littlesis",
+        "ebsco"
+      ]
+    },
+    {
+      "slug": "amazon",
+      "number": "05",
+      "title": "THE HARD CHOICE",
+      "kind": "story",
+      "kicker": "2008–2009",
+      "headline": "Selling under pressure",
+      "dek": "",
+      "years": "2008–2009",
+      "sections": [
+        {
+          "paragraphs": [
+            "Zappos relied on a $100 million revolving credit line to buy inventory. During the credit crisis, with credit tightening and some investors wanting out, Hsieh concluded that selling was the way to protect the company."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "rc3",
+            "longreads",
+            "cbs",
+            "techcrunch"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In 2009 Amazon agreed to buy Zappos. Hsieh later wrote that his mistake had been taking money from investors who didn't share his vision."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "rc3",
+            "longreads",
+            "cbs",
+            "techcrunch"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A profitable but credit-dependent retailer in 2008.",
+        "decision": "Rely on a $100 million credit line for inventory.",
+        "challenge": "Credit tightened and some investors wanted out.",
+        "consequence": "Hsieh felt selling was the only safe path.",
+        "response": "Amazon bought Zappos in 2009.",
+        "sourceIds": [
+          "rc3",
+          "longreads",
+          "cbs",
+          "techcrunch"
+        ]
+      },
+      "sourceIds": [
+        "rc3",
+        "longreads",
+        "cbs",
+        "techcrunch"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Hsieh kept Zappos alive",
+    "intro": "Zappos survived its early years because Hsieh kept funding it personally, then grew because it made service its whole identity.",
+    "steps": [
+      {
+        "title": "He backed it with his own money",
+        "body": "He put in cash every few months.",
+        "sourceIds": [
+          "financial-mirror"
+        ]
+      },
+      {
+        "title": "He sold his assets",
+        "body": "He sold almost all his real estate to fund Zappos.",
+        "sourceIds": [
+          "hsieh-book",
+          "fortune-swinmurn"
+        ]
+      },
+      {
+        "title": "He cut costs creatively",
+        "body": "The unsold loft became free staff housing.",
+        "sourceIds": [
+          "hsieh-book"
+        ]
+      },
+      {
+        "title": "He built the brand on service",
+        "body": "Round-the-clock warehouse and customer focus drove growth.",
+        "sourceIds": [
+          "asu"
+        ]
+      },
+      {
+        "title": "He sold to protect the company",
+        "body": "In the credit crisis he chose Amazon over risking collapse.",
+        "sourceIds": [
+          "longreads",
+          "techcrunch"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Choose investors who share your vision",
+      "body": "Hsieh blamed misaligned investors for the forced sale.",
+      "practice": "Ask a potential investor what they'd do if growth slowed for two years."
+    },
+    {
+      "title": "Service can be a strategy",
+      "body": "Zappos grew on customer service.",
+      "practice": "Name one service promise your competitors won't match."
+    },
+    {
+      "title": "Know how much you'll personally risk",
+      "body": "Hsieh sold nearly everything.",
+      "practice": "Set a limit on the personal money you'll put in before you start."
+    }
+  ],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Tony Hsieh",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Tony_Hsieh"
+    },
+    {
+      "id": "fortune-swinmurn",
+      "title": "Nick Swinmurn, Zappos' silent founder",
+      "publisher": "Fortune",
+      "year": "2012",
+      "type": "interview",
+      "url": "https://fortune.com/2012/09/05/nick-swinmurn-zappos-silent-founder"
+    },
+    {
+      "id": "financial-mirror",
+      "title": "An American Success Story",
+      "publisher": "Financial Mirror (via PressReader)",
+      "year": "2015",
+      "type": "article",
+      "url": "https://www.pressreader.com/cyprus/financial-mirror-cyprus/20150415/281569469256774"
+    },
+    {
+      "id": "hsieh-book",
+      "title": "Delivering Happiness (excerpt)",
+      "publisher": "Tony Hsieh",
+      "year": "2010",
+      "type": "autobiography",
+      "url": "https://pubhtml5.com/cidx/rvwq/basic/101-150"
+    },
+    {
+      "id": "asu",
+      "title": "Zappos CEO Tony Hsieh: Customer focus key to record sales during retail slump",
+      "publisher": "W. P. Carey School, Arizona State University",
+      "year": "2009",
+      "type": "speech",
+      "url": "https://blogs.wpcarey.asu.edu/20090114-zappos-ceo-tony-hsieh-customer-focus-key-record-sales-during-retail-slump"
+    },
+    {
+      "id": "littlesis",
+      "title": "Tony Hsieh",
+      "publisher": "LittleSis",
+      "year": "",
+      "type": "archive",
+      "url": "https://littlesis.org/person/44200-Tony_Hsieh"
+    },
+    {
+      "id": "ebsco",
+      "title": "Zappos (company)",
+      "publisher": "EBSCO Research Starters",
+      "year": "",
+      "type": "archive",
+      "url": "https://ebsco.com/research-starters/business-and-management/zappos-company"
+    },
+    {
+      "id": "rc3",
+      "title": "Zappos and the credit crisis",
+      "publisher": "rc3.org (quoting Inc.)",
+      "year": "",
+      "type": "article",
+      "url": "https://rc3.org/?p=11154"
+    },
+    {
+      "id": "longreads",
+      "title": "Why I sold Zappos",
+      "publisher": "Longreads (Inc.)",
+      "year": "2010",
+      "type": "article",
+      "url": "https://longreads.com/?p=167656"
+    },
+    {
+      "id": "cbs",
+      "title": "Zappos cautionary tale: even geniuses can take too much VC",
+      "publisher": "CBS News",
+      "year": "2010",
+      "type": "article",
+      "url": "https://www.cbsnews.com/news/zappos-cautionary-tale-even-geniuses-can-take-too-much-vc"
+    },
+    {
+      "id": "techcrunch",
+      "title": "Tony Hsieh Explains Why He Sold Zappos To Amazon Under Pressure From Sequoia",
+      "publisher": "TechCrunch",
+      "year": "2010",
+      "type": "article",
+      "url": "https://techcrunch.com/2010/06/07/tony-hsieh-zappos/amp/"
+    }
+  ],
+  "order": 39,
+  "wikipedia": "Tony Hsieh"
+}

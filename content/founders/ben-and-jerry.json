@@ -1,0 +1,420 @@
+{
+  "slug": "ben-and-jerry",
+  "name": "Ben Cohen & Jerry Greenfield",
+  "wallName": "BEN & JERRY",
+  "initials": "B&J",
+  "role": "Co-founders of Ben & Jerry's (one shared case study, two people)",
+  "companies": [
+    "Ben & Jerry's"
+  ],
+  "industry": "Food",
+  "group": "E",
+  "status": "published",
+  "descriptor": "One was rejected by medical schools, the other couldn't sell his pottery. Bagel machines were too expensive.",
+  "lifespan": "both b. 1951",
+  "portrait": {
+    "alt": "Initials of Ben Cohen & Jerry Greenfield"
+  },
+  "failureTypes": [
+    "Rejected from medical school",
+    "Failed career start",
+    "Plan A too expensive"
+  ],
+  "lessonTags": [
+    "Starting with what you can afford",
+    "Learning cheaply",
+    "Partnership"
+  ],
+  "summary": "Ben Cohen and Jerry Greenfield met in junior high on Long Island. By their mid-twenties Greenfield had been rejected by medical schools and Cohen, a college dropout, was struggling as a potter. They decided to open a food business in a college town. Bagel equipment was too expensive, so they split a $5 correspondence course in ice-cream making, raised $12,000 including a $4,000 bank loan, and opened in a renovated gas station in Burlington, Vermont, in 1978.",
+  "researchNotes": [
+    "This entry covers two co-founders; we use 'they' throughout.",
+    "Accounts differ on how many times Greenfield was rejected by medical schools."
+  ],
+  "related": [
+    "john-mackey",
+    "yvon-chouinard"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "two-friends",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1963–1977",
+      "headline": "Two friends going nowhere",
+      "dek": "",
+      "years": "1963–1977",
+      "sections": [
+        {
+          "paragraphs": [
+            "Cohen and Greenfield met in a junior high gym class on Long Island in 1963.",
+            "After graduating from Oberlin in 1973, Greenfield, a pre-med student, was rejected by medical schools and worked as a lab technician. Cohen dropped out of college and wasn't making many sales as a potter."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "greenfield-wiki",
+            "asbmb",
+            "entrepreneur",
+            "today"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "How many rejections",
+          "body": "Accounts differ on how many times Greenfield was rejected by medical schools."
+        }
+      ],
+      "sourceIds": [
+        "greenfield-wiki",
+        "asbmb",
+        "entrepreneur",
+        "today"
+      ]
+    },
+    {
+      "slug": "bagels",
+      "number": "02",
+      "title": "THE FIRST PLAN",
+      "kind": "story",
+      "kicker": "1977",
+      "headline": "Bagels were too expensive",
+      "dek": "",
+      "years": "1977",
+      "sections": [
+        {
+          "paragraphs": [
+            "With $8,000 between them, they wanted to bring a food trend to a rural college town, and narrowed it to bagels or ice cream.",
+            "At a used restaurant-equipment shop near Albany, bagel machinery proved too expensive."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "entrepreneur",
+            "time",
+            "history"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Bagels or ice cream?",
+        "options": [
+          {
+            "label": "Bagels",
+            "note": "Their first choice."
+          },
+          {
+            "label": "Ice cream",
+            "note": "The equipment was cheaper.",
+            "chosen": true
+          }
+        ],
+        "outcome": "They took a $5 ice-cream course instead.",
+        "status": "recollection",
+        "sourceIds": [
+          "entrepreneur",
+          "time",
+          "history"
+        ]
+      },
+      "sourceIds": [
+        "entrepreneur",
+        "time",
+        "history"
+      ]
+    },
+    {
+      "slug": "five-dollars",
+      "number": "03",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1977",
+      "headline": "A $5 correspondence course",
+      "dek": "",
+      "years": "1977",
+      "sections": [
+        {
+          "paragraphs": [
+            "They split the cost of a $5 correspondence course in ice-cream making from Penn State, each paying $2.50.",
+            "Neither had business training or had made ice cream commercially."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "cnbc",
+            "asbmb"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Course cost",
+          "value": "$5 ($2.50 each)",
+          "status": "verified",
+          "sourceIds": [
+            "cnbc",
+            "asbmb"
+          ]
+        },
+        {
+          "label": "From",
+          "value": "Penn State",
+          "status": "verified",
+          "sourceIds": [
+            "cnbc",
+            "asbmb"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cnbc",
+        "asbmb"
+      ]
+    },
+    {
+      "slug": "gas-station",
+      "number": "04",
+      "title": "THE START",
+      "kind": "story",
+      "kicker": "1978",
+      "headline": "A renovated gas station",
+      "dek": "",
+      "years": "1978",
+      "sections": [
+        {
+          "paragraphs": [
+            "They raised $12,000: $4,000 each, with Cohen's father helping with his share, plus $4,000 from a bank.",
+            "On 5 May 1978 they opened Ben & Jerry's Homemade in a renovated gas station in Burlington, Vermont."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "cnbc",
+            "tasting-table",
+            "history-opening"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Raised",
+          "value": "$12,000",
+          "status": "verified",
+          "sourceIds": [
+            "cnbc",
+            "tasting-table",
+            "history-opening"
+          ]
+        },
+        {
+          "label": "Bank loan",
+          "value": "$4,000",
+          "status": "verified",
+          "sourceIds": [
+            "cnbc",
+            "tasting-table",
+            "history-opening"
+          ]
+        },
+        {
+          "label": "Opened",
+          "value": "5 May 1978",
+          "status": "verified",
+          "sourceIds": [
+            "cnbc",
+            "tasting-table",
+            "history-opening"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cnbc",
+        "tasting-table",
+        "history-opening"
+      ]
+    },
+    {
+      "slug": "unilever",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1978–2000",
+      "headline": "From one scoop shop to Unilever",
+      "dek": "",
+      "years": "1978–2000",
+      "sections": [
+        {
+          "paragraphs": [
+            "Cohen pushed for chunky mix-ins, partly because his weak sense of smell made texture important to him."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "aol",
+            "greenfield-wiki"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Ben & Jerry's grew into a national brand and was sold to Unilever in 2000."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "aol",
+            "greenfield-wiki"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "aol",
+        "greenfield-wiki"
+      ],
+      "photo": {
+        "file": "Ben and Jerry.jpg",
+        "alt": "Jerry Greenfield and Ben Cohen standing together",
+        "caption": "Jerry Greenfield (left) and Ben Cohen in 2010."
+      }
+    }
+  ],
+  "comeback": {
+    "pronoun": "they",
+    "title": "How Ben & Jerry got started",
+    "intro": "Both founders had stalled in their first plans. They came back by choosing a business they could afford and learning it as cheaply as possible.",
+    "steps": [
+      {
+        "title": "They teamed up",
+        "body": "Two friends combined their savings and effort.",
+        "sourceIds": [
+          "entrepreneur"
+        ]
+      },
+      {
+        "title": "They dropped the plan they couldn't afford",
+        "body": "Bagel equipment cost too much.",
+        "sourceIds": [
+          "history"
+        ]
+      },
+      {
+        "title": "They learned for $5",
+        "body": "A correspondence course taught them ice cream.",
+        "sourceIds": [
+          "cnbc"
+        ]
+      },
+      {
+        "title": "They kept costs low",
+        "body": "A renovated gas station and $12,000 in capital.",
+        "sourceIds": [
+          "tasting-table"
+        ]
+      },
+      {
+        "title": "They made the product distinctive",
+        "body": "Chunky mix-ins set them apart.",
+        "sourceIds": [
+          "aol"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Pick the version you can afford",
+      "body": "Ice cream beat bagels on cost.",
+      "practice": "Compare the startup costs of your top two ideas."
+    },
+    {
+      "title": "Learning doesn't have to be expensive",
+      "body": "A $5 course taught them the trade.",
+      "practice": "Find the cheapest course or mentor in your field this week."
+    },
+    {
+      "title": "A good partnership matters",
+      "body": "Their friendship carried them through hard days.",
+      "practice": "Talk with any co-founder about how you'll handle disagreements."
+    }
+  ],
+  "sources": [
+    {
+      "id": "greenfield-wiki",
+      "title": "Jerry Greenfield",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Jerry_Greenfield"
+    },
+    {
+      "id": "asbmb",
+      "title": "The scoop on Jerry Greenfield",
+      "publisher": "ASBMB Today",
+      "year": "2015",
+      "type": "interview",
+      "url": "https://asbmb.org/asbmb-today/people/030115/the-scoop-on-jerry-greenfield"
+    },
+    {
+      "id": "entrepreneur",
+      "title": "Why Ben Picked Jerry",
+      "publisher": "Entrepreneur",
+      "year": "",
+      "type": "interview",
+      "url": "https://entrepreneur.com/article/240012"
+    },
+    {
+      "id": "today",
+      "title": "Ben & Jerry's was originally going to be a bagel company",
+      "publisher": "Today I Found Out",
+      "year": "2010",
+      "type": "article",
+      "url": "https://www.todayifoundout.com/index.php/2010/11/ben-jerrys-was-originally-going-to-be-a-bagel-company/"
+    },
+    {
+      "id": "time",
+      "title": "Ben & Jerry's at 40",
+      "publisher": "TIME",
+      "year": "2018",
+      "type": "article",
+      "url": "https://time.com/5252406/ben-jerry-ice-cream-40/"
+    },
+    {
+      "id": "history",
+      "title": "Ben & Jerry open their first ice cream shop (bagel plan)",
+      "publisher": "HISTORY.com",
+      "year": "",
+      "type": "article",
+      "url": "https://www.history.com/this-day-in-history/May-5/ben-jerry-open-their-first-ice-cream-shop"
+    },
+    {
+      "id": "history-opening",
+      "title": "Ben & Jerry open their first ice cream shop",
+      "publisher": "HISTORY.com",
+      "year": "",
+      "type": "article",
+      "url": "https://www.history.com/this-day-in-history/may-5/ben-jerry-open-their-first-ice-cream-shop"
+    },
+    {
+      "id": "cnbc",
+      "title": "Ben & Jerry's founders started out by taking a $5 ice cream class",
+      "publisher": "CNBC",
+      "year": "2019",
+      "type": "article",
+      "url": "https://www.cnbc.com/2019/08/01/ben-and-jerrys-founders-started-out-by-taking-a-5-dollar-ice-cream-class.html"
+    },
+    {
+      "id": "tasting-table",
+      "title": "Ice cream wasn't always the plan for Ben & Jerry's",
+      "publisher": "Tasting Table",
+      "year": "",
+      "type": "article",
+      "url": "https://www.tastingtable.com/1991403/ben-and-jerrys-original-plan-bagels/?zsource=aol"
+    },
+    {
+      "id": "aol",
+      "title": "Ben & Jerry's co-founder details company history",
+      "publisher": "AOL",
+      "year": "",
+      "type": "interview",
+      "url": "https://www.aol.com/articles/ben-jerrys-co-founder-details-152831450.html"
+    }
+  ],
+  "order": 48,
+  "wikipedia": null
+}

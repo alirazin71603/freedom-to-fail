@@ -1,0 +1,529 @@
+{
+  "slug": "madam-cj-walker",
+  "name": "Madam C. J. Walker",
+  "wallName": "WALKER",
+  "initials": "MW",
+  "role": "Founder of the Madam C. J. Walker Manufacturing Company",
+  "companies": [
+    "Madam C. J. Walker Manufacturing Co."
+  ],
+  "industry": "Beauty",
+  "group": "C",
+  "status": "published",
+  "descriptor": "Born to formerly enslaved parents, losing her own hair, she built a hair-care company with about $1.25.",
+  "lifespan": "1867–1919",
+  "portrait": {
+    "alt": "Initials of Madam C. J. Walker"
+  },
+  "failureTypes": [
+    "Poverty",
+    "Health problem",
+    "Competing with a former mentor"
+  ],
+  "lessonTags": [
+    "Solving your own problem",
+    "Building a sales force",
+    "Teaching customers"
+  ],
+  "summary": "Sarah Breedlove was born in Louisiana in 1867 to parents who had been enslaved. As an adult she was losing her hair, a common problem for Black women using harsh soaps of the time. She worked as a sales agent for Annie Turnbo Malone, then launched her own Wonderful Hair Grower in Denver in 1906 as Madam C. J. Walker. She built factories, beauty schools and a network of sales agents, and is recorded as America's first self-made female millionaire.",
+  "researchNotes": [
+    "Walker's story is mostly about overcoming hardship rather than a single business collapse, and we tell it that way.",
+    "Sources differ on her starting capital ($1.25 or $1.50). Her product name was close to Annie Turnbo Malone's, which caused tension between them.",
+    "Guinness lists her as the first self-made female millionaire in America; some historians note others may have been earlier but are less well documented."
+  ],
+  "related": [
+    "estee-lauder",
+    "mary-kay-ash"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "the-beginning",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1867–1904",
+      "headline": "Born into hardship",
+      "dek": "",
+      "years": "1867–1904",
+      "sections": [
+        {
+          "paragraphs": [
+            "Madam C. J. Walker was born Sarah Breedlove on 23 December 1867 in Louisiana, to parents who had been enslaved."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "google-arts",
+            "history",
+            "salisbury",
+            "biography-inventor"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Like many Black women of the time, she struggled with hair loss, largely caused by harsh lye soaps and a scalp condition."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "google-arts",
+            "history",
+            "salisbury",
+            "biography-inventor"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "google-arts",
+        "history",
+        "salisbury",
+        "biography-inventor"
+      ]
+    },
+    {
+      "slug": "the-agent",
+      "number": "02",
+      "title": "THE APPRENTICESHIP",
+      "kind": "story",
+      "kicker": "1904–1905",
+      "headline": "Selling someone else's product",
+      "dek": "",
+      "years": "1904–1905",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1904 in St. Louis she tried a hair product made by Annie Turnbo Malone, a Black entrepreneur, and it helped. She became one of Malone's sales agents and sold her products for about 18 months."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "howstuffworks",
+            "britannica-kids",
+            "biography",
+            "smithsonian"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In 1905 she moved to Denver to sell Malone's products there, while experimenting with a formula of her own."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "howstuffworks",
+            "britannica-kids",
+            "biography",
+            "smithsonian"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Mentor",
+          "value": "Annie Turnbo Malone",
+          "status": "reported",
+          "sourceIds": [
+            "howstuffworks",
+            "britannica-kids",
+            "biography",
+            "smithsonian"
+          ]
+        },
+        {
+          "label": "Time as Malone's agent",
+          "value": "About 18 months",
+          "status": "reported",
+          "sourceIds": [
+            "howstuffworks",
+            "britannica-kids",
+            "biography",
+            "smithsonian"
+          ]
+        },
+        {
+          "label": "Moved to",
+          "value": "Denver, 1905",
+          "status": "verified",
+          "sourceIds": [
+            "howstuffworks",
+            "britannica-kids",
+            "biography",
+            "smithsonian"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "howstuffworks",
+        "britannica-kids",
+        "biography",
+        "smithsonian"
+      ]
+    },
+    {
+      "slug": "her-own-brand",
+      "number": "03",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1906",
+      "headline": "Madam Walker's Wonderful Hair Grower",
+      "dek": "",
+      "years": "1906",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1906 she married Charles J. Walker, took the name Madam C. J. Walker, and, with about $1.25, launched her own product, Madam Walker's Wonderful Hair Grower. Her husband helped with advertising and a mail-order business.",
+            "The name was close to Malone's own 'Wonderful Hair Grower', and the two women became competitors."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "nwhm",
+            "pbs",
+            "google-arts"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "A complicated start",
+          "body": "Walker learned the business as Malone's agent, then competed with her. Historians still discuss how much of Walker's early formula and method came from that apprenticeship."
+        }
+      ],
+      "decision": {
+        "question": "Keep selling Malone's products, or launch her own under her own name?",
+        "options": [
+          {
+            "label": "Stay an agent",
+            "note": "A steady role in someone else's company."
+          },
+          {
+            "label": "Launch Madam Walker's Wonderful Hair Grower",
+            "note": "Compete with her former mentor.",
+            "chosen": true
+          }
+        ],
+        "outcome": "She built her own company, with her husband handling advertising and mail order.",
+        "status": "verified",
+        "sourceIds": [
+          "nwhm",
+          "pbs",
+          "google-arts"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Launched",
+          "value": "1906",
+          "status": "verified",
+          "sourceIds": [
+            "nwhm",
+            "pbs",
+            "google-arts"
+          ]
+        },
+        {
+          "label": "Starting money",
+          "value": "About $1.25",
+          "status": "disputed",
+          "sourceIds": [
+            "nwhm",
+            "pbs",
+            "google-arts"
+          ]
+        },
+        {
+          "label": "Product",
+          "value": "Wonderful Hair Grower",
+          "status": "reported",
+          "sourceIds": [
+            "nwhm",
+            "pbs",
+            "google-arts"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "nwhm",
+        "pbs",
+        "google-arts"
+      ],
+      "photo": {
+        "file": "Hair grower ad.jpg",
+        "alt": "Advertisement for Madam C. J. Walker's hair grower",
+        "caption": "A period advertisement for Walker's hair products."
+      }
+    },
+    {
+      "slug": "on-the-road",
+      "number": "04",
+      "title": "THE GRIND",
+      "kind": "story",
+      "kicker": "1906–1910",
+      "headline": "Travelling to teach, not just sell",
+      "dek": "",
+      "years": "1906–1910",
+      "sections": [
+        {
+          "paragraphs": [
+            "Walker travelled widely, showing Black women how to care for their hair and selling her products as she went."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "lemelson",
+            "biography-inventor"
+          ]
+        },
+        {
+          "paragraphs": [
+            "In 1908 she opened a factory and beauty school in Pittsburgh."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "lemelson",
+            "biography-inventor"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "lemelson",
+        "biography-inventor"
+      ]
+    },
+    {
+      "slug": "indianapolis",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1910–1919",
+      "headline": "A factory, a school, and an army of agents",
+      "dek": "",
+      "years": "1910–1919",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1910 she moved to Indianapolis and built a factory, a beauty school and a salon. She organised her sales agents into a national association."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "smithsonian",
+            "wikipedia",
+            "nyhistory",
+            "history"
+          ]
+        },
+        {
+          "paragraphs": [
+            "At her death in 1919 her estate was estimated at one to two million dollars. She funded scholarships and gave large sums to the NAACP and the Black YMCA."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "smithsonian",
+            "wikipedia",
+            "nyhistory",
+            "history"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Moved to Indianapolis",
+          "value": "1910",
+          "status": "verified",
+          "sourceIds": [
+            "smithsonian",
+            "wikipedia",
+            "nyhistory",
+            "history"
+          ]
+        },
+        {
+          "label": "Estate at her death",
+          "value": "$1–2 million (estimates vary)",
+          "status": "disputed",
+          "sourceIds": [
+            "smithsonian",
+            "wikipedia",
+            "nyhistory",
+            "history"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "smithsonian",
+        "wikipedia",
+        "nyhistory",
+        "history"
+      ],
+      "photo": {
+        "file": "Madam CJ Walker Manufacturing Company, Indianapolis, Indiana (1911).jpg",
+        "alt": "The Madam C. J. Walker Manufacturing Company building in Indianapolis, 1911",
+        "caption": "The Walker company in Indianapolis, 1911, the year after she moved her business there."
+      }
+    }
+  ],
+  "comeback": {
+    "pronoun": "she",
+    "title": "How Walker built her way up",
+    "intro": "Walker started with almost nothing and a personal problem. She built her company by learning the trade from inside, then creating a business where other women could earn too.",
+    "steps": [
+      {
+        "title": "She started from her own problem",
+        "body": "She was losing her hair and went looking for a remedy that worked.",
+        "sourceIds": [
+          "biography-inventor",
+          "salisbury"
+        ]
+      },
+      {
+        "title": "She learned the trade as an agent",
+        "body": "Selling Malone's products taught her the market for 18 months.",
+        "sourceIds": [
+          "howstuffworks"
+        ]
+      },
+      {
+        "title": "She launched under her own name",
+        "body": "In 1906 she started Wonderful Hair Grower with about $1.25.",
+        "sourceIds": [
+          "nwhm"
+        ]
+      },
+      {
+        "title": "She taught customers in person",
+        "body": "She travelled to demonstrate hair care, not just to sell jars.",
+        "sourceIds": [
+          "lemelson"
+        ]
+      },
+      {
+        "title": "She built a network of earners",
+        "body": "Her agents' association turned customers into sellers.",
+        "sourceIds": [
+          "wikipedia"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Your own problem may be a market",
+      "body": "Walker's hair loss pointed to millions of customers like her.",
+      "practice": "Write down a problem you have that existing products don't solve."
+    },
+    {
+      "title": "Learn inside before you go out alone",
+      "body": "Selling for Malone taught Walker the business.",
+      "practice": "Work for someone in your target industry, even briefly, before competing."
+    },
+    {
+      "title": "Teaching sells",
+      "body": "Demonstrations built loyal customers.",
+      "practice": "Plan a free lesson that shows customers how to get results from your product."
+    }
+  ],
+  "sources": [
+    {
+      "id": "google-arts",
+      "title": "Shampoo tin and original box, Madam C. J. Walker Manufacturing Co.",
+      "publisher": "Google Arts & Culture (Smithsonian NMAAHC)",
+      "year": "",
+      "type": "archive",
+      "url": "https://artsandculture.google.com/asset/shampoo-tin-and-original-box-manufacturer-madam-c-j-walker-manufacturing-co/5QFdEWjEBBWDZA"
+    },
+    {
+      "id": "history",
+      "title": "Madam C. J. Walker",
+      "publisher": "HISTORY.com",
+      "year": "",
+      "type": "article",
+      "url": "https://www.history.com/.amp/topics/black-history/madame-c-j-walker"
+    },
+    {
+      "id": "salisbury",
+      "title": "Madam C. J. Walker",
+      "publisher": "Salisbury University, Nabb Research Center",
+      "year": "",
+      "type": "archive",
+      "url": "https://libapps.salisbury.edu/nabb-online/exhibits/show/health---beauty/four-early-women-entrepreneurs/madam-c--j--walker"
+    },
+    {
+      "id": "biography-inventor",
+      "title": "Madam C.J. Walker",
+      "publisher": "Biography.com",
+      "year": "",
+      "type": "article",
+      "url": "https://www.biography.com/inventor/madam-cj-walker"
+    },
+    {
+      "id": "biography",
+      "title": "Madam C.J. Walker (business leaders)",
+      "publisher": "Biography.com",
+      "year": "",
+      "type": "article",
+      "url": "https://www.biography.com/business-leaders/madam-cj-walker"
+    },
+    {
+      "id": "howstuffworks",
+      "title": "Black Hair Care Made Madam C.J. Walker America's First Self-made Female Millionaire",
+      "publisher": "HowStuffWorks",
+      "year": "",
+      "type": "article",
+      "url": "https://history.howstuffworks.com/historical-figures/madam-cj-walker.htm"
+    },
+    {
+      "id": "britannica-kids",
+      "title": "Madam C.J. Walker",
+      "publisher": "Britannica (Students)",
+      "year": "",
+      "type": "archive",
+      "url": "https://kids.britannica.com/students/article/Madam-C-J-Walker/339768"
+    },
+    {
+      "id": "smithsonian",
+      "title": "How colorization is making old photos new again",
+      "publisher": "Smithsonian Magazine",
+      "year": "",
+      "type": "article",
+      "url": "https://www.smithsonianmag.com/arts-culture/how-colorization-making-old-photos-new-again-180971628/"
+    },
+    {
+      "id": "nwhm",
+      "title": "Madam C.J. Walker",
+      "publisher": "National Women's History Museum",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.womenshistory.org/node/160"
+    },
+    {
+      "id": "pbs",
+      "title": "Madam Walker, the First Black American Woman to Be a Self-Made Millionaire",
+      "publisher": "PBS",
+      "year": "",
+      "type": "article",
+      "url": "https://www.pbs.org/wnet/african-americans-many-rivers-to-cross/history/100-amazing-facts/madam-walker-the-first-black-american-woman-to-be-a-self-made-millionaire"
+    },
+    {
+      "id": "lemelson",
+      "title": "Madam Walker",
+      "publisher": "Lemelson-MIT",
+      "year": "",
+      "type": "article",
+      "url": "https://lemelson.mit.edu/resources/madam-walker"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Madam C. J. Walker",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Madam_C._J._Walker"
+    },
+    {
+      "id": "nyhistory",
+      "title": "Madam C. J. Walker",
+      "publisher": "New-York Historical Society (Women & the American Story)",
+      "year": "",
+      "type": "archive",
+      "url": "https://wams.nyhistory.org/modernizing-america/modern-womanhood/madam-cj-walker/"
+    }
+  ],
+  "order": 21,
+  "wikipedia": "Madam C. J. Walker"
+}

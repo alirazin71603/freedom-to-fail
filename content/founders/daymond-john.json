@@ -1,0 +1,489 @@
+{
+  "slug": "daymond-john",
+  "name": "Daymond John",
+  "wallName": "DAYMOND",
+  "initials": "DJ",
+  "role": "Co-founder of FUBU",
+  "companies": [
+    "FUBU"
+  ],
+  "industry": "Apparel",
+  "group": "D",
+  "status": "published",
+  "descriptor": "Turned down by 27 banks. His mother mortgaged the house for $100,000, and the money ran out almost at once.",
+  "lifespan": "b. 1969",
+  "portrait": {
+    "alt": "Initials of Daymond John"
+  },
+  "failureTypes": [
+    "Bank rejection",
+    "Cash crunch",
+    "Family home at risk"
+  ],
+  "lessonTags": [
+    "Doing your homework",
+    "Finding a manufacturing partner",
+    "Bootstrapping"
+  ],
+  "summary": "Daymond John started FUBU in 1992 by sewing hats in his mother's house in Hollis, Queens, while waiting tables at Red Lobster. Orders came faster than money: after banks turned him down, his mother mortgaged the house for $100,000, which went quickly on materials and machines. With the business and the house at risk, his mother placed a newspaper ad seeking a partner. Of 33 replies, one came from Samsung's textile division, which agreed to finance production.",
+  "researchNotes": [
+    "Sources vary on who placed the newspaper ad (John or his mother) and on the exact sequence of the mortgage and orders."
+  ],
+  "related": [
+    "kevin-plank",
+    "ralph-lauren"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "hats",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1992",
+      "headline": "$40 of fabric and 90 hats",
+      "dek": "",
+      "years": "1992",
+      "sections": [
+        {
+          "paragraphs": [
+            "John's mother taught him to sew. He started with about $40 of fabric, sewed around 90 hats with a neighbour, and sold them for $10 each on Jamaica Avenue, making $800 in a day."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "wikipedia",
+            "cnbc-2016",
+            "cnbc-2012"
+          ]
+        },
+        {
+          "paragraphs": [
+            "With childhood friends J. Alexander Martin, Carl Brown and Keith Perrin, he expanded into shirts. They all kept their day jobs; John's was waiting tables at Red Lobster."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "cnbc-2016",
+            "cnbc-2012"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Fabric",
+          "value": "About $40",
+          "status": "reported",
+          "sourceIds": [
+            "wikipedia",
+            "cnbc-2016",
+            "cnbc-2012"
+          ]
+        },
+        {
+          "label": "Hats sewn",
+          "value": "About 90",
+          "status": "reported",
+          "sourceIds": [
+            "wikipedia",
+            "cnbc-2016",
+            "cnbc-2012"
+          ]
+        },
+        {
+          "label": "Made in a day",
+          "value": "$800",
+          "status": "recollection",
+          "sourceIds": [
+            "wikipedia",
+            "cnbc-2016",
+            "cnbc-2012"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wikipedia",
+        "cnbc-2016",
+        "cnbc-2012"
+      ]
+    },
+    {
+      "slug": "the-mortgage",
+      "number": "02",
+      "title": "THE BIG BET",
+      "kind": "story",
+      "kicker": "1992–1994",
+      "headline": "Mortgaging the family home",
+      "dek": "",
+      "years": "1992–1994",
+      "sections": [
+        {
+          "paragraphs": [
+            "Banks wouldn't lend. His mother took $100,000 out on the house in Hollis, then moved out so it could become a factory, warehouse and office."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "cnbc-2016",
+            "globalnews",
+            "techeconomy",
+            "icsc"
+          ]
+        },
+        {
+          "paragraphs": [
+            "John later said that he hadn't researched what a production line would cost."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "cnbc-2016",
+            "globalnews",
+            "techeconomy",
+            "icsc"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cnbc-2016",
+        "globalnews",
+        "techeconomy",
+        "icsc"
+      ]
+    },
+    {
+      "slug": "orders",
+      "number": "03",
+      "title": "THE CRISIS",
+      "kind": "story",
+      "kicker": "1994–1995",
+      "headline": "$300,000 of orders and no money",
+      "dek": "",
+      "years": "1994–1995",
+      "sections": [
+        {
+          "paragraphs": [
+            "John flew standby to a Las Vegas trade show, got in without paying admission, and came back with about $300,000 in orders."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "cnbc-2016",
+            "blackamericaweb"
+          ]
+        },
+        {
+          "paragraphs": [
+            "The $100,000 was already gone on materials and machines. The orders nearly killed the business and could have cost his mother the house."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "cnbc-2016",
+            "blackamericaweb"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A small brand that suddenly had big orders.",
+        "decision": "Take $300,000 of orders at a Las Vegas trade show.",
+        "challenge": "The $100,000 from the mortgage was already spent.",
+        "consequence": "The orders could have cost his mother the house.",
+        "response": "He found a partner able to finance production.",
+        "sourceIds": [
+          "cnbc-2016",
+          "blackamericaweb"
+        ]
+      },
+      "sourceIds": [
+        "cnbc-2016",
+        "blackamericaweb"
+      ]
+    },
+    {
+      "slug": "the-ad",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1995–1996",
+      "headline": "One answer out of 33",
+      "dek": "",
+      "years": "1995–1996",
+      "sections": [
+        {
+          "paragraphs": [
+            "An ad seeking funding drew 33 calls; John said 30 were loan sharks. One was Samsung's textile division, which wanted to test the urban market."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "cnn",
+            "eurweb",
+            "cnbc-2012"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Samsung agreed to finance production, on condition that FUBU reach $5 million in sales within three years."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "cnn",
+            "eurweb",
+            "cnbc-2012"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "Who placed the ad",
+          "body": "Sources vary on whether John or his mother placed the newspaper ad, and on the exact order of the mortgage and the orders."
+        }
+      ],
+      "decision": {
+        "question": "Borrow from whoever offered, or hold out for the right partner?",
+        "options": [
+          {
+            "label": "Take a loan shark's money",
+            "note": "Most of the 33 callers."
+          },
+          {
+            "label": "Partner with Samsung's textile division",
+            "note": "Meet a $5 million target in three years.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Samsung financed production and FUBU grew.",
+        "status": "verified",
+        "sourceIds": [
+          "cnn",
+          "eurweb",
+          "cnbc-2012"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Replies to the ad",
+          "value": "33",
+          "status": "reported",
+          "sourceIds": [
+            "cnn",
+            "eurweb",
+            "cnbc-2012"
+          ]
+        },
+        {
+          "label": "Loan sharks",
+          "value": "30",
+          "status": "recollection",
+          "sourceIds": [
+            "cnn",
+            "eurweb",
+            "cnbc-2012"
+          ]
+        },
+        {
+          "label": "Samsung's target",
+          "value": "$5 million in three years",
+          "status": "reported",
+          "sourceIds": [
+            "cnn",
+            "eurweb",
+            "cnbc-2012"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cnn",
+        "eurweb",
+        "cnbc-2012"
+      ]
+    },
+    {
+      "slug": "fubu",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1996–2001",
+      "headline": "From Queens to Macy's",
+      "dek": "",
+      "years": "1996–2001",
+      "sections": [
+        {
+          "paragraphs": [
+            "John quit Red Lobster around 1995–96 to work on FUBU full-time. The Samsung deal underwrote manufacturing and opened the door to traditional marketing."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "bi",
+            "cnbc-2012",
+            "blackpast"
+          ]
+        },
+        {
+          "paragraphs": [
+            "FUBU expanded into jerseys, denim and outerwear, and by 2001 had reached about $200 million in revenue."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "bi",
+            "cnbc-2012",
+            "blackpast"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "bi",
+        "cnbc-2012",
+        "blackpast"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How John came back",
+    "intro": "FUBU almost died from success: orders it couldn't afford to make. John came back by finding a partner whose strength was exactly what FUBU lacked, production finance.",
+    "steps": [
+      {
+        "title": "He kept his job",
+        "body": "Red Lobster paid the bills while FUBU grew.",
+        "sourceIds": [
+          "bi"
+        ]
+      },
+      {
+        "title": "He found family backing",
+        "body": "His mother's mortgage provided the first $100,000.",
+        "sourceIds": [
+          "globalnews"
+        ]
+      },
+      {
+        "title": "He went where buyers were",
+        "body": "A trade show brought $300,000 in orders.",
+        "sourceIds": [
+          "cnbc-2016"
+        ]
+      },
+      {
+        "title": "He advertised for a partner",
+        "body": "The ad drew Samsung's textile division.",
+        "sourceIds": [
+          "cnn",
+          "eurweb"
+        ]
+      },
+      {
+        "title": "He ran the numbers before signing",
+        "body": "Knowing demand, he took Samsung's terms confidently.",
+        "sourceIds": [
+          "cnbc-2016"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Orders aren't cash",
+      "body": "FUBU's big orders nearly broke it.",
+      "practice": "Calculate how much cash you need to fulfil your largest possible order."
+    },
+    {
+      "title": "Partner with someone who has what you lack",
+      "body": "Samsung had production finance.",
+      "practice": "List the one capability you're missing and who has it."
+    },
+    {
+      "title": "Do your homework first",
+      "body": "John hadn't priced a production line.",
+      "practice": "Price every step of making your product before you take on debt."
+    }
+  ],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Daymond John",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Daymond_John"
+    },
+    {
+      "id": "cnbc-2016",
+      "title": "5 secrets of success from Shark Tank's Daymond John",
+      "publisher": "CNBC",
+      "year": "2016",
+      "type": "article",
+      "url": "https://www.cnbc.com/2016/11/21/5-secrets-of-success-from-shark-tanks-daymond-john.html"
+    },
+    {
+      "id": "cnbc-2012",
+      "title": "How FUBU Founder Daymond John Conquered Urban Fashion",
+      "publisher": "CNBC",
+      "year": "2012",
+      "type": "article",
+      "url": "https://www.cnbc.com/id/48535056"
+    },
+    {
+      "id": "globalnews",
+      "title": "Daymond John",
+      "publisher": "Global News",
+      "year": "",
+      "type": "article",
+      "url": "https://globalnews.ca/news/82590/daymond-john"
+    },
+    {
+      "id": "techeconomy",
+      "title": "Daymond John's mother and FUBU",
+      "publisher": "TechEconomy",
+      "year": "",
+      "type": "article",
+      "url": "https://techeconomy.ng/?p=81610"
+    },
+    {
+      "id": "icsc",
+      "title": "Daymond John recalls path to retail success at RECon",
+      "publisher": "ICSC",
+      "year": "",
+      "type": "speech",
+      "url": "https://www.icsc.org/news-and-views/icsc-exchange/daymond-john-recalls-path-to-retail-success-at-recon"
+    },
+    {
+      "id": "blackamericaweb",
+      "title": "From the streets to the Shark Tank",
+      "publisher": "BlackAmericaWeb",
+      "year": "2026",
+      "type": "article",
+      "url": "https://blackamericaweb.com/2026/06/29/from-the-streets-to-the-shark-tank-how-daymond-john-rewrote-the-fashion-playbook/"
+    },
+    {
+      "id": "cnn",
+      "title": "Daymond John on hip-hop, his mom and making it big",
+      "publisher": "CNNMoney",
+      "year": "",
+      "type": "interview",
+      "url": "https://money.cnn.com/interactive/economy/my-american-success-story-daymond-john"
+    },
+    {
+      "id": "eurweb",
+      "title": "27 banks rejected Daymond John; mother's sacrifice saved him",
+      "publisher": "EURweb",
+      "year": "",
+      "type": "article",
+      "url": "https://eurweb.com/27-banks-rejected-daymond-john-mothers-sacrifice-saved/"
+    },
+    {
+      "id": "bi",
+      "title": "From waiting tables at Red Lobster to a $300 million fortune",
+      "publisher": "Business Insider India",
+      "year": "2016",
+      "type": "interview",
+      "url": "https://www.businessinsider.in/from-waiting-tables-at-red-lobster-to-a-300-million-fortune-the-rags-to-riches-story-of-daymond-john/articleshow/51147593.cms"
+    },
+    {
+      "id": "blackpast",
+      "title": "Daymond John (1969– )",
+      "publisher": "BlackPast",
+      "year": "",
+      "type": "archive",
+      "url": "https://www.blackpast.org/african-american-history/people-african-american-history/daymond-john-1969/"
+    }
+  ],
+  "order": 36,
+  "wikipedia": "Daymond John"
+}

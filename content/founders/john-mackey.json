@@ -1,0 +1,437 @@
+{
+  "slug": "john-mackey",
+  "name": "John Mackey",
+  "wallName": "MACKEY",
+  "initials": "JM",
+  "role": "Co-founder of Whole Foods Market",
+  "companies": [
+    "SaferWay",
+    "Whole Foods Market"
+  ],
+  "industry": "Grocery",
+  "group": "D",
+  "status": "published",
+  "descriptor": "Eight months after opening, a flood destroyed Whole Foods' only store. There was no insurance.",
+  "lifespan": "b. 1953",
+  "portrait": {
+    "alt": "Initials of John Mackey"
+  },
+  "failureTypes": [
+    "Natural disaster",
+    "Uninsured loss",
+    "Near bankruptcy"
+  ],
+  "lessonTags": [
+    "Community goodwill",
+    "Stakeholder trust",
+    "Resilience"
+  ],
+  "summary": "John Mackey, a college dropout, borrowed $45,000 from family and friends with Renee Lawson to open SaferWay, a small natural foods store in Austin, in 1978. In 1980 they merged with another local grocery to open the first Whole Foods Market, in a building the landlord warned was in a flood zone. On Memorial Day 1981, Austin's worst flood in decades destroyed the store's inventory and equipment, about $400,000 of uninsured losses. Customers and neighbours came to clean up, creditors and suppliers gave them time, and the store reopened 28 days later.",
+  "researchNotes": [
+    "Sources describe the 1981 flood as the worst in 70 or 100 years."
+  ],
+  "related": [
+    "sam-walton",
+    "yvon-chouinard"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "saferway",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1978",
+      "headline": "SaferWay",
+      "dek": "",
+      "years": "1978",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1978 Mackey, then 25 and a college dropout, and Renee Lawson, 21, borrowed $45,000 from family and friends to open a small natural foods store in Austin, Texas, called SaferWay."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wfm"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Opened",
+          "value": "1978",
+          "status": "verified",
+          "sourceIds": [
+            "wfm"
+          ]
+        },
+        {
+          "label": "Borrowed",
+          "value": "$45,000 from family and friends",
+          "status": "verified",
+          "sourceIds": [
+            "wfm"
+          ]
+        },
+        {
+          "label": "Founders",
+          "value": "Mackey (25), Renee Lawson (21)",
+          "status": "reported",
+          "sourceIds": [
+            "wfm"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wfm"
+      ]
+    },
+    {
+      "slug": "whole-foods",
+      "number": "02",
+      "title": "THE EXPANSION",
+      "kind": "story",
+      "kicker": "1980",
+      "headline": "A big store in a flood zone",
+      "dek": "",
+      "years": "1980",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1980 they merged with Clarksville Natural Grocery, owned by Craig Weller and Mark Skiles, and opened the first Whole Foods Market. At 10,500 square feet with 19 staff, it was large for a health food store."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wfm-history",
+            "cnbc",
+            "kxan"
+          ]
+        },
+        {
+          "paragraphs": [
+            "The landlord mentioned the building was in a 100-year flood zone. Mackey didn't flinch."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "wfm-history",
+            "cnbc",
+            "kxan"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wfm-history",
+        "cnbc",
+        "kxan"
+      ]
+    },
+    {
+      "slug": "flood",
+      "number": "03",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "1981",
+      "headline": "Memorial Day, 1981",
+      "dek": "",
+      "years": "1981",
+      "sections": [
+        {
+          "paragraphs": [
+            "On 25 May 1981, Austin's most damaging flood in decades put the store under several feet of water. The entire inventory was ruined and most equipment damaged, about $400,000 of losses.",
+            "The store had no insurance, savings or warehoused inventory."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "encyclopedia",
+            "marketscreener"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "By all rights, Whole Foods should have died through that flood.",
+        "speaker": "John Mackey",
+        "context": "interview with CNBC, 2018",
+        "sourceId": "cnbc"
+      },
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "How big a flood",
+          "body": "Sources describe the 1981 flood as Austin's worst in 70 or 100 years."
+        }
+      ],
+      "breakdown": {
+        "situation": "The only store, eight months old, in a flood zone.",
+        "decision": "Open there despite the landlord's warning, with no insurance.",
+        "challenge": "Austin's worst flood in decades put it under water.",
+        "consequence": "About $400,000 lost; it should have closed.",
+        "response": "Customers, neighbours, creditors and suppliers helped it reopen.",
+        "sourceIds": [
+          "wikipedia",
+          "encyclopedia",
+          "marketscreener"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Date",
+          "value": "25 May 1981",
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "encyclopedia",
+            "marketscreener"
+          ]
+        },
+        {
+          "label": "Losses",
+          "value": "About $400,000",
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "encyclopedia",
+            "marketscreener"
+          ]
+        },
+        {
+          "label": "Insurance",
+          "value": "None",
+          "status": "verified",
+          "sourceIds": [
+            "wikipedia",
+            "encyclopedia",
+            "marketscreener"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wikipedia",
+        "encyclopedia",
+        "marketscreener"
+      ]
+    },
+    {
+      "slug": "cleanup",
+      "number": "04",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1981",
+      "headline": "Customers with mops",
+      "dek": "",
+      "years": "1981",
+      "sections": [
+        {
+          "paragraphs": [
+            "Customers and neighbours voluntarily joined staff to clean up and repair the damage.",
+            "Creditors, vendors and investors gave the store breathing room. It reopened 28 days after the flood."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "wfm-amazon",
+            "marketscreener"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wfm-amazon",
+        "marketscreener"
+      ]
+    },
+    {
+      "slug": "growth",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1981–2017",
+      "headline": "From one store to $13.7 billion",
+      "dek": "",
+      "years": "1981–2017",
+      "sections": [
+        {
+          "paragraphs": [
+            "Mackey said the near-death experience united the team, and after reopening he was determined to open a second store."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "cnbc",
+            "daily-meal",
+            "wikipedia"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Whole Foods grew, largely through acquisitions, and in 2017 was sold to Amazon for $13.7 billion."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "cnbc",
+            "daily-meal",
+            "wikipedia"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Play safe after the flood, or open a second store?",
+        "options": [
+          {
+            "label": "Stay with one store",
+            "note": "Recover slowly."
+          },
+          {
+            "label": "Open a second store",
+            "note": "Grow while the team was united.",
+            "chosen": true
+          }
+        ],
+        "outcome": "Whole Foods grew into a national chain, sold to Amazon in 2017.",
+        "status": "recollection",
+        "sourceIds": [
+          "cnbc",
+          "daily-meal",
+          "wikipedia"
+        ]
+      },
+      "sourceIds": [
+        "cnbc",
+        "daily-meal",
+        "wikipedia"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Mackey came back",
+    "intro": "The flood should have ended Whole Foods. It survived because the people around it chose to help, and Mackey later treated that goodwill as the company's foundation.",
+    "steps": [
+      {
+        "title": "The community showed up",
+        "body": "Customers and neighbours helped clean the store.",
+        "sourceIds": [
+          "wfm-amazon"
+        ]
+      },
+      {
+        "title": "Creditors and suppliers gave time",
+        "body": "They provided breathing room rather than calling in debts.",
+        "sourceIds": [
+          "marketscreener"
+        ]
+      },
+      {
+        "title": "He reopened fast",
+        "body": "The store was back open in 28 days.",
+        "sourceIds": [
+          "kxan"
+        ]
+      },
+      {
+        "title": "He expanded right after",
+        "body": "He was determined to open a second store.",
+        "sourceIds": [
+          "cnbc"
+        ]
+      },
+      {
+        "title": "He paid the goodwill forward",
+        "body": "In 2015 Whole Foods offered zero-interest loans to flooded neighbours.",
+        "sourceIds": [
+          "marketscreener"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Goodwill is an asset",
+      "body": "Customers rebuilt the store for free.",
+      "practice": "Ask what your customers would do if your business were in trouble tomorrow."
+    },
+    {
+      "title": "Insure against what can kill you",
+      "body": "Whole Foods had no insurance in a known flood zone.",
+      "practice": "List the single event that would wipe you out, and check your cover."
+    },
+    {
+      "title": "Stakeholders can give you time",
+      "body": "Creditors and vendors were patient.",
+      "practice": "Keep suppliers and lenders informed now, so they'll trust you in a crisis."
+    }
+  ],
+  "sources": [
+    {
+      "id": "wfm",
+      "title": "Whole Foods Market History",
+      "publisher": "Whole Foods Market",
+      "year": "",
+      "type": "company",
+      "url": "https://d5.wholefoodsmarket.com/company-info/whole-foods-market-history"
+    },
+    {
+      "id": "wfm-history",
+      "title": "Whole Foods Market History",
+      "publisher": "Whole Foods Market",
+      "year": "",
+      "type": "company",
+      "url": "https://www.wholefoodsmarket.com/company-info/whole-foods-market-history"
+    },
+    {
+      "id": "wfm-amazon",
+      "title": "Whole Foods Market History",
+      "publisher": "Whole Foods Market",
+      "year": "",
+      "type": "company",
+      "url": "https://wfm.amazon.com/company-info/whole-foods-market-history"
+    },
+    {
+      "id": "cnbc",
+      "title": "Whole Foods turns 38: How a college dropout turned his grocery store into a business Amazon bought for $13.7 billion",
+      "publisher": "CNBC",
+      "year": "2018",
+      "type": "interview",
+      "url": "https://www.cnbc.com/amp/2018/09/20/how-john-mackey-started-whole-foods-which-amazon-bought-for-billions.html"
+    },
+    {
+      "id": "kxan",
+      "title": "Where was the original Whole Foods Market in Austin?",
+      "publisher": "KXAN",
+      "year": "",
+      "type": "article",
+      "url": "https://www.kxan.com/news/local/austin/where-was-the-original-whole-foods-market-in-austin/amp/"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Whole Foods Market",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Whole_Foods_Market"
+    },
+    {
+      "id": "encyclopedia",
+      "title": "Whole Foods Market, Inc.",
+      "publisher": "Encyclopedia.com",
+      "year": "",
+      "type": "archive",
+      "url": "https://encyclopedia.com/economics/economics-magazines/whole-foods-market-inc"
+    },
+    {
+      "id": "marketscreener",
+      "title": "Whole Foods Market helps businesses in Shoal Creek flood zone",
+      "publisher": "Whole Foods Market (via MarketScreener)",
+      "year": "2015",
+      "type": "press-release",
+      "url": "https://ca.marketscreener.com/quote/stock/WHOLE-FOODS-MARKET-INC-4930/news/Whole-Foods-Market-helps-businesses-in-Shoal-Creek-flood-zone-20439203/"
+    },
+    {
+      "id": "daily-meal",
+      "title": "11 Things You Didn't Know About Whole Foods",
+      "publisher": "The Daily Meal",
+      "year": "",
+      "type": "article",
+      "url": "https://www.thedailymeal.com/eat/11-things-you-didn-t-know-about-whole-foods"
+    }
+  ],
+  "order": 37,
+  "wikipedia": "John Mackey (businessman)"
+}

@@ -1,0 +1,505 @@
+{
+  "slug": "frederick-smith",
+  "name": "Frederick W. Smith",
+  "wallName": "SMITH",
+  "initials": "FS",
+  "role": "Founder of FedEx",
+  "companies": [
+    "Federal Express"
+  ],
+  "industry": "Logistics",
+  "group": "E",
+  "status": "published",
+  "descriptor": "Losing over $1 million a month, refused new funding, with $5,000 left. He flew to Las Vegas.",
+  "lifespan": "1944–2025",
+  "portrait": {
+    "alt": "Initials of Frederick W. Smith"
+  },
+  "failureTypes": [
+    "Cash crisis",
+    "Investor rejection",
+    "Fuel price shock"
+  ],
+  "lessonTags": [
+    "Buying time",
+    "Persistence in fundraising",
+    "Big infrastructure bets"
+  ],
+  "summary": "Frederick Smith wrote about overnight air delivery as a Yale student, flew in Vietnam, and founded Federal Express in 1971. It began flying in 1973, just as the Arab oil embargo sent fuel prices soaring. By mid-1974 FedEx was losing more than $1 million a month. After General Dynamics turned down his request for capital, Smith, with about $5,000 left in the company account, detoured to Las Vegas and won $27,000 at blackjack, enough to cover a fuel bill. He then raised about $11 million more and FedEx survived.",
+  "researchNotes": [
+    "The famous 'C grade' on Smith's Yale paper is widely repeated but not well documented; Smith himself said he probably got his usual C. We treat it as recollection.",
+    "The blackjack story is told by Smith and early FedEx executives. It bought about a week; the company was saved by new funding, not gambling."
+  ],
+  "related": [
+    "richard-branson",
+    "elon-musk"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "yale",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1960s",
+      "headline": "A term paper and a pilot's licence",
+      "dek": "",
+      "years": "1960s",
+      "sections": [
+        {
+          "paragraphs": [
+            "As a Yale undergraduate in the mid-1960s, Smith flew charter flights and wrote an economics paper on the need for reliable overnight delivery in a computerised age. He later joked he 'probably made my usual C'."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "bi",
+            "npg",
+            "priceonomics",
+            "aerocorner"
+          ]
+        },
+        {
+          "paragraphs": [
+            "After Yale he served in Vietnam, where he saw military logistics in action, then managed an aviation sales business in Arkansas."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "bi",
+            "npg",
+            "priceonomics",
+            "aerocorner"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "The 'C grade' story",
+          "body": "The grade on Smith's Yale paper is widely repeated but not well documented; Smith himself said he probably got his usual C."
+        }
+      ],
+      "sourceIds": [
+        "bi",
+        "npg",
+        "priceonomics",
+        "aerocorner"
+      ]
+    },
+    {
+      "slug": "launch",
+      "number": "02",
+      "title": "THE LAUNCH",
+      "kind": "story",
+      "kicker": "1971–1973",
+      "headline": "186 packages on the first night",
+      "dek": "",
+      "years": "1971–1973",
+      "sections": [
+        {
+          "paragraphs": [
+            "Smith founded Federal Express in 1971 with venture money and his own funds. It began operations in 1973; its first night carried 186 packages."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "fox",
+            "cardplayer",
+            "entrepreneur"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Volume picked up quickly and service expanded."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "fox",
+            "cardplayer",
+            "entrepreneur"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Founded",
+          "value": "1971",
+          "status": "verified",
+          "sourceIds": [
+            "fox",
+            "cardplayer",
+            "entrepreneur"
+          ]
+        },
+        {
+          "label": "Began flying",
+          "value": "1973",
+          "status": "verified",
+          "sourceIds": [
+            "fox",
+            "cardplayer",
+            "entrepreneur"
+          ]
+        },
+        {
+          "label": "Packages on night one",
+          "value": "186",
+          "status": "reported",
+          "sourceIds": [
+            "fox",
+            "cardplayer",
+            "entrepreneur"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "fox",
+        "cardplayer",
+        "entrepreneur"
+      ]
+    },
+    {
+      "slug": "losses",
+      "number": "03",
+      "title": "THE FALL",
+      "kind": "story",
+      "kicker": "1973–1974",
+      "headline": "Losing $1 million a month",
+      "dek": "",
+      "years": "1973–1974",
+      "sections": [
+        {
+          "paragraphs": [
+            "The Arab oil embargo of 1973 drove up fuel prices, and costs outran revenue. Advertising was expensive too.",
+            "By mid-1974 FedEx was losing more than $1 million a month and carried heavy debt."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "entrepreneur",
+            "substack",
+            "airlinegeeks"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A brand-new airline that needed planes before customers.",
+        "decision": "Start flying in 1973.",
+        "challenge": "The oil embargo sent fuel prices soaring.",
+        "consequence": "FedEx was losing over $1 million a month by mid-1974.",
+        "response": "Smith kept raising money while buying time.",
+        "sourceIds": [
+          "entrepreneur",
+          "substack",
+          "airlinegeeks"
+        ]
+      },
+      "sourceIds": [
+        "entrepreneur",
+        "substack",
+        "airlinegeeks"
+      ],
+      "photo": {
+        "file": "Fedex Dassault Falcon 20 N25FE.jpg",
+        "alt": "A Federal Express Dassault Falcon 20 jet at San Diego, August 1974",
+        "caption": "A Federal Express Falcon 20 at San Diego in August 1974, the year the company was losing over $1 million a month."
+      }
+    },
+    {
+      "slug": "vegas",
+      "number": "04",
+      "title": "THE LAST $5,000",
+      "kind": "story",
+      "kicker": "1974",
+      "headline": "A detour to Las Vegas",
+      "dek": "",
+      "years": "1974",
+      "sections": [
+        {
+          "paragraphs": [
+            "With about $5,000 in the account and a $24,000 jet-fuel bill due, Smith asked the board of General Dynamics for capital. They declined.",
+            "Waiting for his flight home, he impulsively flew to Las Vegas instead and won $27,000 at blackjack. It kept FedEx flying for about another week."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "neatorama",
+            "entrepreneur",
+            "wikipedia",
+            "priceonomics"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "I knew we needed money for Monday, so I took a plane to Las Vegas and won $27,000.",
+        "speaker": "Frederick Smith",
+        "context": "as recalled by early FedEx executive Roger Frock",
+        "sourceId": "priceonomics"
+      },
+      "callouts": [
+        {
+          "tone": "honesty",
+          "title": "What the blackjack win did, and didn't do",
+          "body": "The win kept the planes flying for about a week. FedEx was saved by new investment, not gambling."
+        }
+      ],
+      "facts": [
+        {
+          "label": "Cash in the account",
+          "value": "About $5,000",
+          "status": "recollection",
+          "sourceIds": [
+            "neatorama",
+            "entrepreneur",
+            "wikipedia",
+            "priceonomics"
+          ]
+        },
+        {
+          "label": "Fuel bill due",
+          "value": "$24,000",
+          "status": "recollection",
+          "sourceIds": [
+            "neatorama",
+            "entrepreneur",
+            "wikipedia",
+            "priceonomics"
+          ]
+        },
+        {
+          "label": "Blackjack win",
+          "value": "$27,000",
+          "status": "recollection",
+          "sourceIds": [
+            "neatorama",
+            "entrepreneur",
+            "wikipedia",
+            "priceonomics"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "neatorama",
+        "entrepreneur",
+        "wikipedia",
+        "priceonomics"
+      ]
+    },
+    {
+      "slug": "funding",
+      "number": "05",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1974–",
+      "headline": "$11 million more",
+      "dek": "",
+      "years": "1974–",
+      "sections": [
+        {
+          "paragraphs": [
+            "Smith treated the win as a sign of hope and used the breathing room to keep raising money. He eventually raised about $11 million more."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "bi",
+            "airlinegeeks"
+          ]
+        },
+        {
+          "paragraphs": [
+            "FedEx went on to become the world's largest cargo airline."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "bi",
+            "airlinegeeks"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Close FedEx after investors said no, or keep pitching?",
+        "options": [
+          {
+            "label": "Close",
+            "note": "Stop the losses."
+          },
+          {
+            "label": "Keep raising money",
+            "note": "Use every week of breathing room.",
+            "chosen": true
+          }
+        ],
+        "outcome": "He raised about $11 million more and FedEx survived.",
+        "status": "reported",
+        "sourceIds": [
+          "bi",
+          "airlinegeeks"
+        ]
+      },
+      "sourceIds": [
+        "bi",
+        "airlinegeeks"
+      ],
+      "photo": {
+        "file": "FedEx Dassault Falcon 20.JPG",
+        "alt": "A FedEx Dassault Falcon 20 displayed at the Smithsonian's Udvar-Hazy Center",
+        "caption": "One of FedEx's early Falcon 20 jets, now at the Smithsonian's Udvar-Hazy Center (photographed 2008)."
+      }
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Smith came back",
+    "intro": "FedEx was a costly bet that hit an oil shock in its first year. Smith survived by buying time any way he could, then winning the funding the idea needed.",
+    "steps": [
+      {
+        "title": "He believed in the network idea",
+        "body": "He'd thought about overnight delivery since Yale.",
+        "sourceIds": [
+          "entrepreneur"
+        ]
+      },
+      {
+        "title": "He kept pitching after rejection",
+        "body": "General Dynamics said no; he kept going.",
+        "sourceIds": [
+          "entrepreneur"
+        ]
+      },
+      {
+        "title": "He bought time",
+        "body": "The blackjack win covered a fuel bill and a week.",
+        "sourceIds": [
+          "wikipedia"
+        ]
+      },
+      {
+        "title": "He used the time to raise properly",
+        "body": "About $11 million more followed.",
+        "sourceIds": [
+          "bi"
+        ]
+      },
+      {
+        "title": "He kept service running",
+        "body": "FedEx never stopped flying.",
+        "sourceIds": [
+          "boss-hunting"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Network businesses need big upfront money",
+      "body": "FedEx needed planes before customers.",
+      "practice": "Estimate how much you'll need before your business works at all."
+    },
+    {
+      "title": "Outside shocks happen",
+      "body": "The oil embargo hit FedEx's first year.",
+      "practice": "List the price changes that could double your costs."
+    },
+    {
+      "title": "Buying time is a real strategy",
+      "body": "A week's survival gave room to raise.",
+      "practice": "Know exactly how many weeks of cash you have."
+    }
+  ],
+  "sources": [
+    {
+      "id": "bi",
+      "title": "The Founder Of FedEx Saved The Company From Bankruptcy With His Blackjack Winnings",
+      "publisher": "Business Insider India",
+      "year": "2014",
+      "type": "article",
+      "url": "https://www.businessinsider.in/strategy/the-founder-of-fedex-saved-the-company-from-bankruptcy-with-his-blackjack-winnings/articleshow/38494367.cms"
+    },
+    {
+      "id": "npg",
+      "title": "Frederick Smith",
+      "publisher": "National Portrait Gallery (Smithsonian)",
+      "year": "",
+      "type": "archive",
+      "url": "https://npg.si.edu/exh/journal/smith.htm"
+    },
+    {
+      "id": "priceonomics",
+      "title": "How blackjack saved FedEx",
+      "publisher": "Priceonomics",
+      "year": "",
+      "type": "article",
+      "url": "https://priceonomics.com/?p=3069"
+    },
+    {
+      "id": "aerocorner",
+      "title": "Frederick W. Smith",
+      "publisher": "AeroCorner",
+      "year": "",
+      "type": "article",
+      "url": "https://aerocorner.com/blog/frederick-w-smith/"
+    },
+    {
+      "id": "fox",
+      "title": "How Fred Smith rescued FedEx from bankruptcy by playing blackjack in Las Vegas",
+      "publisher": "Fox Business",
+      "year": "",
+      "type": "article",
+      "url": "https://www.foxbusiness.com/money/fred-smith-fedex-blackjack-winning-formula"
+    },
+    {
+      "id": "cardplayer",
+      "title": "Frederick Smith and blackjack",
+      "publisher": "CardPlayer",
+      "year": "",
+      "type": "article",
+      "url": "https://www.cardplayer.com/?p=1097160"
+    },
+    {
+      "id": "entrepreneur",
+      "title": "Fred Smith: An Overnight Success",
+      "publisher": "Entrepreneur",
+      "year": "2008",
+      "type": "article",
+      "url": "https://entrepreneur.com/growing-a-business/fred-smith/197542"
+    },
+    {
+      "id": "substack",
+      "title": "How Fred Smith rescued FedEx from bankruptcy",
+      "publisher": "Million Dollar Minds",
+      "year": "",
+      "type": "article",
+      "url": "https://milliondollarminds.substack.com/p/how-fred-smith-rescued-fedex-from"
+    },
+    {
+      "id": "airlinegeeks",
+      "title": "How the Game of Blackjack Saved FedEx",
+      "publisher": "AirlineGeeks",
+      "year": "",
+      "type": "article",
+      "url": "https://airlinegeeks.com/?p=68630"
+    },
+    {
+      "id": "neatorama",
+      "title": "FedEx founder gambled his last $5,000 at a blackjack table",
+      "publisher": "Neatorama",
+      "year": "2012",
+      "type": "article",
+      "url": "https://www.neatorama.com/2012/10/10/FedEx-Founder-Gambled-His-Last-5000-at-a-Blackjack-Table-to-Stave-Off-Bankruptcy/"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Frederick W. Smith",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Frederick_W._Smith"
+    },
+    {
+      "id": "boss-hunting",
+      "title": "FedEx CEO once punted the company's last $5,000 in Las Vegas",
+      "publisher": "Boss Hunting",
+      "year": "",
+      "type": "article",
+      "url": "https://www.bosshunting.com.au/hustle/fedex-ceo-punted-5000-vegas-save-bankruptcy"
+    }
+  ],
+  "order": 42,
+  "wikipedia": "Frederick W. Smith"
+}

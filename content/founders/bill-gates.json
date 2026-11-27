@@ -1,0 +1,436 @@
+{
+  "slug": "bill-gates",
+  "name": "Bill Gates",
+  "wallName": "GATES",
+  "initials": "BG",
+  "role": "Co-founder of Microsoft (with Paul Allen)",
+  "companies": [
+    "Traf-O-Data",
+    "Microsoft"
+  ],
+  "industry": "Technology",
+  "group": "A",
+  "status": "published",
+  "descriptor": "His first company, a traffic-counting business, went nowhere. The skills from it built Microsoft's first product.",
+  "lifespan": "b. 1955",
+  "portrait": {
+    "alt": "Initials of Bill Gates"
+  },
+  "failureTypes": [
+    "First venture fizzled",
+    "Dropped out",
+    "Tiny early revenue"
+  ],
+  "lessonTags": [
+    "Skills compound",
+    "Speed to market",
+    "Licensing",
+    "Partnership"
+  ],
+  "summary": "Before Microsoft, Bill Gates and Paul Allen ran Traf-O-Data, a small business that processed traffic-counter data and never became much of a company. What it gave them was experience with microprocessors. When the Altair 8800 appeared in 1975, they used that experience to write a BASIC interpreter in about eight weeks and founded Micro-Soft to sell it.",
+  "researchNotes": [
+    "Gates's documented setbacks are mostly early and modest. We do not stretch them into a dramatic collapse; the lesson here is how a small failure became preparation."
+  ],
+  "related": [
+    "steve-jobs",
+    "michael-dell"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "the-beginning",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1968–1972",
+      "headline": "Two school friends at a teletype terminal",
+      "dek": "",
+      "years": "1968–1972",
+      "sections": [
+        {
+          "paragraphs": [
+            "Bill Gates and Paul Allen met at Lakeside School in Seattle, where they began working on computers together as teenagers."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "historylink-founding",
+            "newstack"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Gates later recalled telling Allen, at 13, that they might have their own company someday. Their first attempts were small and local."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "historylink-founding",
+            "newstack"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "historylink-founding",
+        "newstack"
+      ]
+    },
+    {
+      "slug": "traf-o-data",
+      "number": "02",
+      "title": "THE FIRST FAILURE",
+      "kind": "story",
+      "kicker": "1972–1975",
+      "headline": "A traffic-data business that never took off",
+      "dek": "",
+      "years": "1972–1975",
+      "sections": [
+        {
+          "paragraphs": [
+            "With Paul Gilbert, Gates and Allen formed Traf-O-Data, a partnership that turned data from roadside traffic counters into reports for local governments. Gilbert built them a small computer around an Intel 8008 chip."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "traf-o-data",
+            "historyofinfo"
+          ]
+        },
+        {
+          "paragraphs": [
+            "The business did not grow into a real company and was wound down by 1975. Its lasting value was what the founders learned: how to simulate a microprocessor on larger computers and write software for it."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "traf-o-data",
+            "historyofinfo"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "note",
+          "title": "Why a small failure mattered",
+          "body": "Traf-O-Data is not a dramatic collapse. It matters because the skills it forced them to learn were exactly the skills the next opportunity required."
+        }
+      ],
+      "breakdown": {
+        "situation": "Three teenagers selling traffic data to local governments.",
+        "decision": "Build their own small computer and software around it.",
+        "challenge": "The business never found enough customers to grow.",
+        "consequence": "Traf-O-Data was wound down by 1975.",
+        "response": "They kept the skill it taught them: writing software for a chip they could simulate.",
+        "sourceIds": [
+          "traf-o-data",
+          "historyofinfo"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Partners",
+          "value": "Gates, Allen, Paul Gilbert",
+          "status": "verified",
+          "sourceIds": [
+            "traf-o-data",
+            "historyofinfo"
+          ]
+        },
+        {
+          "label": "Product",
+          "value": "Traffic-counter reports for local governments",
+          "status": "reported",
+          "sourceIds": [
+            "traf-o-data",
+            "historyofinfo"
+          ]
+        },
+        {
+          "label": "Wound down",
+          "value": "By 1975",
+          "status": "reported",
+          "sourceIds": [
+            "traf-o-data",
+            "historyofinfo"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "traf-o-data",
+        "historyofinfo"
+      ],
+      "photo": {
+        "file": "Traf-O-Data Business Card.jpg",
+        "alt": "A Traf-O-Data business card",
+        "caption": "A Traf-O-Data business card, one design shared by Gates, Allen and Paul Gilbert (museum display)."
+      }
+    },
+    {
+      "slug": "the-bluff",
+      "number": "03",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1975",
+      "headline": "Promising software they had not written yet",
+      "dek": "",
+      "years": "1975",
+      "sections": [
+        {
+          "paragraphs": [
+            "In January 1975 Popular Electronics put the Altair 8800 on its cover. Gates and Allen wrote to its maker, MITS, on Traf-O-Data stationery, offering a BASIC interpreter. They had not started writing it and did not have an Altair.",
+            "Allen adapted a program to simulate the Altair's chip, and the two wrote the interpreter in about eight weeks. It worked at the demonstration in Albuquerque, MITS agreed to distribute it, and on 4 April 1975 they founded Micro-Soft there."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "american-heritage",
+            "spokesman",
+            "historyofinfo"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "",
+        "decision": "",
+        "challenge": "A new computer needed software, and they had neither the program nor the machine.",
+        "consequence": "They committed first and built under a deadline.",
+        "response": "They reused their Traf-O-Data simulation skills to finish in about eight weeks.",
+        "sourceIds": [
+          "american-heritage",
+          "spokesman",
+          "historyofinfo"
+        ]
+      },
+      "decision": {
+        "question": "Wait until the software existed, or offer it to MITS first and then write it?",
+        "options": [
+          {
+            "label": "Wait",
+            "note": "Safe, but someone else might get there first."
+          },
+          {
+            "label": "Offer it now, then write it",
+            "note": "Risky: they had no Altair and no code.",
+            "chosen": true
+          }
+        ],
+        "outcome": "They wrote the interpreter in about eight weeks; it worked at the demonstration and Micro-Soft was founded on 4 April 1975.",
+        "status": "verified",
+        "sourceIds": [
+          "american-heritage",
+          "spokesman",
+          "historyofinfo"
+        ]
+      },
+      "sourceIds": [
+        "american-heritage",
+        "spokesman",
+        "historyofinfo"
+      ],
+      "photo": {
+        "file": "Altair 8800, Smithsonian Museum.jpg",
+        "alt": "An Altair 8800 computer with front-panel switches",
+        "caption": "An Altair 8800, the computer Microsoft's first product was written for, at the Smithsonian."
+      }
+    },
+    {
+      "slug": "the-small-years",
+      "number": "04",
+      "title": "THE GRIND",
+      "kind": "story",
+      "kicker": "1975–1977",
+      "headline": "A software company with $16,005 in revenue",
+      "dek": "",
+      "years": "1975–1977",
+      "sections": [
+        {
+          "paragraphs": [
+            "The first years were small. By the end of 1976, the company's revenue totalled $16,005.",
+            "In January 1977 Gates left Harvard to work full time with Allen and a handful of programmers in Albuquerque. They began writing software for other computer makers, including Apple, Commodore and Tandy."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "historyofinfo",
+            "historylink-microsoft"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Founded",
+          "value": "4 April 1975",
+          "status": "reported",
+          "sourceIds": [
+            "historyofinfo",
+            "historylink-microsoft"
+          ]
+        },
+        {
+          "label": "Revenue by end of 1976",
+          "value": "$16,005",
+          "status": "reported",
+          "sourceIds": [
+            "historyofinfo",
+            "historylink-microsoft"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "historyofinfo",
+        "historylink-microsoft"
+      ]
+    },
+    {
+      "slug": "the-breakthrough",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1980s",
+      "headline": "Selling to everyone, not just one machine",
+      "dek": "",
+      "years": "1980s",
+      "sections": [
+        {
+          "paragraphs": [
+            "Microsoft's early specialty was programming languages that sat between a computer's operating system and its applications. Selling to many hardware makers, rather than tying itself to one, became its pattern.",
+            "Its deal to supply the operating system for IBM's personal computer, covered in HistoryLink's company history, turned that pattern into the base of the PC software industry."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "historylink-microsoft"
+          ]
+        }
+      ],
+      "breakdown": {
+        "situation": "A small company selling programming languages.",
+        "decision": "Sell to many hardware makers instead of tying itself to one.",
+        "challenge": "Each computer maker was a separate, small deal.",
+        "consequence": "Revenue stayed modest in the early years.",
+        "response": "The many-makers pattern became the base of the PC software industry once IBM came calling.",
+        "sourceIds": [
+          "historylink-microsoft"
+        ]
+      },
+      "sourceIds": [
+        "historylink-microsoft"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Gates turned a dead end into a company",
+    "intro": "Gates did not recover from a famous collapse. He turned a small, failed venture into preparation, then moved faster than anyone when the right machine appeared.",
+    "steps": [
+      {
+        "title": "He kept the skills when the business failed",
+        "body": "Traf-O-Data did not last, but it taught Gates and Allen to simulate microprocessors and write software for them.",
+        "sourceIds": [
+          "traf-o-data",
+          "historyofinfo"
+        ]
+      },
+      {
+        "title": "He moved the moment the market appeared",
+        "body": "When the Altair reached the cover of Popular Electronics in January 1975, they wrote to MITS straight away.",
+        "sourceIds": [
+          "american-heritage"
+        ]
+      },
+      {
+        "title": "He committed before he was ready, then delivered",
+        "body": "They offered a BASIC interpreter they had not written, then built it in about eight weeks and it worked at the demonstration.",
+        "sourceIds": [
+          "american-heritage",
+          "spokesman"
+        ]
+      },
+      {
+        "title": "He went all in when it was real",
+        "body": "In January 1977, with revenue still small, Gates left Harvard to work on Microsoft full time.",
+        "sourceIds": [
+          "historylink-microsoft",
+          "historyofinfo"
+        ]
+      },
+      {
+        "title": "He sold to every maker",
+        "body": "Microsoft wrote software for Apple, Commodore, Tandy and others instead of depending on one manufacturer.",
+        "sourceIds": [
+          "historylink-microsoft"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "A failed venture can be training",
+      "body": "Traf-O-Data's real output was the know-how behind Microsoft's first product.",
+      "practice": "List what your last failed project taught you to do that most people cannot."
+    },
+    {
+      "title": "Timing beats polish",
+      "body": "They acted within weeks of the Altair's launch.",
+      "practice": "When a new platform appears, ask what it is missing and how fast you could supply it."
+    },
+    {
+      "title": "Don't tie yourself to one customer",
+      "body": "Microsoft licensed to many hardware makers.",
+      "practice": "Check how much of your revenue depends on a single buyer, and reduce it."
+    }
+  ],
+  "sources": [
+    {
+      "id": "traf-o-data",
+      "title": "Traf-O-Data",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.com/wiki/Traf-O-Data"
+    },
+    {
+      "id": "historyofinfo",
+      "title": "The Very Early Careers of Bill Gates and Paul Allen",
+      "publisher": "HistoryofInformation.com",
+      "year": "",
+      "type": "article",
+      "url": "https://www.historyofinformation.com/detail.php?id=939"
+    },
+    {
+      "id": "american-heritage",
+      "title": "Even Microsoft Started With Nothing",
+      "publisher": "American Heritage",
+      "year": "",
+      "type": "article",
+      "url": "https://www.americanheritage.com/content/even-microsoft-started-nothing"
+    },
+    {
+      "id": "spokesman",
+      "title": "The birth of Microsoft",
+      "publisher": "The Spokesman-Review",
+      "year": "2025",
+      "type": "article",
+      "url": "https://www.spokesman.com/further-review/the-birth-of-microsoft"
+    },
+    {
+      "id": "historylink-founding",
+      "title": "Bill Gates and Paul Allen form the company that grows into Microsoft",
+      "publisher": "HistoryLink.org",
+      "year": "",
+      "type": "archive",
+      "url": "https://historylink.org/File/3416"
+    },
+    {
+      "id": "historylink-microsoft",
+      "title": "Microsoft Corporation",
+      "publisher": "HistoryLink.org",
+      "year": "",
+      "type": "archive",
+      "url": "https://historylink.org/File/2294"
+    },
+    {
+      "id": "newstack",
+      "title": "Bill Gates, Paul Allen, and the Code That Started Microsoft",
+      "publisher": "The New Stack",
+      "year": "2025",
+      "type": "article",
+      "url": "https://thenewstack.io/bill-gates-paul-allen-and-the-code-that-started-microsoft/"
+    }
+  ],
+  "order": 6,
+  "wikipedia": "Bill Gates"
+}

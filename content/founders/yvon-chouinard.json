@@ -1,0 +1,460 @@
+{
+  "slug": "yvon-chouinard",
+  "name": "Yvon Chouinard",
+  "wallName": "CHOUINARD",
+  "initials": "YC",
+  "role": "Founder of Chouinard Equipment and Patagonia",
+  "companies": [
+    "Chouinard Equipment",
+    "Patagonia"
+  ],
+  "industry": "Apparel",
+  "group": "C",
+  "status": "published",
+  "descriptor": "His climbing-gear company went bankrupt over lawsuits. Two years later his bank called in Patagonia's loan.",
+  "lifespan": "b. 1938",
+  "portrait": {
+    "alt": "Initials of Yvon Chouinard"
+  },
+  "failureTypes": [
+    "Bankruptcy",
+    "Lawsuits",
+    "Over-expansion",
+    "Layoffs"
+  ],
+  "lessonTags": [
+    "Growing slower on purpose",
+    "Quality over growth",
+    "Values in hard times"
+  ],
+  "summary": "Yvon Chouinard taught himself blacksmithing to forge climbing pitons, and built Chouinard Equipment into America's largest climbing-hardware maker. He then abandoned his best-selling product because it damaged rock. In 1989 liability lawsuits forced Chouinard Equipment into bankruptcy, and in 1991 a recession and over-fast growth led Patagonia's bank to call in its loan, forcing layoffs of 20% of staff. Chouinard responded by slowing growth and rethinking what the company was for.",
+  "researchNotes": [
+    "Sources differ on the 1991 layoffs (10% or 20%); we follow Patagonia's own company history (20%)."
+  ],
+  "related": [
+    "phil-knight",
+    "anita-roddick"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "the-forge",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1957–1965",
+      "headline": "A junkyard forge",
+      "dek": "",
+      "years": "1957–1965",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1957 Chouinard bought a used coal-fired forge, a 138-pound anvil, tongs and hammers from a junkyard and taught himself to blacksmith, making hard steel pitons for Yosemite's granite.",
+            "He sold them from the back of his car for $1.50 each. In 1965 he formed Chouinard Equipment with fellow climber Tom Frost."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "patagonia",
+            "mother-earth",
+            "patagonia-hk"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Forge bought",
+          "value": "1957, from a junkyard",
+          "status": "verified",
+          "sourceIds": [
+            "patagonia",
+            "mother-earth",
+            "patagonia-hk"
+          ]
+        },
+        {
+          "label": "Price per piton",
+          "value": "$1.50",
+          "status": "reported",
+          "sourceIds": [
+            "patagonia",
+            "mother-earth",
+            "patagonia-hk"
+          ]
+        },
+        {
+          "label": "Company formed",
+          "value": "1965, with Tom Frost",
+          "status": "verified",
+          "sourceIds": [
+            "patagonia",
+            "mother-earth",
+            "patagonia-hk"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "patagonia",
+        "mother-earth",
+        "patagonia-hk"
+      ],
+      "photo": {
+        "file": "Yvon Chouinard by Tom Frost.jpg",
+        "alt": "Yvon Chouinard, photographed by Tom Frost",
+        "caption": "Yvon Chouinard, photographed by his climbing and business partner Tom Frost."
+      }
+    },
+    {
+      "slug": "pitons",
+      "number": "02",
+      "title": "THE HARD CHOICE",
+      "kind": "story",
+      "kicker": "1970–1972",
+      "headline": "Dropping his best seller",
+      "dek": "",
+      "years": "1970–1972",
+      "sections": [
+        {
+          "paragraphs": [
+            "By 1970 Chouinard Equipment was America's biggest climbing-hardware company, and pitons were more than two-thirds of its business. But hammering them in and out was scarring rock faces."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "sage",
+            "mother-earth"
+          ]
+        },
+        {
+          "paragraphs": [
+            "The company switched to aluminium chocks that could be placed without damaging the rock, and championed 'clean climbing'."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "sage",
+            "mother-earth"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Keep selling pitons, or switch to gear that didn't damage rock?",
+        "options": [
+          {
+            "label": "Keep selling pitons",
+            "note": "More than two-thirds of the business."
+          },
+          {
+            "label": "Switch to chocks",
+            "note": "Drop the best seller for clean climbing.",
+            "chosen": true
+          }
+        ],
+        "outcome": "The company championed clean climbing with aluminium chocks.",
+        "status": "reported",
+        "sourceIds": [
+          "sage",
+          "mother-earth"
+        ]
+      },
+      "sourceIds": [
+        "sage",
+        "mother-earth"
+      ],
+      "photo": {
+        "file": "Climbing Hammer.png",
+        "alt": "A vintage Chouinard Equipment wooden-handled climbing hammer",
+        "caption": "A vintage Chouinard Equipment piton hammer."
+      }
+    },
+    {
+      "slug": "lawsuits",
+      "number": "03",
+      "title": "THE FIRST FALL",
+      "kind": "story",
+      "kicker": "1989",
+      "headline": "Bankrupt by lawsuits",
+      "dek": "",
+      "years": "1989",
+      "sections": [
+        {
+          "paragraphs": [
+            "Chouinard Equipment was hit by liability lawsuits alleging not that its gear was defective but that it failed to warn customers that climbing was dangerous."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "company-histories",
+            "wikipedia"
+          ]
+        },
+        {
+          "paragraphs": [
+            "It filed for Chapter 11 on 17 April 1989. Its employees bought the assets and relaunched it as Black Diamond Equipment."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "company-histories",
+            "wikipedia"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Chapter 11 filed",
+          "value": "17 April 1989",
+          "status": "verified",
+          "sourceIds": [
+            "company-histories",
+            "wikipedia"
+          ]
+        },
+        {
+          "label": "Relaunched as",
+          "value": "Black Diamond Equipment",
+          "status": "verified",
+          "sourceIds": [
+            "company-histories",
+            "wikipedia"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "company-histories",
+        "wikipedia"
+      ]
+    },
+    {
+      "slug": "1991",
+      "number": "04",
+      "title": "THE SECOND FALL",
+      "kind": "story",
+      "kicker": "1990–1991",
+      "headline": "The bank calls in the loan",
+      "dek": "",
+      "years": "1990–1991",
+      "sections": [
+        {
+          "paragraphs": [
+            "Patagonia, started as a clothing line to support the equipment business, grew rapidly through the 1980s. In 1991, during a recession and with distribution problems, dealers cancelled orders and the bank called in its revolving loan.",
+            "To pay off the debt, Patagonia laid off 20% of its workforce, many of them friends."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "patagonia",
+            "spokesman",
+            "shortform"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "10% or 20%?",
+          "body": "Sources differ on the size of the 1991 layoffs. We follow Patagonia's own company history (20%)."
+        }
+      ],
+      "breakdown": {
+        "situation": "A clothing company that had grown fast through the 1980s.",
+        "decision": "Keep expanding on a revolving bank loan.",
+        "challenge": "A recession hit and dealers cancelled orders.",
+        "consequence": "The bank called in the loan; 20% of staff were laid off.",
+        "response": "Chouinard slowed growth and refocused on quality.",
+        "sourceIds": [
+          "patagonia",
+          "spokesman",
+          "shortform"
+        ]
+      },
+      "sourceIds": [
+        "patagonia",
+        "spokesman",
+        "shortform"
+      ]
+    },
+    {
+      "slug": "slower",
+      "number": "05",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1990s–",
+      "headline": "A company that grows on purpose",
+      "dek": "",
+      "years": "1990s–",
+      "sections": [
+        {
+          "paragraphs": [
+            "The losses caused an about-face. Chouinard dropped the pursuit of rapid growth and focused on quality, and in 1996 committed Patagonia to using only organic cotton."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "cbs",
+            "wikipedia",
+            "entrepreneur"
+          ]
+        },
+        {
+          "paragraphs": [
+            "During the 2008–09 recession, Patagonia had its two best years; Chouinard put it down to quality."
+          ],
+          "status": "recollection",
+          "sourceIds": [
+            "cbs",
+            "wikipedia",
+            "entrepreneur"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "I think the key to surviving a conservative economy is quality.",
+        "speaker": "Yvon Chouinard",
+        "context": "interview with Entrepreneur, 2009",
+        "sourceId": "entrepreneur"
+      },
+      "sourceIds": [
+        "cbs",
+        "wikipedia",
+        "entrepreneur"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Chouinard came back",
+    "intro": "Chouinard lost one company to lawsuits and nearly lost the second to debt. His comeback was choosing slower, sturdier growth and building the company around quality and its values.",
+    "steps": [
+      {
+        "title": "He accepted the layoffs and paid the debt",
+        "body": "Patagonia cut 20% of staff to repay the bank.",
+        "sourceIds": [
+          "patagonia"
+        ]
+      },
+      {
+        "title": "He stopped chasing growth",
+        "body": "The 1991 crisis caused an about-face on rapid expansion.",
+        "sourceIds": [
+          "cbs"
+        ]
+      },
+      {
+        "title": "He doubled down on quality",
+        "body": "He saw durable products as the key to surviving downturns.",
+        "sourceIds": [
+          "entrepreneur"
+        ]
+      },
+      {
+        "title": "He made values operational",
+        "body": "In 1996 Patagonia switched to all organic cotton.",
+        "sourceIds": [
+          "wikipedia"
+        ]
+      },
+      {
+        "title": "He had done hard things before",
+        "body": "He had already dropped pitons, his best seller, for clean climbing.",
+        "sourceIds": [
+          "sage"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Fast growth can be a trap",
+      "body": "Patagonia's expansion left it exposed in 1991.",
+      "practice": "Set a growth rate you can fund without borrowing heavily."
+    },
+    {
+      "title": "Quality holds up in downturns",
+      "body": "Patagonia thrived in the 2008–09 recession.",
+      "practice": "Ask whether customers would still buy your product in a recession."
+    },
+    {
+      "title": "Be willing to drop your best seller",
+      "body": "Chouinard abandoned pitons when they harmed rock.",
+      "practice": "Name a product you would drop if it hurt your customers or values."
+    }
+  ],
+  "sources": [
+    {
+      "id": "patagonia",
+      "title": "Company History",
+      "publisher": "Patagonia",
+      "year": "",
+      "type": "company",
+      "url": "https://www.patagonia.com.au/pages/company-history"
+    },
+    {
+      "id": "patagonia-hk",
+      "title": "Our History",
+      "publisher": "Patagonia",
+      "year": "",
+      "type": "company",
+      "url": "https://www.patagonia.com.hk/pages/our-history"
+    },
+    {
+      "id": "mother-earth",
+      "title": "Patagonia clothing",
+      "publisher": "Mother Earth News",
+      "year": "2009",
+      "type": "article",
+      "url": "https://www.motherearthnews.com/sustainable-living/nature-and-environment/patagonia-clothing-zmaz09djzraw/"
+    },
+    {
+      "id": "sage",
+      "title": "Patagonia",
+      "publisher": "SAGE Encyclopedia of Green Business",
+      "year": "",
+      "type": "archive",
+      "url": "https://sk.sagepub.com/ency/edvol/embed/greenbusiness/chpt/patagonia"
+    },
+    {
+      "id": "company-histories",
+      "title": "Black Diamond Equipment Ltd. company history",
+      "publisher": "Company-Histories.com",
+      "year": "",
+      "type": "archive",
+      "url": "https://company-histories.com/Black-Diamond-Equipment-Ltd-Company-History.html"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Yvon Chouinard",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://en.wikipedia.org/wiki/Yvon_Chouinard"
+    },
+    {
+      "id": "spokesman",
+      "title": "Patagonia founder spreads gospel of environmentalism",
+      "publisher": "The Spokesman-Review (AP)",
+      "year": "2005",
+      "type": "article",
+      "url": "https://www.spokesman.com/stories/2005/nov/13/patagonia-founder-spreads-gospel-of/"
+    },
+    {
+      "id": "shortform",
+      "title": "Patagonia brand clothing",
+      "publisher": "Shortform (summary of Let My People Go Surfing)",
+      "year": "",
+      "type": "article",
+      "url": "https://www.shortform.com/blog/history-of-patagonia-clothing/"
+    },
+    {
+      "id": "cbs",
+      "title": "Mountain man turned mogul",
+      "publisher": "CBS News",
+      "year": "",
+      "type": "article",
+      "url": "https://www.cbsnews.com/news/mountain-man-turned-mogul"
+    },
+    {
+      "id": "entrepreneur",
+      "title": "Patagonia, From the Ground Up",
+      "publisher": "Entrepreneur",
+      "year": "2010",
+      "type": "interview",
+      "url": "https://www.entrepreneur.com/article/206536"
+    }
+  ],
+  "order": 29,
+  "wikipedia": "Yvon Chouinard"
+}

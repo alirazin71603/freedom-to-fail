@@ -1,0 +1,473 @@
+{
+  "slug": "ray-kroc",
+  "name": "Ray Kroc",
+  "wallName": "KROC",
+  "initials": "RK",
+  "role": "Franchise agent who built and later bought McDonald's (not its original founder)",
+  "companies": [
+    "Multimixer sales",
+    "McDonald's"
+  ],
+  "industry": "Restaurants",
+  "group": "C",
+  "status": "published",
+  "descriptor": "A 52-year-old milkshake-machine salesman whose sales were falling. One customer's restaurant changed that.",
+  "lifespan": "1902–1984",
+  "portrait": {
+    "alt": "Initials of Ray Kroc"
+  },
+  "failureTypes": [
+    "Declining product",
+    "Late start",
+    "Heavy debt"
+  ],
+  "lessonTags": [
+    "Spotting a system",
+    "Franchising",
+    "Betting big late"
+  ],
+  "summary": "Ray Kroc spent decades as a salesman: paper cups, then Multimixer milkshake machines, whose sales fell as cheaper competitors arrived. In 1954, at 52, he visited a San Bernardino restaurant that had bought eight of his mixers, run by Dick and Mac McDonald, and became their franchising agent. Frustrated by their wish to stay small, he borrowed heavily in 1961 to buy them out for $2.7 million.",
+  "researchNotes": [
+    "Kroc did not found McDonald's; he franchised and then bought the McDonald brothers' company. How fairly the brothers were treated, including a disputed handshake royalty, remains debated."
+  ],
+  "related": [
+    "colonel-sanders",
+    "sam-walton"
+  ],
+  "lastReviewed": "2026-11",
+  "chapters": [
+    {
+      "slug": "the-salesman",
+      "number": "01",
+      "title": "THE BEGINNING",
+      "kind": "story",
+      "kicker": "1917–1950s",
+      "headline": "Thirty years of selling",
+      "dek": "",
+      "years": "1917–1950s",
+      "sections": [
+        {
+          "paragraphs": [
+            "At 15, Kroc lied about his age to join the Red Cross as an ambulance driver, but the war ended before his training was complete. He then worked as a piano player, a paper cup salesman, and finally a salesman of Multimixer milkshake machines for Prince Castle."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "mcdonalds",
+            "wiki-archive"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Multimixer sales fell as cheaper Hamilton Beach machines took the market."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "mcdonalds",
+            "wiki-archive"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "mcdonalds",
+        "wiki-archive"
+      ]
+    },
+    {
+      "slug": "san-bernardino",
+      "number": "02",
+      "title": "THE TURNING POINT",
+      "kind": "story",
+      "kicker": "1954",
+      "headline": "A customer that bought eight mixers",
+      "dek": "",
+      "years": "1954",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1954, at 52, Kroc flew to California to see why a small hamburger restaurant in San Bernardino, run by Dick and Mac McDonald, had bought eight of his mixers. It had become his best customer and the last hope for his faltering business.",
+            "The brothers' franchise agent had left because of ill health. Kroc offered to take over, keeping the $950 franchise fees he collected."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "bloomberg",
+            "mcdonald-bros",
+            "unh"
+          ]
+        }
+      ],
+      "decision": {
+        "question": "Keep selling mixers, or become the McDonald brothers' franchising agent?",
+        "options": [
+          {
+            "label": "Keep selling mixers",
+            "note": "A shrinking business he knew."
+          },
+          {
+            "label": "Take the franchising job",
+            "note": "Start over at 52.",
+            "chosen": true
+          }
+        ],
+        "outcome": "He opened his first franchise in Des Plaines in April 1955.",
+        "status": "verified",
+        "sourceIds": [
+          "bloomberg",
+          "mcdonald-bros",
+          "unh"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Age",
+          "value": "52",
+          "status": "reported",
+          "sourceIds": [
+            "bloomberg",
+            "mcdonald-bros",
+            "unh"
+          ]
+        },
+        {
+          "label": "Mixers the restaurant bought",
+          "value": "8",
+          "status": "reported",
+          "sourceIds": [
+            "bloomberg",
+            "mcdonald-bros",
+            "unh"
+          ]
+        },
+        {
+          "label": "Franchise fee",
+          "value": "$950",
+          "status": "reported",
+          "sourceIds": [
+            "bloomberg",
+            "mcdonald-bros",
+            "unh"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "bloomberg",
+        "mcdonald-bros",
+        "unh"
+      ]
+    },
+    {
+      "slug": "franchise-agent",
+      "number": "03",
+      "title": "THE GRIND",
+      "kind": "story",
+      "kicker": "1955–1960",
+      "headline": "Thin margins as an agent",
+      "dek": "",
+      "years": "1955–1960",
+      "sections": [
+        {
+          "paragraphs": [
+            "On 15 April 1955 Kroc opened his first McDonald's franchise in Des Plaines, Illinois, and founded McDonald's System, Inc."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "time",
+            "aol",
+            "mcdonald-bros"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Under the deal Kroc took 1.9% of franchisees' gross sales, of which 0.5% went to the brothers. He grew frustrated with the brothers' wish to keep the chain small."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "time",
+            "aol",
+            "mcdonald-bros"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "First franchise",
+          "value": "Des Plaines, 15 April 1955",
+          "status": "verified",
+          "sourceIds": [
+            "time",
+            "aol",
+            "mcdonald-bros"
+          ]
+        },
+        {
+          "label": "Kroc's cut",
+          "value": "1.9% of sales, 0.5% to the brothers",
+          "status": "reported",
+          "sourceIds": [
+            "time",
+            "aol",
+            "mcdonald-bros"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "time",
+        "aol",
+        "mcdonald-bros"
+      ],
+      "photo": {
+        "file": "McDonalds Museum.jpg",
+        "alt": "The McDonald's museum in Des Plaines, Illinois, a re-creation of Kroc's first franchise",
+        "caption": "The museum at Des Plaines, Illinois, on the site of Kroc's first franchised McDonald's, opened in April 1955 (photographed before its 2018 demolition)."
+      }
+    },
+    {
+      "slug": "the-buyout",
+      "number": "04",
+      "title": "THE BIG BET",
+      "kind": "story",
+      "kicker": "1961",
+      "headline": "Borrowing to buy the brothers out",
+      "dek": "",
+      "years": "1961",
+      "sections": [
+        {
+          "paragraphs": [
+            "In 1961, at 62, Kroc bought the company for $2.7 million, a figure set so each brother would receive $1 million after taxes."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "mcdonald-bros",
+            "biography",
+            "time",
+            "unh"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Raising the money was hard because of existing debt. His finance chief Harry Sonneborn helped secure a loan, and Kroc risked his life savings to close it."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "mcdonald-bros",
+            "biography",
+            "time",
+            "unh"
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "tone": "disputed",
+          "title": "Was the deal fair?",
+          "body": "Kroc did not found McDonald's. How fairly the McDonald brothers were treated, including a disputed handshake royalty, is still debated."
+        }
+      ],
+      "breakdown": {
+        "situation": "A franchising agent with thin margins and frustrated ambitions.",
+        "decision": "Buy the company outright.",
+        "challenge": "Existing debt made the money hard to raise.",
+        "consequence": "He risked his life savings.",
+        "response": "With Harry Sonneborn's help he closed the $2.7 million deal.",
+        "sourceIds": [
+          "mcdonald-bros",
+          "biography",
+          "time",
+          "unh"
+        ]
+      },
+      "sourceIds": [
+        "mcdonald-bros",
+        "biography",
+        "time",
+        "unh"
+      ]
+    },
+    {
+      "slug": "the-growth",
+      "number": "05",
+      "title": "THE BREAKTHROUGH",
+      "kind": "story",
+      "kicker": "1961–1984",
+      "headline": "The largest restaurant franchise",
+      "dek": "",
+      "years": "1961–1984",
+      "sections": [
+        {
+          "paragraphs": [
+            "Kroc's strict operating rules helped make McDonald's the world's largest restaurant franchise before his death in 1984."
+          ],
+          "status": "verified",
+          "sourceIds": [
+            "biography-2",
+            "pbs"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Forty years after the buyout there were more than 18,000 McDonald's restaurants worldwide."
+          ],
+          "status": "reported",
+          "sourceIds": [
+            "biography-2",
+            "pbs"
+          ]
+        }
+      ],
+      "quote": {
+        "text": "I was an overnight success all right, but 30 years is a long, long night.",
+        "speaker": "Ray Kroc",
+        "context": "as quoted by McDonald's",
+        "sourceId": "mcdonalds"
+      },
+      "sourceIds": [
+        "biography-2",
+        "pbs"
+      ]
+    }
+  ],
+  "comeback": {
+    "pronoun": "he",
+    "title": "How Kroc came back",
+    "intro": "Kroc's own product was losing to cheaper rivals. His comeback came from noticing what his best customer was doing differently, then betting everything on it.",
+    "steps": [
+      {
+        "title": "He followed the anomaly",
+        "body": "He went to see why one restaurant needed eight mixers.",
+        "sourceIds": [
+          "bloomberg",
+          "mcdonald-bros"
+        ]
+      },
+      {
+        "title": "He took the job nobody had filled",
+        "body": "With the brothers' agent gone, he became their franchising agent.",
+        "sourceIds": [
+          "unh"
+        ]
+      },
+      {
+        "title": "He proved it in his own territory",
+        "body": "He opened his first franchise in Des Plaines in 1955.",
+        "sourceIds": [
+          "time"
+        ]
+      },
+      {
+        "title": "He bought control when the partnership stalled",
+        "body": "In 1961 he paid $2.7 million for the company.",
+        "sourceIds": [
+          "mcdonald-bros"
+        ]
+      },
+      {
+        "title": "He financed it with help",
+        "body": "Harry Sonneborn helped secure the loan, and Kroc put up his savings.",
+        "sourceIds": [
+          "biography",
+          "time"
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Watch your best customer",
+      "body": "One unusual order led Kroc to McDonald's.",
+      "practice": "Look at your top customer and ask what they do that others don't."
+    },
+    {
+      "title": "Age is not a deadline",
+      "body": "Kroc started at 52 and bought the company at 62.",
+      "practice": "Write down what experience you have that a younger founder would lack."
+    },
+    {
+      "title": "Agents have limited upside",
+      "body": "Kroc's margin as an agent was thin; control mattered.",
+      "practice": "If you are building someone else's brand, know how you could own a share of it."
+    }
+  ],
+  "sources": [
+    {
+      "id": "mcdonalds",
+      "title": "Our history",
+      "publisher": "McDonald's",
+      "year": "",
+      "type": "company",
+      "url": "https://www.mcdonalds.com/us/en-us/about-us/our-history.doc"
+    },
+    {
+      "id": "wiki-archive",
+      "title": "Ray Kroc (archived 2021)",
+      "publisher": "Wikipedia via Wayback Machine",
+      "year": "2021",
+      "type": "archive",
+      "url": "https://webcf.waybackmachine.org/web/20211002111059/https://en.wikipedia.org/wiki/Ray_Kroc"
+    },
+    {
+      "id": "bloomberg",
+      "title": "Ray Kroc: The Creator Of McWorld",
+      "publisher": "Bloomberg",
+      "year": "2004",
+      "type": "article",
+      "url": "https://www.bloomberg.com/news/articles/2004-07-04/ray-kroc-the-creator-of-mcworld"
+    },
+    {
+      "id": "mcdonald-bros",
+      "title": "Richard and Maurice McDonald",
+      "publisher": "Wikipedia",
+      "year": "2025",
+      "type": "archive",
+      "url": "https://www.wikipedia.com/wiki/Dick_McDonald"
+    },
+    {
+      "id": "unh",
+      "title": "Raymond \"Ray\" Kroc",
+      "publisher": "UNH Paul College, Rosenberg Center",
+      "year": "",
+      "type": "article",
+      "url": "https://paulcollege.unh.edu/rosenberg/raymond-ray-kroc"
+    },
+    {
+      "id": "time",
+      "title": "McDonald's: Ray Kroc's first franchise",
+      "publisher": "TIME",
+      "year": "2015",
+      "type": "article",
+      "url": "https://time.com/3774670/mcdonalds-ray-kroc-history"
+    },
+    {
+      "id": "aol",
+      "title": "How Ray Kroc built McDonald's from a small burger joint into a global empire",
+      "publisher": "Business Insider (via AOL)",
+      "year": "",
+      "type": "article",
+      "url": "https://www.aol.com/ray-kroc-built-mcdonalds-small-150601101.html"
+    },
+    {
+      "id": "biography",
+      "title": "Ray Kroc",
+      "publisher": "Biography.com",
+      "year": "",
+      "type": "article",
+      "url": "https://www.biography.com/business-figure/ray-kroc"
+    },
+    {
+      "id": "biography-2",
+      "title": "Ray Kroc (profile)",
+      "publisher": "Biography.com",
+      "year": "",
+      "type": "article",
+      "url": "https://www.biography.com/people/ray-kroc-9369349"
+    },
+    {
+      "id": "pbs",
+      "title": "Who Made America? Ray Kroc",
+      "publisher": "PBS",
+      "year": "",
+      "type": "article",
+      "url": "https://www.pbs.org/wgbh/theymadeamerica/whomade/kroc_hi.html"
+    }
+  ],
+  "order": 24,
+  "wikipedia": "Ray Kroc"
+}

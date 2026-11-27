@@ -131,3 +131,21 @@ test("a fresh checkout keeps cached images even when Wikimedia is down", async (
   assert.ok(saved.a);
   await readFile(path.join(root, "public", saved.a.src));
 });
+
+test("when the build can't download a free image, it links to Wikimedia instead of showing initials", async () => {
+  const root = await fixture();
+  const out = await run({ root, fetchImpl: wikimedia({ license: "CC BY 4.0", downloads: false }), log: () => {}, pause: 0 });
+  assert.equal(out.portraits.a.remote, true);
+  assert.equal(out.portraits.a.src, "https://upload.example/a.jpg");
+  assert.equal(out.portraits.a.license, "CC BY 4.0");
+  const report = JSON.parse(await readFile(path.join(root, "public/images-report.json"), "utf8"));
+  assert.equal(report.portraits.linked, 1);
+  assert.match(report.problems.portraits.a, /download failed/);
+});
+
+test("images that aren't free are never linked", async () => {
+  const root = await fixture();
+  const out = await run({ root, fetchImpl: wikimedia({ license: "All rights reserved", downloads: false }), log: () => {}, pause: 0 });
+  assert.deepEqual(out.portraits, {});
+  assert.deepEqual(out.photos, {});
+});

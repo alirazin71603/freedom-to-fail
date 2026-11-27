@@ -147,10 +147,17 @@ export async function readPlan(dir = P("content/founders")) {
   return { titles, photos };
 }
 
+/** Written to public/images-report.json so anyone can check what the last build saved, without the build log. */
+async function writeReport(P, report) {
+  try {
+    await writeFile(P("public/images-report.json"), JSON.stringify({ builtAt: new Date().toISOString(), userAgent: UA, ...report }, null, 2) + "\n");
+  } catch { /* report is only for checking */ }
+}
+
 /** Copy saved images between public/ and the build cache. Missing files are skipped. */
 async function copyImages(entries, from, to) {
   for (const e of entries) {
-    if (!e?.src) continue;
+    if (!e?.src || e.remote) continue;
     const a = path.join(from, e.src), b = path.join(to, e.src);
     if ((await exists(a)) && !(await exists(b))) {
       await mkdir(path.dirname(b), { recursive: true });
@@ -187,34 +194,46 @@ export async function run({ fetchImpl = fetch, log = console.log, root = ROOT, p
     log(`[images] Wikimedia not reachable (${e.message}). Keeping ${Object.keys(prevPortraits).length} portrait(s) and ${Object.keys(prevPhotos).length} photo(s) already saved.`);
     await writeFile(P("src/content/portraits.generated.json"), JSON.stringify(prevPortraits, null, 2) + "\n");
     await writeFile(P("src/content/photos.generated.json"), JSON.stringify(prevPhotos, null, 2) + "\n");
+    await writeReport(P, { wikimedia: `not reachable: ${e.message}`, portraitsKept: Object.keys(prevPortraits).length, photosKept: Object.keys(prevPhotos).length });
     return { portraits: prevPortraits, photos: prevPhotos };
   }
+
+  // When the build server can't download a free image, readers' browsers load it straight from
+  // Wikimedia instead (a standard-size thumbnail, which Wikimedia serves to browsers).
+  const linked = (info, file) => { const { url, ...credit } = info; return { src: url, file, remote: true, ...credit }; };
+  const problems = { portraits: {}, photos: {} };
 
   const portraits = {};
   for (const [slug, title] of people) {
     const file = leads.get(title);
+    let info;
     try {
       if (!file) throw finalError("no free lead image");
-      const info = infos.get(file);
+      info = infos.get(file);
       if (!info) throw finalError("licence not allowed");
       portraits[slug] = await download(info, "portraits", slug, prevPortraits[slug], file, fetchImpl, P, pause);
     } catch (e) {
+      problems.portraits[slug] = e.message;
       // keep an earlier copy only for temporary download problems, never for "not free" or "not found"
-      if (e.final || !prevPortraits[slug] || prevPortraits[slug].file !== file) log(`[images] portrait ${slug}: ${e.message}, using initials`);
-      else portraits[slug] = prevPortraits[slug];
+      if (e.final) log(`[images] portrait ${slug}: ${e.message}, using initials`);
+      else if (prevPortraits[slug]?.file === file && !prevPortraits[slug].remote) portraits[slug] = prevPortraits[slug];
+      else { portraits[slug] = linked(info, file); log(`[images] portrait ${slug}: ${e.message}, linking to Wikimedia instead`); }
     }
   }
 
   const saved = {};
   for (const file of photoFiles) {
+    let info;
     try {
-      const info = infos.get(file);
+      info = infos.get(file);
       if (info === undefined) throw finalError("file not found");
       if (!info) throw finalError("licence not allowed");
       saved[file] = await download(info, "photos", safeName(file), prevPhotos[file], file, fetchImpl, P, pause);
     } catch (e) {
-      if (!e.final && prevPhotos[file]) saved[file] = prevPhotos[file];
-      else log(`[images] photo "${file}": ${e.message}, left out`);
+      problems.photos[file] = e.message;
+      if (e.final) log(`[images] photo "${file}": ${e.message}, left out`);
+      else if (prevPhotos[file] && !prevPhotos[file].remote) saved[file] = prevPhotos[file];
+      else { saved[file] = linked(info, file); log(`[images] photo "${file}": ${e.message}, linking to Wikimedia instead`); }
     }
   }
 
@@ -226,7 +245,9 @@ export async function run({ fetchImpl = fetch, log = console.log, root = ROOT, p
     await writeFile(path.join(cache, "portraits.json"), JSON.stringify(portraits));
     await writeFile(path.join(cache, "photos.json"), JSON.stringify(saved));
   } catch { /* the cache is only a speed-up */ }
-  log(`[images] ${Object.keys(portraits).length}/${people.length} portraits and ${Object.keys(saved).length}/${photoFiles.length} chapter photos are free-licensed and saved.`);
+  const count = (o) => ({ total: Object.keys(o).length, downloaded: Object.values(o).filter((x) => !x.remote).length, linked: Object.values(o).filter((x) => x.remote).length });
+  await writeReport(P, { wikimedia: "reachable", portraits: { of: people.length, ...count(portraits) }, photos: { of: photoFiles.length, ...count(saved) }, problems });
+  log(`[images] portraits: ${count(portraits).downloaded} downloaded, ${count(portraits).linked} linked, of ${people.length}. Chapter photos: ${count(saved).downloaded} downloaded, ${count(saved).linked} linked, of ${photoFiles.length}.`);
   return { portraits, photos: saved };
 }
 

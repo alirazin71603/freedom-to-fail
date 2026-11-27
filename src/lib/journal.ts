@@ -11,6 +11,8 @@ export type Credit = {
   license: string;
   licenseUrl: string | null;
   sourceUrl: string;
+  /** true when the image loads straight from Wikimedia because the build couldn't download it */
+  remote?: boolean;
 };
 export type ChapterPhoto = Credit & { alt: string; caption: string };
 

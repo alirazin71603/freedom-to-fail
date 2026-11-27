@@ -70,7 +70,7 @@ export function Portrait({ f, sizes, priority, children }: { f: Founder; sizes: 
     <div className="frame">
       {photo ? (
         <div className="sk">
-          <Image src={photo.src} alt={`Photograph of ${f.name}`} fill sizes={sizes} priority={priority} className="sk-photo" />
+          <Image src={photo.src} alt={`Photograph of ${f.name}`} fill sizes={sizes} priority={priority} unoptimized={!!photo.remote} className="sk-photo" />
         </div>
       ) : (
         <Initials f={f} />
@@ -85,7 +85,7 @@ export function Photo({ p, side }: { p: ChapterPhoto; side: "r" | "l" }) {
   const tall = p.height > p.width * 1.05;
   return (
     <figure className={`photo ${side} ${tall ? "tall" : ""} rv`}>
-      <Image src={p.src} alt={p.alt} width={p.width} height={p.height} sizes="(min-width: 1180px) 360px, (min-width: 601px) 46vw, 92vw" />
+      <Image src={p.src} alt={p.alt} width={p.width} height={p.height} unoptimized={!!p.remote} sizes="(min-width: 1180px) 360px, (min-width: 601px) 46vw, 92vw" />
       <figcaption>
         {p.caption} <CreditLine c={p} />
       </figcaption>

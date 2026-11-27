@@ -9,24 +9,45 @@
  * Photos     — a chapter's "photo.file" names one Wikimedia Commons file.
  *
  * For every image it reads the licence and author from Wikimedia and keeps it only if the
- * licence is public domain, CC0, CC BY or CC BY-SA. Kept images are downloaded at 800px
+ * licence is public domain, CC0, CC BY or CC BY-SA. Kept images are downloaded at 960px
+ * (a Wikimedia standard thumbnail size; other sizes are refused with HTTP 429)
  * into public/portraits and public/photos, and their credits are written to
  * src/content/portraits.generated.json and src/content/photos.generated.json.
  *
  * It never fails the build. Anything it cannot fetch is left out (portraits fall back to
  * initials; chapters simply show no photo). Images already downloaded are reused, so a
- * build without network keeps them. FTF_SKIP_IMAGES=1 skips fetching.
+ * build without network keeps them. Downloads are paced and retried when Wikimedia says
+ * "too many requests". Between Vercel builds, images are kept in .next/cache/ftf-images
+ * (Vercel restores that folder), so each build only downloads what is new.
+ * FTF_SKIP_IMAGES=1 skips fetching.
  */
-import { mkdir, readFile, writeFile, access, readdir } from "node:fs/promises";
+import { mkdir, readFile, writeFile, access, readdir, copyFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const P = (p) => path.join(ROOT, p);
 const API = "https://en.wikipedia.org/w/api.php";
-const UA = "FreedomToFail/1.0 (founder case-study site; image credits shown on every page)";
+const SITE = process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "");
+// Wikimedia asks automated clients for a descriptive User-Agent with a way to reach the operator.
+const UA = `FreedomToFail/1.1 (${SITE || "founder case-study site"}; image credits shown on every page)`;
 const ALLOWED = /^(public domain|pd\b|cc0|cc[ -]by(?:[ -]sa)?\b)/i;
-const WIDTH = 800;
+const WIDTH = 960; // must be a Wikimedia standard thumbnail size
+const CACHE = ".next/cache/ftf-images";
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+let PAUSE = 400; // ms between image downloads; run({ pause }) changes it (tests use 0)
+
+/** fetch with retries for "too many requests" and server errors, honouring Retry-After. */
+export async function politeFetch(url, fetchImpl, { tries = 5, pause = PAUSE } = {}) {
+  let delay = 2000;
+  for (let i = 1; ; i++) {
+    const res = await fetchImpl(url, { headers: { "User-Agent": UA } });
+    if (res.ok || i >= tries || !(res.status === 429 || res.status >= 500)) return res;
+    const after = Number(res.headers?.get?.("retry-after"));
+    await wait(pause === 0 ? 0 : Math.min(Number.isFinite(after) && after > 0 ? after * 1000 : delay, 30000));
+    delay *= 2;
+  }
+}
 
 const stripHtml = (s = "") => s.replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
 const exists = (p) => access(p).then(() => true, () => false);
@@ -36,7 +57,7 @@ export const safeName = (file) =>
 
 async function api(params, fetchImpl) {
   const url = `${API}?${new URLSearchParams({ format: "json", formatversion: "2", origin: "*", ...params })}`;
-  const res = await fetchImpl(url, { headers: { "User-Agent": UA } });
+  const res = await politeFetch(url, fetchImpl);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json();
 }
@@ -93,12 +114,13 @@ export async function lookupFiles(files, fetchImpl = fetch) {
 
 const finalError = (m) => Object.assign(new Error(m), { final: true });
 
-async function download(info, dir, base, previous, file, fetchImpl, P) {
+async function download(info, dir, base, previous, file, fetchImpl, P, pause) {
   const ext = (path.extname(new URL(info.url).pathname) || ".jpg").toLowerCase();
   const name = `${base}${ext}`;
   const dest = P(`public/${dir}/${name}`);
   if (!(previous?.file === file && previous?.src === `/${dir}/${name}` && (await exists(dest)))) {
-    const img = await fetchImpl(info.url, { headers: { "User-Agent": UA } });
+    await wait(pause); // spread requests out so Wikimedia doesn't rate-limit the build
+    const img = await politeFetch(info.url, fetchImpl, { pause });
     if (!img.ok) throw new Error(`image HTTP ${img.status}`);
     await writeFile(dest, Buffer.from(await img.arrayBuffer()));
   }
@@ -125,13 +147,34 @@ export async function readPlan(dir = P("content/founders")) {
   return { titles, photos };
 }
 
-export async function run({ fetchImpl = fetch, log = console.log, root = ROOT } = {}) {
+/** Copy saved images between public/ and the build cache. Missing files are skipped. */
+async function copyImages(entries, from, to) {
+  for (const e of entries) {
+    if (!e?.src) continue;
+    const a = path.join(from, e.src), b = path.join(to, e.src);
+    if ((await exists(a)) && !(await exists(b))) {
+      await mkdir(path.dirname(b), { recursive: true });
+      await copyFile(a, b).catch(() => {});
+    }
+  }
+}
+
+export async function run({ fetchImpl = fetch, log = console.log, root = ROOT, pause = 400 } = {}) {
+  PAUSE = pause;
   const P = (p) => path.join(root, p);
+  const cache = P(CACHE);
   const { titles, photos } = await readPlan(P("content/founders"));
-  const prevPortraits = await readJson(P("src/content/portraits.generated.json"), {});
-  const prevPhotos = await readJson(P("src/content/photos.generated.json"), {});
+  let prevPortraits = await readJson(P("src/content/portraits.generated.json"), {});
+  let prevPhotos = await readJson(P("src/content/photos.generated.json"), {});
   await mkdir(P("public/portraits"), { recursive: true });
   await mkdir(P("public/photos"), { recursive: true });
+
+  // A fresh build (e.g. on Vercel) starts with no images: bring back the ones saved by the last build.
+  const cachedPortraits = await readJson(path.join(cache, "portraits.json"), {});
+  const cachedPhotos = await readJson(path.join(cache, "photos.json"), {});
+  if (!Object.keys(prevPortraits).length && Object.keys(cachedPortraits).length) prevPortraits = cachedPortraits;
+  if (!Object.keys(prevPhotos).length && Object.keys(cachedPhotos).length) prevPhotos = cachedPhotos;
+  await copyImages([...Object.values(prevPortraits), ...Object.values(prevPhotos)], path.join(cache, "files"), P("public"));
 
   const people = Object.entries(titles).filter(([, t]) => t);
   const photoFiles = [...new Set(Object.values(photos).flatMap((ch) => Object.values(ch).map((x) => x.file)))];
@@ -142,6 +185,8 @@ export async function run({ fetchImpl = fetch, log = console.log, root = ROOT } 
     infos = await lookupFiles([...new Set([...leads.values(), ...photoFiles])], fetchImpl);
   } catch (e) {
     log(`[images] Wikimedia not reachable (${e.message}). Keeping ${Object.keys(prevPortraits).length} portrait(s) and ${Object.keys(prevPhotos).length} photo(s) already saved.`);
+    await writeFile(P("src/content/portraits.generated.json"), JSON.stringify(prevPortraits, null, 2) + "\n");
+    await writeFile(P("src/content/photos.generated.json"), JSON.stringify(prevPhotos, null, 2) + "\n");
     return { portraits: prevPortraits, photos: prevPhotos };
   }
 
@@ -152,7 +197,7 @@ export async function run({ fetchImpl = fetch, log = console.log, root = ROOT } 
       if (!file) throw finalError("no free lead image");
       const info = infos.get(file);
       if (!info) throw finalError("licence not allowed");
-      portraits[slug] = await download(info, "portraits", slug, prevPortraits[slug], file, fetchImpl, P);
+      portraits[slug] = await download(info, "portraits", slug, prevPortraits[slug], file, fetchImpl, P, pause);
     } catch (e) {
       // keep an earlier copy only for temporary download problems, never for "not free" or "not found"
       if (e.final || !prevPortraits[slug] || prevPortraits[slug].file !== file) log(`[images] portrait ${slug}: ${e.message}, using initials`);
@@ -166,7 +211,7 @@ export async function run({ fetchImpl = fetch, log = console.log, root = ROOT } 
       const info = infos.get(file);
       if (info === undefined) throw finalError("file not found");
       if (!info) throw finalError("licence not allowed");
-      saved[file] = await download(info, "photos", safeName(file), prevPhotos[file], file, fetchImpl, P);
+      saved[file] = await download(info, "photos", safeName(file), prevPhotos[file], file, fetchImpl, P, pause);
     } catch (e) {
       if (!e.final && prevPhotos[file]) saved[file] = prevPhotos[file];
       else log(`[images] photo "${file}": ${e.message}, left out`);
@@ -175,6 +220,12 @@ export async function run({ fetchImpl = fetch, log = console.log, root = ROOT } 
 
   await writeFile(P("src/content/portraits.generated.json"), JSON.stringify(portraits, null, 2) + "\n");
   await writeFile(P("src/content/photos.generated.json"), JSON.stringify(saved, null, 2) + "\n");
+  try {
+    await mkdir(path.join(cache, "files"), { recursive: true });
+    await copyImages([...Object.values(portraits), ...Object.values(saved)], P("public"), path.join(cache, "files"));
+    await writeFile(path.join(cache, "portraits.json"), JSON.stringify(portraits));
+    await writeFile(path.join(cache, "photos.json"), JSON.stringify(saved));
+  } catch { /* the cache is only a speed-up */ }
   log(`[images] ${Object.keys(portraits).length}/${people.length} portraits and ${Object.keys(saved).length}/${photoFiles.length} chapter photos are free-licensed and saved.`);
   return { portraits, photos: saved };
 }

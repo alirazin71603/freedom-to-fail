@@ -4,7 +4,8 @@ import assert from "node:assert/strict";
 import { mkdtemp, writeFile, mkdir } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { readPlan, safeName, run } from "../../scripts/fetch-images.mjs";
+import { readPlan, safeName, run, politeFetch } from "../../scripts/fetch-images.mjs";
+import { readFile, rm } from "node:fs/promises";
 
 test("safeName makes file-system friendly names", () => {
   assert.equal(safeName("Garage of Steve Jobs (2).jpg"), "garage-of-steve-jobs-2");
@@ -55,28 +56,78 @@ const wikimedia = ({ license, downloads = true }) => async (url) => {
 test("run keeps already-saved images when Wikimedia is unreachable", async () => {
   const root = await fixture({ portraits: { a: credit("Person A.jpg") } });
   const lines = [];
-  const out = await run({ root, fetchImpl: async () => { throw new Error("offline"); }, log: (l) => lines.push(l) });
+  const out = await run({ root, fetchImpl: async () => { throw new Error("offline"); }, log: (l) => lines.push(l), pause: 0 });
   assert.ok(out.portraits.a);
   assert.match(lines.join("\n"), /not reachable/);
 });
 
 test("run saves free images with their credits", async () => {
   const root = await fixture();
-  const out = await run({ root, fetchImpl: wikimedia({ license: "CC BY-SA 4.0" }), log: () => {} });
+  const out = await run({ root, fetchImpl: wikimedia({ license: "CC BY-SA 4.0" }), log: () => {}, pause: 0 });
   assert.equal(out.portraits.a.license, "CC BY-SA 4.0");
   assert.ok(out.photos["Old shop.jpg"]);
 });
 
 test("run drops earlier copies once Wikimedia says they are not free", async () => {
   const root = await fixture({ portraits: { a: credit("Person A.jpg") }, photos: { "Old shop.jpg": credit("Old shop.jpg") } });
-  const out = await run({ root, fetchImpl: wikimedia({ license: "All rights reserved" }), log: () => {} });
+  const out = await run({ root, fetchImpl: wikimedia({ license: "All rights reserved" }), log: () => {}, pause: 0 });
   assert.deepEqual(out.portraits, {});
   assert.deepEqual(out.photos, {});
 });
 
 test("run keeps earlier copies when only the download fails", async () => {
   const root = await fixture({ portraits: { a: credit("Person A.jpg") }, photos: { "Old shop.jpg": credit("Old shop.jpg") } });
-  const out = await run({ root, fetchImpl: wikimedia({ license: "CC BY 4.0", downloads: false }), log: () => {} });
+  const out = await run({ root, fetchImpl: wikimedia({ license: "CC BY 4.0", downloads: false }), log: () => {}, pause: 0 });
   assert.ok(out.portraits.a);
   assert.ok(out.photos["Old shop.jpg"]);
+});
+
+test("politeFetch retries after 'too many requests' and then succeeds", async () => {
+  let calls = 0;
+  const res = await politeFetch("https://upload.example/a.jpg", async () => (++calls < 3 ? { ok: false, status: 429, headers: new Headers() } : { ok: true, status: 200 }), { pause: 0 });
+  assert.equal(res.ok, true);
+  assert.equal(calls, 3);
+});
+
+test("politeFetch gives up on a plain 404 without retrying", async () => {
+  let calls = 0;
+  const res = await politeFetch("https://upload.example/a.jpg", async () => (calls++, { ok: false, status: 404, headers: new Headers() }), { pause: 0 });
+  assert.equal(res.ok, false);
+  assert.equal(calls, 1);
+});
+
+test("run asks Wikimedia for a standard 960px thumbnail", async () => {
+  const root = await fixture();
+  const widths = [];
+  const base = wikimedia({ license: "CC BY 4.0" });
+  await run({ root, pause: 0, log: () => {}, fetchImpl: async (url) => { const w = new URL(url).searchParams.get("iiurlwidth"); if (w) widths.push(w); return base(url); } });
+  assert.deepEqual([...new Set(widths)], ["960"]);
+});
+
+test("a fresh checkout reuses images saved in the build cache instead of downloading again", async () => {
+  const root = await fixture();
+  await run({ root, fetchImpl: wikimedia({ license: "CC BY 4.0" }), log: () => {}, pause: 0 });
+  // simulate a new Vercel build: generated files reset, public images gone, cache kept
+  await writeFile(path.join(root, "src/content/portraits.generated.json"), "{}");
+  await writeFile(path.join(root, "src/content/photos.generated.json"), "{}");
+  await rm(path.join(root, "public"), { recursive: true, force: true });
+  let downloads = 0;
+  const base = wikimedia({ license: "CC BY 4.0" });
+  const out = await run({ root, pause: 0, log: () => {}, fetchImpl: async (url) => { if (new URL(url).hostname !== "en.wikipedia.org") downloads++; return base(url); } });
+  assert.equal(downloads, 0);
+  assert.ok(out.portraits.a);
+  const saved = JSON.parse(await readFile(path.join(root, "src/content/portraits.generated.json"), "utf8"));
+  assert.ok(saved.a);
+  await readFile(path.join(root, "public", saved.a.src)); // the file is back in public/
+});
+
+test("a fresh checkout keeps cached images even when Wikimedia is down", async () => {
+  const root = await fixture();
+  await run({ root, fetchImpl: wikimedia({ license: "CC BY 4.0" }), log: () => {}, pause: 0 });
+  await writeFile(path.join(root, "src/content/portraits.generated.json"), "{}");
+  await rm(path.join(root, "public"), { recursive: true, force: true });
+  await run({ root, pause: 0, log: () => {}, fetchImpl: async () => { throw new Error("offline"); } });
+  const saved = JSON.parse(await readFile(path.join(root, "src/content/portraits.generated.json"), "utf8"));
+  assert.ok(saved.a);
+  await readFile(path.join(root, "public", saved.a.src));
 });

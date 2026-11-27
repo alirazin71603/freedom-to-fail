@@ -62,7 +62,8 @@ img { max-width: 100%; height: auto; display: block; }
 .top { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 .top-in { max-width: 1120px; margin: 0 auto; height: 58px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0 22px; }
 .brand { font: 600 20px/1 var(--serif); text-decoration: none; letter-spacing: -0.01em; white-space: nowrap; }
-.brand i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); margin-right: 9px; vertical-align: 2px; }
+.brand { display: inline-flex; align-items: center; }
+.logo { display: inline-block; width: 24px; height: 24px; margin-right: 10px; flex: none; }
 .tnav { display: flex; align-items: center; gap: 22px; font: 500 14px var(--sans); }
 .tnav a { text-decoration: none; color: var(--soft); }
 .tnav a:hover { color: var(--ink); }

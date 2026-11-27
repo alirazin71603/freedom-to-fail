@@ -34,7 +34,8 @@ export default function Home() {
       <header className="nav">
         <nav className="crumbs" aria-label="Site">
           <a href="/">
-            <span className="dot" aria-hidden="true" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className="logo" src="/logo-96.png" width={22} height={22} alt="" aria-hidden="true" />
             Freedom to Fail
           </a>
         </nav>

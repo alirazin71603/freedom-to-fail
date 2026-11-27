@@ -17,7 +17,7 @@
 .wall .nav a{text-decoration:none;padding:8px 0}.wall .nav a:hover{color:#000}
 .wall .crumbs{display:flex;gap:10px;align-items:center;min-width:0;white-space:nowrap;overflow:hidden}
 .wall .crumbs .sep{opacity:.4}
-.wall .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--signal);margin-right:9px;vertical-align:0}
+.wall .logo{width:22px;height:22px;margin-right:10px;vertical-align:-5px}
 .wall .navlinks{display:flex;gap:24px}
 @media(max-width:620px){.wall .navlinks{display:none}}
 

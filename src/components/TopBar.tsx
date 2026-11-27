@@ -73,7 +73,8 @@ export function TopBar({ progress = false }: { progress?: boolean }) {
     <header className="top">
       <div className="top-in">
         <a className="brand" href="/">
-          <i aria-hidden="true" />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="logo" src="/logo-96.png" width={24} height={24} alt="" aria-hidden="true" />
           Freedom to Fail
         </a>
         <nav className="tnav" aria-label="Primary">

@@ -1,9 +1,10 @@
 "use client";
 
 import { useEffect } from "react";
+import { useRouter } from "next/navigation";
+import { reducedMotion, shrinkInto, takeBack, zoomIn } from "@/lib/doorway";
 
 const EASE = "cubic-bezier(.22,.8,.24,1)";
-const DOOR = "radial-gradient(circle at 50% 45%, #2b2925 0%, #141311 70%)";
 
 function stagger(root: Element, sel: string, kf: Keyframe[], base: number, step: number, dur = 600) {
   Array.from(root.querySelectorAll<HTMLElement>(sel))
@@ -14,34 +15,27 @@ function stagger(root: Element, sel: string, kf: Keyframe[], base: number, step:
 /**
  * The founder wall's motion:
  * - the spotlight comes on and the wall assembles (headline, pinned portraits, strings, notes);
- * - clicking a portrait walks you toward it: the wall rushes past and the doorway goes dark,
- *   then the story page lights up (see html.entering in wall.css);
- * - coming back from a story, the wall zooms out from that founder's portrait and rings it.
+ * - clicking a portrait walks you into it: the portrait fills the screen and turns into the dark
+ *   doorway while the story (prefetched on hover or touch) loads behind it — see lib/doorway.ts;
+ * - coming back from a story, the doorway shrinks back into that founder's portrait and rings it.
  * Content stays visible without JavaScript, and motion is skipped for reduced-motion users.
  */
 export function WallMotion() {
+  const router = useRouter();
   useEffect(() => {
     const wall = document.querySelector<HTMLElement>(".wall");
     if (!wall) return;
-    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let back: string | null = null;
-    try {
-      back = sessionStorage.getItem("ftf-back");
-      sessionStorage.removeItem("ftf-back");
-    } catch {
-      /* storage unavailable */
-    }
+    const reduce = reducedMotion();
+    const back = takeBack();
 
     const backCard = back ? Array.from(wall.querySelectorAll<HTMLElement>(`.plink[data-founder="${back}"]`)).find((x) => x.offsetParent) : undefined;
 
     if (!reduce) {
       if (backCard) {
-        // step back out of the story: the wall comes into view with their portrait in focus
+        // step back out of the story: the doorway shrinks back into their portrait
         const r = backCard.getBoundingClientRect();
-        scrollTo(0, Math.max(0, scrollY + r.top - innerHeight / 2 + r.height / 2));
-        const vr = wall.getBoundingClientRect(), r2 = backCard.getBoundingClientRect();
-        wall.style.transformOrigin = `${r2.left + r2.width / 2 - vr.left}px ${r2.top + r2.height / 2 - vr.top}px`;
-        wall.animate([{ transform: "scale(2.2)", filter: "blur(3px)" }, { transform: "scale(1)", filter: "blur(0)" }], { duration: 950, easing: EASE });
+        scrollTo({ top: Math.max(0, scrollY + r.top - innerHeight / 2 + r.height / 2), behavior: "instant" });
+        shrinkInto(backCard.querySelector<HTMLElement>(".frame") ?? backCard);
       } else {
         // lights come on, then the wall assembles itself
         wall.querySelector(".beam")?.animate([{ opacity: 0 }, { opacity: 0.9, offset: 0.2 }, { opacity: 0.2, offset: 0.3 }, { opacity: 1 }], { duration: 1100, delay: 100 });
@@ -79,49 +73,46 @@ export function WallMotion() {
     }
     if (backCard) backCard.querySelector(".frame")?.classList.add("ring");
 
-    // walk into a founder's story
+    // walk into a founder's story: start loading it as soon as the visitor shows intent
+    const intent = (e: Event) => {
+      const link = (e.target as Element).closest?.<HTMLAnchorElement>("a.plink");
+      if (link) router.prefetch(link.pathname);
+    };
+    let going = false;
     const onClick = (e: MouseEvent) => {
       const link = (e.target as Element).closest<HTMLAnchorElement>("a.plink");
-      if (!link || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0 || reduce) return;
+      if (!link || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
       e.preventDefault();
-      const href = link.href;
-      const vr = wall.getBoundingClientRect(), r = link.getBoundingClientRect();
-      wall.style.transformOrigin = `${r.left + r.width / 2 - vr.left}px ${r.top + r.height / 2 - vr.top}px`;
-      const door = document.createElement("div");
-      door.className = "doorway";
-      door.style.opacity = "0";
-      document.body.appendChild(door);
-      document.body.style.pointerEvents = "none";
-      wall.animate(
-        [{ transform: "scale(1)", filter: "brightness(1)" }, { transform: "scale(1.15) translateY(4px)", offset: 0.35 }, { transform: "scale(3.4)", filter: "brightness(.55) blur(2px)" }],
-        { duration: 950, easing: "cubic-bezier(.55,0,.35,1)", fill: "forwards" },
-      );
-      door
-        .animate([{ opacity: 0 }, { opacity: 0, offset: 0.45 }, { opacity: 1 }], { duration: 950, fill: "forwards" })
-        .finished.then(() => {
-          try {
-            sessionStorage.setItem("ftf-enter", "1");
-          } catch {
-            /* the story page simply appears without the light-up */
-          }
-          location.assign(href);
-        });
+      if (going) return;
+      going = true;
+      const href = link.pathname;
+      router.prefetch(href);
+      if (reduce) return router.push(href);
+      // if the story is slow to arrive, fall back to a normal page load
+      const slow = setTimeout(() => location.assign(href), 6000);
+      addEventListener("ftf-arrived", () => clearTimeout(slow), { once: true });
+      zoomIn(link.querySelector<HTMLElement>(".frame") ?? link).then(() => router.push(href));
     };
+    wall.addEventListener("pointerover", intent, { passive: true });
+    wall.addEventListener("touchstart", intent, { passive: true });
+    wall.addEventListener("focusin", intent);
     wall.addEventListener("click", onClick);
 
     // returning with the browser's back button can restore this page from cache mid-animation
     const onShow = (e: PageTransitionEvent) => {
       if (!e.persisted) return;
-      document.querySelectorAll(".doorway").forEach((d) => d.remove());
-      wall.getAnimations().forEach((a) => a.cancel());
-      document.body.style.pointerEvents = "";
+      document.querySelectorAll(".doorway, .zoomdoor").forEach((d) => d.remove());
+      going = false;
     };
     addEventListener("pageshow", onShow);
     return () => {
       io?.disconnect();
       wall.removeEventListener("click", onClick);
+      wall.removeEventListener("pointerover", intent);
+      wall.removeEventListener("touchstart", intent);
+      wall.removeEventListener("focusin", intent);
       removeEventListener("pageshow", onShow);
     };
-  }, []);
+  }, [router]);
   return null;
 }

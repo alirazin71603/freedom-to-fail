@@ -1,51 +1,46 @@
 "use client";
 
 import { useEffect } from "react";
+import { useRouter } from "next/navigation";
+import { darken, reducedMotion, rememberBack, reveal } from "@/lib/doorway";
 
 /**
- * Leaving a story for the founder wall: the page steps back into the dark,
- * and the wall then zooms out from this founder's portrait (handled by WallMotion).
+ * On a story page:
+ * - arriving from the wall, lift the dark doorway the portrait zoomed into;
+ * - leaving for the wall (any link to "/", or the browser's back button), remember this founder
+ *   so the wall can shrink the doorway back into their portrait (see lib/doorway.ts).
  */
 export function LeaveRoom({ slug }: { slug: string }) {
+  const router = useRouter();
   useEffect(() => {
-    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    reveal();
+    dispatchEvent(new Event("ftf-arrived"));
+    router.prefetch("/");
+    const reduce = reducedMotion();
+    let going = false;
     const onClick = (e: MouseEvent) => {
       const a = (e.target as Element).closest<HTMLAnchorElement>('a[href="/"]');
       if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
-      try {
-        sessionStorage.setItem("ftf-back", slug);
-        sessionStorage.setItem("ftf-enter", "1");
-      } catch {
-        return;
-      }
-      if (reduce) return;
       e.preventDefault();
-      const main = document.getElementById("main");
-      const door = document.createElement("div");
-      door.className = "doorway";
-      door.style.opacity = "0";
-      document.body.appendChild(door);
-      document.body.style.pointerEvents = "none";
-      if (main) {
-        main.style.transformOrigin = `50% ${scrollY + innerHeight * 0.4}px`;
-        main.animate([{ transform: "scale(1)", opacity: 1 }, { transform: "scale(.86)", opacity: 0.4 }], { duration: 600, easing: "cubic-bezier(.55,0,.35,1)", fill: "forwards" });
-      }
-      // A full page load on purpose: the wall page reads the stored slug and plays its zoom-out.
-      // eslint-disable-next-line @next/next/no-location-assign-relative-destination
-      door.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 600, fill: "forwards" }).finished.then(() => location.assign("/"));
+      if (going) return;
+      going = true;
+      rememberBack(slug);
+      if (reduce) return router.push("/");
+      darken().then(() => router.push("/", { scroll: false }));
     };
     document.addEventListener("click", onClick);
     const onShow = (e: PageTransitionEvent) => {
       if (!e.persisted) return;
-      document.querySelectorAll(".doorway").forEach((d) => d.remove());
-      document.getElementById("main")?.getAnimations().forEach((x) => x.cancel());
-      document.body.style.pointerEvents = "";
+      document.querySelectorAll(".doorway, .zoomdoor").forEach((d) => d.remove());
+      going = false;
     };
     addEventListener("pageshow", onShow);
     return () => {
+      // leaving by any route (including the browser's back button): the wall can ring this founder
+      rememberBack(slug);
       document.removeEventListener("click", onClick);
       removeEventListener("pageshow", onShow);
     };
-  }, [slug]);
+  }, [slug, router]);
   return null;
 }

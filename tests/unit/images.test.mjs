@@ -1,0 +1,82 @@
+// Unit tests for the automatic image script. Run: npm run test:unit
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { mkdtemp, writeFile, mkdir } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import path from "node:path";
+import { readPlan, safeName, run } from "../../scripts/fetch-images.mjs";
+
+test("safeName makes file-system friendly names", () => {
+  assert.equal(safeName("Garage of Steve Jobs (2).jpg"), "garage-of-steve-jobs-2");
+  assert.equal(safeName("Ünïcode Fïle.PNG"), "unicode-file");
+});
+
+test("readPlan collects portrait titles and chapter photos from founder files", async () => {
+  const dir = await mkdtemp(path.join(tmpdir(), "ftf-"));
+  await mkdir(dir, { recursive: true });
+  await writeFile(path.join(dir, "a.json"), JSON.stringify({ slug: "a", wikipedia: "Person A", chapters: [{ slug: "one", photo: { file: "A.jpg", alt: "x", caption: "y" } }, { slug: "two" }] }));
+  await writeFile(path.join(dir, "b.json"), JSON.stringify({ slug: "b", wikipedia: null, chapters: [] }));
+  const { titles, photos } = await readPlan(dir);
+  assert.deepEqual(titles, { a: "Person A", b: null });
+  assert.deepEqual(Object.keys(photos), ["a"]);
+  assert.equal(photos.a.one.file, "A.jpg");
+});
+
+test("readPlan copes with a missing folder", async () => {
+  const { titles, photos } = await readPlan(path.join(tmpdir(), "does-not-exist-ftf"));
+  assert.deepEqual(titles, {});
+  assert.deepEqual(photos, {});
+});
+
+/** A throwaway project folder with one founder and earlier-saved credits. */
+async function fixture(prev = {}) {
+  const root = await mkdtemp(path.join(tmpdir(), "ftf-run-"));
+  await mkdir(path.join(root, "content/founders"), { recursive: true });
+  await mkdir(path.join(root, "src/content"), { recursive: true });
+  await writeFile(path.join(root, "content/founders/a.json"), JSON.stringify({ slug: "a", wikipedia: "Person A", chapters: [{ slug: "one", photo: { file: "Old shop.jpg", alt: "x", caption: "y" } }] }));
+  await writeFile(path.join(root, "src/content/portraits.generated.json"), JSON.stringify(prev.portraits ?? {}));
+  await writeFile(path.join(root, "src/content/photos.generated.json"), JSON.stringify(prev.photos ?? {}));
+  return root;
+}
+const credit = (file) => ({ src: "/x.jpg", file, width: 800, height: 600, license: "CC BY 4.0", licenseUrl: null, author: "A", sourceUrl: "https://x" });
+
+/** Fake Wikimedia: every title has a lead image; files get the given licence; image downloads can fail. */
+const wikimedia = ({ license, downloads = true }) => async (url) => {
+  const u = new URL(url);
+  if (u.hostname !== "en.wikipedia.org") {
+    if (!downloads) throw new Error("download failed");
+    return { ok: true, arrayBuffer: async () => new ArrayBuffer(8) };
+  }
+  const titles = (u.searchParams.get("titles") || "").split("|").filter(Boolean);
+  if (u.searchParams.get("prop") === "pageimages") return { ok: true, json: async () => ({ query: { pages: titles.map((t) => ({ title: t, pageimage: "Person A.jpg" })) } }) };
+  return { ok: true, json: async () => ({ query: { pages: titles.map((t) => ({ title: t, imageinfo: [{ thumburl: "https://upload.example/a.jpg", thumbwidth: 800, thumbheight: 1000, descriptionurl: "https://x", extmetadata: { LicenseShortName: { value: license } } }] })) } }) };
+};
+
+test("run keeps already-saved images when Wikimedia is unreachable", async () => {
+  const root = await fixture({ portraits: { a: credit("Person A.jpg") } });
+  const lines = [];
+  const out = await run({ root, fetchImpl: async () => { throw new Error("offline"); }, log: (l) => lines.push(l) });
+  assert.ok(out.portraits.a);
+  assert.match(lines.join("\n"), /not reachable/);
+});
+
+test("run saves free images with their credits", async () => {
+  const root = await fixture();
+  const out = await run({ root, fetchImpl: wikimedia({ license: "CC BY-SA 4.0" }), log: () => {} });
+  assert.equal(out.portraits.a.license, "CC BY-SA 4.0");
+  assert.ok(out.photos["Old shop.jpg"]);
+});
+
+test("run drops earlier copies once Wikimedia says they are not free", async () => {
+  const root = await fixture({ portraits: { a: credit("Person A.jpg") }, photos: { "Old shop.jpg": credit("Old shop.jpg") } });
+  const out = await run({ root, fetchImpl: wikimedia({ license: "All rights reserved" }), log: () => {} });
+  assert.deepEqual(out.portraits, {});
+  assert.deepEqual(out.photos, {});
+});
+
+test("run keeps earlier copies when only the download fails", async () => {
+  const root = await fixture({ portraits: { a: credit("Person A.jpg") }, photos: { "Old shop.jpg": credit("Old shop.jpg") } });
+  const out = await run({ root, fetchImpl: wikimedia({ license: "CC BY 4.0", downloads: false }), log: () => {} });
+  assert.ok(out.portraits.a);
+  assert.ok(out.photos["Old shop.jpg"]);
+});

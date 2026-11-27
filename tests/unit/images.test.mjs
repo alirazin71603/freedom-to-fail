@@ -42,15 +42,16 @@ async function fixture(prev = {}) {
 const credit = (file) => ({ src: "/x.jpg", file, width: 800, height: 600, license: "CC BY 4.0", licenseUrl: null, author: "A", sourceUrl: "https://x" });
 
 /** Fake Wikimedia: every title has a lead image; files get the given licence; image downloads can fail. */
-const wikimedia = ({ license, downloads = true }) => async (url) => {
+const isApi = (url) => new URL(url).pathname.endsWith("/api.php");
+const wikimedia = ({ license, downloads = true, missing = false }) => async (url) => {
   const u = new URL(url);
-  if (u.hostname !== "en.wikipedia.org") {
+  if (!isApi(url)) {
     if (!downloads) throw new Error("download failed");
     return { ok: true, arrayBuffer: async () => new ArrayBuffer(8) };
   }
   const titles = (u.searchParams.get("titles") || "").split("|").filter(Boolean);
   if (u.searchParams.get("prop") === "pageimages") return { ok: true, json: async () => ({ query: { pages: titles.map((t) => ({ title: t, pageimage: "Person A.jpg" })) } }) };
-  return { ok: true, json: async () => ({ query: { pages: titles.map((t) => ({ title: t, imageinfo: [{ thumburl: "https://upload.example/a.jpg", thumbwidth: 800, thumbheight: 1000, descriptionurl: "https://x", extmetadata: { LicenseShortName: { value: license } } }] })) } }) };
+  return { ok: true, json: async () => ({ query: { pages: titles.map((t) => ({ title: t, ...(missing ? { missing: true, known: true, imagerepository: "shared" } : {}), imageinfo: [{ thumburl: "https://upload.example/a.jpg", thumbwidth: 800, thumbheight: 1000, descriptionurl: "https://x", extmetadata: { LicenseShortName: { value: license } } }] })) } }) };
 };
 
 test("run keeps already-saved images when Wikimedia is unreachable", async () => {
@@ -113,7 +114,7 @@ test("a fresh checkout reuses images saved in the build cache instead of downloa
   await rm(path.join(root, "public"), { recursive: true, force: true });
   let downloads = 0;
   const base = wikimedia({ license: "CC BY 4.0" });
-  const out = await run({ root, pause: 0, log: () => {}, fetchImpl: async (url) => { if (new URL(url).hostname !== "en.wikipedia.org") downloads++; return base(url); } });
+  const out = await run({ root, pause: 0, log: () => {}, fetchImpl: async (url) => { if (!isApi(url)) downloads++; return base(url); } });
   assert.equal(downloads, 0);
   assert.ok(out.portraits.a);
   const saved = JSON.parse(await readFile(path.join(root, "src/content/portraits.generated.json"), "utf8"));
@@ -148,4 +149,44 @@ test("images that aren't free are never linked", async () => {
   const out = await run({ root, fetchImpl: wikimedia({ license: "All rights reserved", downloads: false }), log: () => {}, pause: 0 });
   assert.deepEqual(out.portraits, {});
   assert.deepEqual(out.photos, {});
+});
+
+test("files stored on Commons (marked missing on English Wikipedia) still count when imageinfo is there", async () => {
+  const root = await fixture();
+  const out = await run({ root, fetchImpl: wikimedia({ license: "CC BY-SA 3.0", missing: true }), log: () => {}, pause: 0 });
+  assert.equal(out.portraits.a.license, "CC BY-SA 3.0");
+  assert.ok(out.photos["Old shop.jpg"]);
+});
+
+test("follows the API's continue replies and asks Commons for files English Wikipedia lacks", async () => {
+  const root = await fixture();
+  const hosts = [];
+  let enCalls = 0;
+  const free = { thumburl: "https://upload.example/a.jpg", thumbwidth: 960, thumbheight: 1200, descriptionurl: "https://x", extmetadata: { LicenseShortName: { value: "CC BY 4.0" } } };
+  const fetchImpl = async (url) => {
+    const u = new URL(url);
+    if (!isApi(url)) return { ok: true, arrayBuffer: async () => new ArrayBuffer(8) };
+    hosts.push(u.hostname);
+    const titles = (u.searchParams.get("titles") || "").split("|").filter(Boolean);
+    if (u.searchParams.get("prop") === "pageimages") return { ok: true, json: async () => ({ query: { pages: titles.map((t) => ({ title: t, pageimage: "Person A.jpg" })) } }) };
+    if (u.hostname === "en.wikipedia.org") {
+      enCalls++;
+      // first reply: only the portrait; second reply (after continue): nothing for the photo
+      if (!u.searchParams.get("iicontinue")) return { ok: true, json: async () => ({ continue: { iicontinue: "x", continue: "||" }, query: { pages: titles.map((t) => (t === "File:Person A.jpg" ? { title: t, imageinfo: [free] } : { title: t, missing: true })) } }) };
+      return { ok: true, json: async () => ({ query: { pages: titles.map((t) => ({ title: t, missing: true })) } }) };
+    }
+    return { ok: true, json: async () => ({ query: { pages: titles.map((t) => ({ title: t, imageinfo: [free] })) } }) };
+  };
+  const out = await run({ root, fetchImpl, log: () => {}, pause: 0 });
+  assert.equal(enCalls, 2);
+  assert.ok(hosts.includes("commons.wikimedia.org"));
+  assert.ok(out.portraits.a);
+  assert.ok(out.photos["Old shop.jpg"]);
+});
+
+test("the report names the licence Wikimedia gave a rejected image", async () => {
+  const root = await fixture();
+  await run({ root, fetchImpl: wikimedia({ license: "Fair use" }), log: () => {}, pause: 0 });
+  const report = JSON.parse(await readFile(path.join(root, "public/images-report.json"), "utf8"));
+  assert.match(report.problems.portraits.a, /licence not allowed \(Fair use\)/);
 });

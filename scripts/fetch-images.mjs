@@ -28,6 +28,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const P = (p) => path.join(ROOT, p);
 const API = "https://en.wikipedia.org/w/api.php";
+const COMMONS_API = "https://commons.wikimedia.org/w/api.php";
 const SITE = process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "");
 // Wikimedia asks automated clients for a descriptive User-Agent with a way to reach the operator.
 const UA = `FreedomToFail/1.1 (${SITE || "founder case-study site"}; image credits shown on every page)`;
@@ -55,8 +56,8 @@ const readJson = async (p, fallback) => { try { return JSON.parse(await readFile
 export const safeName = (file) =>
   file.replace(/\.[a-z0-9]+$/i, "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 80);
 
-async function api(params, fetchImpl) {
-  const url = `${API}?${new URLSearchParams({ format: "json", formatversion: "2", origin: "*", ...params })}`;
+async function api(params, fetchImpl, base = API) {
+  const url = `${base}?${new URLSearchParams({ format: "json", formatversion: "2", origin: "*", ...params })}`;
   const res = await politeFetch(url, fetchImpl);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json();
@@ -84,31 +85,50 @@ export async function lookupLeadImages(titles, fetchImpl = fetch) {
   return out;
 }
 
-/** Licence, author and an 800px URL for many files. Value is null when missing or not freely licensed. */
+/**
+ * Licence, author and a 960px URL for many files.
+ * Value: credit object (free) · null (exists, not freely licensed) · absent (file not found).
+ * The returned map's `licences` map holds the licence name Wikimedia gave each file, for the build report.
+ *
+ * Note: asked on English Wikipedia, a file stored on Commons comes back marked "missing" (it has no
+ * local page) but still carries its imageinfo — so imageinfo decides, not the "missing" flag.
+ * Files English Wikipedia says nothing useful about are asked again on Commons directly.
+ */
 export async function lookupFiles(files, fetchImpl = fetch) {
   const out = new Map();
-  for (let i = 0; i < files.length; i += 40) {
-    const batch = files.slice(i, i + 40).map((f) => `File:${f}`);
-    const data = await api({ action: "query", prop: "imageinfo", iiprop: "url|extmetadata|size", iiurlwidth: String(WIDTH), titles: batch.join("|") }, fetchImpl);
-    const back = backMap(batch, data.query);
-    for (const p of data.query?.pages ?? []) {
-      const requested = (back.get(p.title) ?? p.title).replace(/^File:/, "");
-      if (p.missing) continue; // not on Commons: reported as "file not found"
-      const info = p.imageinfo?.[0];
-      if (!info) { out.set(requested, null); continue; }
-      const meta = info.extmetadata ?? {};
-      const license = stripHtml(meta.LicenseShortName?.value);
-      out.set(requested, ALLOWED.test(license) ? {
-        url: info.thumburl ?? info.url,
-        width: info.thumbwidth ?? info.width,
-        height: info.thumbheight ?? info.height,
-        license,
-        licenseUrl: meta.LicenseUrl?.value ?? null,
-        author: stripHtml(meta.Artist?.value) || null,
-        sourceUrl: info.descriptionurl,
-      } : null);
+  out.licences = new Map();
+  const ask = async (names, base) => {
+    for (let i = 0; i < names.length; i += 20) {
+      const batch = names.slice(i, i + 20).map((f) => `File:${f}`);
+      let cont = {};
+      for (let round = 0; round < 10; round++) {
+        const data = await api({ action: "query", prop: "imageinfo", iiprop: "url|extmetadata|size", iiurlwidth: String(WIDTH), titles: batch.join("|"), ...cont }, fetchImpl, base);
+        const back = backMap(batch, data.query);
+        for (const p of data.query?.pages ?? []) {
+          const requested = (back.get(p.title) ?? p.title).replace(/^File:/, "");
+          const info = p.imageinfo?.[0];
+          if (!info) continue; // decided below: asked again on Commons, else "file not found"
+          const meta = info.extmetadata ?? {};
+          const license = stripHtml(meta.LicenseShortName?.value);
+          out.licences.set(requested, license || "no licence given");
+          out.set(requested, ALLOWED.test(license) ? {
+            url: info.thumburl ?? info.url,
+            width: info.thumbwidth ?? info.width,
+            height: info.thumbheight ?? info.height,
+            license,
+            licenseUrl: meta.LicenseUrl?.value ?? null,
+            author: stripHtml(meta.Artist?.value) || null,
+            sourceUrl: info.descriptionurl,
+          } : null);
+        }
+        if (!data.continue) break; // the API can split one answer over several replies
+        cont = data.continue;
+      }
     }
-  }
+  };
+  await ask(files, API);
+  const left = files.filter((f) => !out.has(f));
+  if (left.length) await ask(left, COMMONS_API);
   return out;
 }
 
@@ -210,7 +230,8 @@ export async function run({ fetchImpl = fetch, log = console.log, root = ROOT, p
     try {
       if (!file) throw finalError("no free lead image");
       info = infos.get(file);
-      if (!info) throw finalError("licence not allowed");
+      if (info === undefined) throw finalError(`file not found (${file})`);
+      if (!info) throw finalError(`licence not allowed (${infos.licences?.get(file)})`);
       portraits[slug] = await download(info, "portraits", slug, prevPortraits[slug], file, fetchImpl, P, pause);
     } catch (e) {
       problems.portraits[slug] = e.message;
@@ -227,7 +248,7 @@ export async function run({ fetchImpl = fetch, log = console.log, root = ROOT, p
     try {
       info = infos.get(file);
       if (info === undefined) throw finalError("file not found");
-      if (!info) throw finalError("licence not allowed");
+      if (!info) throw finalError(`licence not allowed (${infos.licences?.get(file)})`);
       saved[file] = await download(info, "photos", safeName(file), prevPhotos[file], file, fetchImpl, P, pause);
     } catch (e) {
       problems.photos[file] = e.message;
